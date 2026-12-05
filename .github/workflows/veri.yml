@@ -30,7 +30,7 @@ jobs:
       - run: pip install borsapy
       - name: Veriyi cek
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ github.event.inputs.mod }}"; elif [ "${{ github.event.schedule }}" = "30 3 * * 1-5" ]; then M=tam; else M=fiyat; fi
+          if [ ! -f bist.json ]; then M=tam; elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ github.event.inputs.mod }}"; elif [ "${{ github.event.schedule }}" = "30 3 * * 1-5" ]; then M=tam; else M=fiyat; fi
           python veri_cek.py "$M"
       - name: Kaydet
         run: |
