@@ -9,10 +9,11 @@ on:
   schedule:
     - cron: "30 3 * * 1-5"
     - cron: "*/15 7-15 * * 1-5"
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       mod:
-        description: "tam veya fiyat"
+        description: "tam, fiyat veya piyasa"
         default: "tam"
 permissions:
   contents: write
@@ -30,8 +31,8 @@ jobs:
       - run: pip install borsapy
       - name: Veriyi cek
         run: |
-          if [ ! -f bist.json ]; then M=tam; elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ github.event.inputs.mod }}"; elif [ "${{ github.event.schedule }}" = "30 3 * * 1-5" ]; then M=tam; else M=fiyat; fi
-          python veri_cek.py "$M"
+          if [ ! -f bist.json ]; then M=tam; elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ github.event.inputs.mod }}"; elif [ "${{ github.event.schedule }}" = "30 3 * * 1-5" ]; then M=tam; elif [ "${{ github.event.schedule }}" = "7 * * * *" ]; then M=piyasa; else M=fiyat; fi
+          if [ "$M" = "piyasa" ] && [ -f fiyat.json ]; then python piyasa_cek.py; else python veri_cek.py "$M"; fi
       - name: Kaydet
         run: |
           git config user.name "veri-botu"
