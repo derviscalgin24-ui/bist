@@ -1,3 +1,4 @@
+
 import subprocess, sys, os, json, math, re, statistics, datetime, html, time
 from concurrent.futures import ThreadPoolExecutor
 subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "borsapy"], capture_output=True)
@@ -161,6 +162,46 @@ def endeks_bilgi(kod):
     except Exception:
         return None
 
+def piyasa_bilgi():
+    cikti = {}
+
+    def oku(nesne):
+        c = nesne.current
+        if hasattr(c, "to_dict"):
+            c = c.to_dict()
+        son, dg = None, None
+        if isinstance(c, dict):
+            for a in ("last", "price", "current", "value", "close", "selling", "sell"):
+                if sayi(c.get(a)) is not None:
+                    son = sayi(c.get(a))
+                    break
+            for a in ("change_percent", "change_pct", "changePercent", "change_rate"):
+                if sayi(c.get(a)) is not None:
+                    dg = sayi(c.get(a))
+                    break
+        else:
+            son = sayi(c)
+        if dg is None:
+            try:
+                k = nesne.history(period="5g")["Close"].dropna()
+                dg = round((float(k.iloc[-1]) / float(k.iloc[-2]) - 1) * 100, 2)
+            except Exception:
+                dg = None
+        return son, dg
+
+    for ad, yap in (("gram", lambda: bp.FX("gram-altin")), ("ceyrek", lambda: bp.FX("ceyrek-altin")),
+                    ("btc", lambda: bp.Crypto("BTCTRY")), ("eth", lambda: bp.Crypto("ETHTRY"))):
+        try:
+            son, dg = oku(yap())
+            if son:
+                cikti[ad] = {"son": round(son, 2), "degisim": dg}
+        except Exception as e:
+            print(ad, "alinamadi:", str(e)[:100])
+    return cikti
+
+def endeksler():
+    return {k: v for k, v in ((k, endeks_bilgi(k)) for k in ("XU100", "XU030")) if v}
+
 def zaman_tr():
     return (datetime.datetime.utcnow() + datetime.timedelta(hours=3)).strftime("%Y-%m-%d %H:%M")
 
@@ -177,7 +218,7 @@ def semboller():
     return YEDEK
 
 MOD = sys.argv[1] if len(sys.argv) > 1 else "tam"
-if MOD == "fiyat":
+if MOD == "fiyat" and os.path.exists("bist.json"):
     kayit = json.load(open("bist.json", encoding="utf-8"))
     liste = [s["symbol"] for s in kayit["stocks"]]
 
@@ -205,7 +246,7 @@ if MOD == "fiyat":
         for kod, v in ex.map(hizli, liste):
             if v:
                 cikti[kod] = v
-    json.dump({"zaman": zaman_tr(), "f": cikti, "hata": len(liste) - len(cikti)},
+    json.dump({"zaman": zaman_tr(), "f": cikti, "hata": len(liste) - len(cikti), "piyasa": piyasa_bilgi(), "endeks": endeksler()},
               open("fiyat.json", "w", encoding="utf-8"), ensure_ascii=False)
     print("Fiyat guncellendi:", len(cikti), "/", len(liste))
     sys.exit(0)
@@ -338,7 +379,8 @@ for s in hisseler:
 
 veri = {"meta": {"source": "borsapy / TradingView (~15 dk gecikmeli), bilanço: KAP",
                  "asOf": datetime.date.today().isoformat(), "zaman": zaman_tr()}, "stocks": hisseler}
-veri["meta"]["endeks"] = {k: v for k, v in ((k, endeks_bilgi(k)) for k in ("XU100", "XU030")) if v}
+veri["meta"]["endeks"] = endeksler()
+veri["meta"]["piyasa"] = piyasa_bilgi()
 m = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
 open("bist.json", "w", encoding="utf-8").write(m)
 fsn = sum(1 for s in hisseler if "fscore" in s)
