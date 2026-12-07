@@ -1,1 +1,49 @@
 
+name: veri
+on:
+  push:
+    branches: [main]
+    paths:
+      - veri_cek.py
+      - ek_cek.py
+      - .github/workflows/veri.yml
+  schedule:
+    - cron: "30 3 * * 1-5"
+    - cron: "*/15 7-15 * * 1-5"
+    - cron: "7 * * * *"
+  workflow_dispatch:
+    inputs:
+      mod:
+        description: "tam, fiyat veya piyasa"
+        default: "tam"
+permissions:
+  contents: write
+concurrency:
+  group: veri
+jobs:
+  guncelle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install borsapy
+      - name: Veriyi cek
+        run: |
+          if [ ! -f bist.json ]; then M=tam; elif [ "${{ github.event_name }}" = "workflow_dispatch" ]; then M="${{ github.event.inputs.mod }}"; elif [ "${{ github.event_name }}" = "push" ]; then M=tam; elif [ "${{ github.event.schedule }}" = "30 3 * * 1-5" ]; then M=tam; elif [ "${{ github.event.schedule }}" = "7 * * * *" ]; then M=piyasa; else M=fiyat; fi
+          if [ "$M" = "piyasa" ] && [ -f fiyat.json ]; then python piyasa_cek.py; elif [ "$M" = "tam" ]; then python veri_cek.py tam && (python ek_cek.py || echo "ek veri alinamadi"); else python veri_cek.py "$M"; fi
+      - name: Kaydet
+        run: |
+          git config user.name "veri-botu"
+          git config user.email "bot@users.noreply.github.com"
+          git add bist.json
+          if [ -f fiyat.json ]; then git add fiyat.json; fi
+          git commit -m "veri guncelle" || exit 0
+          for i in 1 2 3; do
+            if git pull --rebase -X theirs && git push; then exit 0; fi
+            git rebase --abort || true
+            sleep 5
+          done
+          exit 1
