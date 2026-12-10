@@ -1,0 +1,598 @@
+#!/usr/bin/env python3
+"""AKILLI BIST SISTEM PRO - analiz motoru.
+5 motor: 1 Kalite, 2 Adil Deger, 3 Zamanlama, 4 Risk, 5 Para Akisi.
+Cikti: analiz.json  (analiz.html bunu okur)
+Veri: Yahoo Finance (BIST ~15 dk gecikmeli, ucretsiz). Eksik veri yuksek puana donusmez."""
+import json, os, sys, datetime as dt
+import numpy as np
+import pandas as pd
+
+# ---------------- gostergeler ----------------
+def ema(c, n): return c.ewm(span=n, adjust=False).mean()
+
+def rsi(c, n=14):
+    d = c.diff()
+    g = d.clip(lower=0).ewm(alpha=1/n, adjust=False).mean()
+    l = (-d.clip(upper=0)).ewm(alpha=1/n, adjust=False).mean()
+    return 100 - 100 / (1 + g / l.replace(0, np.nan))
+
+def atr(h, l, c, n=14):
+    tr = pd.concat([h-l, (h-c.shift()).abs(), (l-c.shift()).abs()], axis=1).max(axis=1)
+    return tr.ewm(alpha=1/n, adjust=False).mean()
+
+def adx(h, l, c, n=14):
+    up, dn = h.diff(), -l.diff()
+    pdm = pd.Series(np.where((up > dn) & (up > 0), up, 0.0), index=c.index)
+    mdm = pd.Series(np.where((dn > up) & (dn > 0), dn, 0.0), index=c.index)
+    a = atr(h, l, c, n)
+    pdi = 100 * pdm.ewm(alpha=1/n, adjust=False).mean() / a
+    mdi = 100 * mdm.ewm(alpha=1/n, adjust=False).mean() / a
+    dx = 100 * (pdi - mdi).abs() / (pdi + mdi).replace(0, np.nan)
+    return dx.ewm(alpha=1/n, adjust=False).mean(), pdi, mdi
+
+# ---------------- yardimcilar ----------------
+def num(x):
+    try:
+        x = float(x)
+        return x if np.isfinite(x) else None
+    except Exception:
+        return None
+
+def lin(x, lo, hi):
+    """x lo'da 0, hi'da 1 (lo>hi ise ters). None -> None"""
+    if x is None: return None
+    v = (x - lo) / (hi - lo)
+    return float(min(1, max(0, v)))
+
+def wscore(items):
+    """items: [(agirlik, 0..1 veya None)] -> (puan 0-100, kapsama 0-1)"""
+    tot = sum(w for w, _ in items)
+    ok = [(w, v) for w, v in items if v is not None]
+    if not ok: return None, 0.0
+    got = sum(w for w, _ in ok)
+    return 100 * sum(w * v for w, v in ok) / got, got / tot
+
+# ---------------- veri ----------------
+def veri_al(sembol):
+    import yfinance as yf
+    t = yf.Ticker(sembol + ".IS")
+    df = t.history(period="5y", interval="1d", auto_adjust=True)
+    try: info = t.info or {}
+    except Exception: info = {}
+    return df, info, temel_tablo(t, info)
+
+def _satir(tablo, adlar):
+    for a in adlar:
+        if tablo is not None and a in tablo.index:
+            return tablo.loc[a]
+    return None
+
+def temel_tablo(t, info):
+    """Ozkaynak ve son 12 ay net kari finansal tablodan al (hazir oranlara guvenme)."""
+    try:
+        bs, inc = t.quarterly_balance_sheet, t.quarterly_income_stmt
+        eq = _satir(bs, ["Stockholders Equity", "Common Stock Equity"])
+        ni = _satir(inc, ["Net Income Common Stockholders", "Net Income"])
+        ozk = num(eq.dropna().iloc[0]) if eq is not None and len(eq.dropna()) else None
+        kar = None
+        if ni is not None and len(ni.dropna()) >= 4:
+            kar = num(ni.dropna().iloc[:4].sum())
+        return {"ozkaynak": ozk, "ttm_kar": kar, "fin_para": info.get("financialCurrency")}
+    except Exception:
+        return None
+
+def oran_duzelt(m, info, fin):
+    """TL bazinda oranlari yeniden hesapla; tutarsizsa NONE yap ve uyari ver."""
+    uy = []
+    yf_pe, yf_pb = m["pe"], m["pb"]
+    m["ttm_kar"] = (fin or {}).get("ttm_kar"); m["ozkaynak"] = (fin or {}).get("ozkaynak")
+    para = (fin or {}).get("fin_para") or info.get("financialCurrency")
+    mc = m["piyasa_degeri"]
+    if para not in (None, "TRY"):
+        uy.append(f"Finansal tablolar {para} cinsinden: F/K, PD/DD, FD/FAVÖK kullanılmadı")
+        m["pe"] = m["pb"] = m["ev_ebitda"] = m["roe"] = None
+    elif fin and mc and fin.get("ozkaynak") and fin["ozkaynak"] > 0:
+        m["pb"] = mc / fin["ozkaynak"]
+        if fin.get("ttm_kar") is not None:
+            m["pe"] = mc / fin["ttm_kar"] if fin["ttm_kar"] > 0 else None
+            m["roe"] = fin["ttm_kar"] / fin["ozkaynak"]
+    else:
+        uy.append("Finansal tablodan oran hesaplanamadı; Yahoo hazır oranı kullanıldı (düşük güven)")
+    for ad, yeni, eski in (("F/K", m["pe"], yf_pe), ("PD/DD", m["pb"], yf_pb)):
+        if yeni and eski and not (0.7 <= yeni / eski <= 1.4):
+            uy.append(f"{ad}: tablodan hesap {yeni:.2f}, Yahoo {eski:.2f} — kaynaklar uyuşmuyor, kontrol et")
+    # mantik kontrolu
+    for k, lo, hi in (("pb", 0.05, 15), ("pe", 1, 150), ("ev_ebitda", 0.5, 80)):
+        if m[k] is not None and not (lo <= m[k] <= hi):
+            uy.append(f"{k.upper()} olağandışı ({m[k]:.2f}) — veri şüpheli, kullanılmadı")
+            m[k] = None
+    return uy
+
+# ---------------- tek hisse: ham metrikler ----------------
+def ham(sembol, df, info, fin=None):
+    if df is None or len(df) < 120: return None
+    df = df.dropna(subset=["Close"])
+    c, h, l, v = df["Close"], df["High"], df["Low"], df["Volume"]
+    fiyat = float(c.iloc[-1])
+    macd = ema(c, 12) - ema(c, 26)
+    sig = ema(macd, 9)
+    hist = macd - sig
+    a, pdi, mdi = adx(h, l, c)
+    ret = c.pct_change().dropna()
+    dd = (c / c.rolling(252, min_periods=60).max() - 1).min()
+    mfm = ((c - l) - (h - c)) / (h - l).replace(0, np.nan)
+    cmf = (mfm * v).rolling(20).sum() / v.rolling(20).sum()
+    m = {
+        "sembol": sembol, "fiyat": fiyat,
+        "son_veri": str(df.index[-1])[:10],
+        "rsi": num(rsi(c).iloc[-1]),
+        "macd_hist": num(hist.iloc[-1]), "macd_hist_onceki": num(hist.iloc[-2]),
+        "ema20": num(ema(c, 20).iloc[-1]), "ema50": num(ema(c, 50).iloc[-1]),
+        "ema200": num(ema(c, 200).iloc[-1]) if len(c) >= 200 else None,
+        "adx": num(a.iloc[-1]), "pdi": num(pdi.iloc[-1]), "mdi": num(mdi.iloc[-1]),
+        "atr": num(atr(h, l, c).iloc[-1]),
+        "hacim_orani": num(v.tail(5).mean() / v.tail(60).mean()) if v.tail(60).mean() > 0 else None,
+        "cmf20": num(cmf.iloc[-1]),
+        "vol_yillik": num(ret.tail(252).std() * np.sqrt(252)),
+        "maks_dusus": num(dd),
+        "gunluk_tl_hacim": num((c * v).tail(20).mean()),
+        "getiri20": num(c.iloc[-1] / c.iloc[-21] - 1),
+        "destek": num(l.tail(60).min()), "direnc": num(h.tail(252).max()),
+        "pe": num(info.get("trailingPE")), "pb": num(info.get("priceToBook")),
+        "ev_ebitda": num(info.get("enterpriseToEbitda")),
+        "roe": num(info.get("returnOnEquity")), "borc_ozk": num(info.get("debtToEquity")),
+        "cari_oran": num(info.get("currentRatio")), "faal_nakit": num(info.get("operatingCashflow")),
+        "serbest_nakit": num(info.get("freeCashflow")),
+        "ciro_buyume": num(info.get("revenueGrowth")), "kar_buyume": num(info.get("earningsGrowth")),
+        "net_marj": num(info.get("profitMargins")),
+        "piyasa_degeri": num(info.get("marketCap")), "firma_degeri": num(info.get("enterpriseValue")),
+        "sektor": info.get("sector") or "Diger", "sanayi": info.get("industry") or "",
+        "ad": info.get("longName") or sembol,
+    }
+    m["banka"] = "bank" in m["sanayi"].lower() or m["sektor"] == "Financial Services"
+    m["uyarilar"] = oran_duzelt(m, info, fin)
+    m["_df"] = df
+    return m
+
+# ---------------- sektor medyanlari ----------------
+def medyanlar(hamlar):
+    df = pd.DataFrame(hamlar)
+    out = {"_tum": {}}
+    for k in ("pe", "pb", "ev_ebitda"):
+        s = df[k].where((df[k] > 0) & (df[k] < 200)).dropna()
+        out["_tum"][k] = float(s.median()) if len(s) else None
+    for sek, g in df.groupby("sektor"):
+        out[sek] = {}
+        for k in ("pe", "pb", "ev_ebitda"):
+            s = g[k].where((g[k] > 0) & (g[k] < 200)).dropna()
+            out[sek][k] = float(s.median()) if len(s) >= 4 else out["_tum"][k]
+    return out
+
+# ---------------- MOTOR 1: kalite ----------------
+def motor_kalite(m):
+    nakit_ok = None if m["faal_nakit"] is None else (1.0 if m["faal_nakit"] > 0 else 0.0)
+    ser_ok = None if m["serbest_nakit"] is None else (1.0 if m["serbest_nakit"] > 0 else 0.3)
+    items = [
+        (20, lin(m["roe"], 0.05, 0.30)),
+        (10, lin(m["net_marj"], 0.0, 0.15)),
+        (15, lin(m["borc_ozk"], 250, 40)),
+        (10, lin(m["cari_oran"], 0.8, 1.8)),
+        (12, nakit_ok), (5, ser_ok),
+        (14, lin(m["ciro_buyume"], 0.15, 0.70)),   # nominal; yuksek enflasyon nedeniyle esik yuksek
+        (14, lin(m["kar_buyume"], 0.0, 0.70)),
+    ]
+    if m["banka"]:  # bankalarda borc/cari oran anlamsiz
+        items = [(20, lin(m["roe"], 0.10, 0.40)), (10, lin(m["net_marj"], 0.0, 0.4)),
+                 (14, lin(m["ciro_buyume"], 0.15, 0.70)), (14, lin(m["kar_buyume"], 0.0, 0.70))]
+    return wscore(items)
+
+# ---------------- MOTOR 2: adil deger ----------------
+def motor_deger(m, med):
+    p = m["fiyat"]
+    md = med.get(m["sektor"]) or med["_tum"]
+    yontem = {}
+    if m["pe"] and m["pe"] > 0 and md.get("pe"):
+        yontem["F/K"] = p / m["pe"] * md["pe"]
+    if m["pb"] and m["pb"] > 0 and md.get("pb") and (m["roe"] or 0) > 0:
+        yontem["PD/DD"] = p / m["pb"] * md["pb"]
+    if (not m["banka"]) and m["ev_ebitda"] and m["ev_ebitda"] > 0 and md.get("ev_ebitda") \
+            and m["firma_degeri"] and m["piyasa_degeri"]:
+        net_borc = m["firma_degeri"] - m["piyasa_degeri"]
+        fair_ev = m["firma_degeri"] / m["ev_ebitda"] * md["ev_ebitda"]
+        f = p * (fair_ev - net_borc) / m["piyasa_degeri"]
+        if f > 0: yontem["FD/FAVOK"] = f
+    if len(yontem) < 2:
+        return None, 0.0, None   # tek yontemle adil deger iddia edilmez
+    vals = sorted(yontem.values())
+    adil = float(np.median(vals))
+    sonuc = {
+        "adil_deger": adil, "kotumser": vals[0], "iyimser": vals[-1],
+        "yontemler": {k: round(v, 2) for k, v in yontem.items()},
+        "iskonto": 1 - p / adil,
+        "iskonto_fiyatlari": {"%20": round(adil*0.8, 2), "%30": round(adil*0.7, 2), "%40": round(adil*0.6, 2)},
+        "yontem_sayisi": len(yontem),
+    }
+    puan = 100 * lin(sonuc["iskonto"], 0.0, 0.40)
+    kap = min(1.0, len(yontem) / 3)
+    return puan, kap, sonuc
+
+# ---------------- MOTOR 3: zamanlama ----------------
+def motor_zaman(m):
+    p = m["fiyat"]
+    trend = None
+    if m["ema50"] and m["ema200"]:
+        trend = (0.5 * (p > m["ema50"]) + 0.5 * (m["ema50"] > m["ema200"]))
+    r = m["rsi"]
+    rs = None if r is None else (0.6 if r < 30 else 1.0 if r <= 55 else 0.6 if r <= 70 else 0.2)
+    mc = None
+    if m["macd_hist"] is not None and m["macd_hist_onceki"] is not None:
+        mc = 0.5 * (m["macd_hist"] > 0) + 0.5 * (m["macd_hist"] > m["macd_hist_onceki"])
+    ad = None
+    if m["adx"] is not None and m["pdi"] is not None:
+        ad = (0.5 if m["adx"] > 20 else 0.0) + (0.5 if m["pdi"] > m["mdi"] else 0.0)
+    hc = lin(m["hacim_orani"], 0.8, 1.6)
+    bolge = None
+    if m["ema50"]:
+        bolge = lin(abs(p / m["ema50"] - 1), 0.12, 0.02)
+    puan, kap = wscore([(25, trend), (20, rs), (20, mc), (15, ad), (10, hc), (10, bolge)])
+    return puan, kap
+
+# ---------------- MOTOR 4: risk (yuksek = guvenli) ----------------
+def motor_risk(m):
+    liq = None
+    if m["gunluk_tl_hacim"]:
+        liq = lin(np.log10(max(m["gunluk_tl_hacim"], 1)), 6.3, 8.0)   # ~2M TL -> 100M TL
+    puan, kap = wscore([
+        (30, lin(m["vol_yillik"], 0.60, 0.25)),
+        (25, lin(-m["maks_dusus"] if m["maks_dusus"] is not None else None, 0.50, 0.15)),
+        (25, liq),
+        (20, None if m["banka"] else lin(m["borc_ozk"], 250, 40)),
+    ])
+    return puan, kap
+
+def risk_plani(m, sermaye_risk=0.01, maks_pozisyon=0.10):
+    p, a = m["fiyat"], m["atr"]
+    if not a: return None
+    stop = p - 2 * a
+    if m["destek"] and m["destek"] < p: stop = max(stop, m["destek"] * 0.98)
+    mesafe = (p - stop) / p
+    if mesafe <= 0: return None
+    poz = min(maks_pozisyon, sermaye_risk / mesafe)
+    return {"zarar_kes": round(stop, 2), "zarar_mesafe": round(mesafe, 4),
+            "onerilen_pozisyon_orani": round(poz, 4),
+            "not": "Sermayenin %1'ini riske atan boyut, tek hisse en fazla %10"}
+
+# ---------------- MOTOR 5: para akisi ----------------
+def motor_akis(m):
+    puan, kap = wscore([(60, lin(m["cmf20"], -0.15, 0.20)), (40, lin(m["hacim_orani"], 0.7, 1.6))])
+    return puan, kap
+
+
+# ---------------- hisse detay sayfasi verisi ----------------
+def detay(df, m):
+    c, h, l, v = df["Close"], df["High"], df["Low"], df["Volume"]
+    p = m["fiyat"]
+    ret = c.pct_change().dropna()
+    r = lambda x, d=2: None if x is None or not np.isfinite(x) else round(float(x), d)
+    sma = lambda n: c.rolling(n).mean()
+    sev = []
+    for ad, ser in (("EMA 21", ema(c, 21)), ("SMA 20", sma(20)), ("SMA 50", sma(50)), ("SMA 200", sma(200))):
+        x = ser.iloc[-1]
+        if np.isfinite(x): sev.append({"ad": ad, "seviye": r(x), "uzaklik": r(p / x - 1, 4)})
+    s50, s200 = sma(50), sma(200)
+    kes = None
+    if s200.notna().sum() > 5:
+        up = (s50 > s200)[s200.notna()]
+        ch = up.ne(up.shift()).iloc[1:]
+        idx = ch[ch].index
+        if len(idx):
+            kes = {"tur": "Altın Kesişim" if up.iloc[-1] else "Ölüm Kesişimi", "tarih": str(idx[-1])[:10]}
+    mid, sd = sma(20), c.rolling(20).std()
+    ust, alt = mid + 2 * sd, mid - 2 * sd
+    pctb = (c - alt) / (ust - alt)
+    dd = c / c.cummax() - 1
+    gun = (c.index[-1] - c.index[0]).days
+    cagr = (c.iloc[-1] / c.iloc[0]) ** (365.25 / gun) - 1 if gun > 365 else None
+    maxdd = dd.min()
+    ath_i = c.idxmax()
+    tl = (c * v).tail(20)
+    amihud = (ret.tail(20).abs().values / tl.iloc[-len(ret.tail(20)):].replace(0, np.nan).values).mean() * 1e6 * 100
+    son1y = ret.tail(252)
+    # aylik duzenli yatirim (DCA) son 12 ay, 2.500 TL
+    aylik = c.tail(260).resample("MS").first().dropna().tail(12)
+    dca = None
+    if len(aylik) >= 6:
+        yat = 2500 * len(aylik); lot = (2500 / aylik).sum()
+        dca = {"ay": len(aylik), "yatirilan": yat, "deger": r(lot * p), "getiri": r(lot * p / yat - 1, 4), "ort_maliyet": r(yat / lot)}
+    graham = None
+    eps = p / m["pe"] if m["pe"] else None
+    bv = p / m["pb"] if m["pb"] else None
+    if eps and bv and eps > 0 and bv > 0 and not m["banka"]:
+        gv = (22.5 * eps * bv) ** 0.5
+        graham = {"deger": r(gv), "iskonto": r(1 - p / gv, 4)}
+    senaryo = None
+    if eps and eps > 0:
+        senaryo = [{"fk": k, "fiyat": r(eps * k), "fark": r(eps * k / p - 1, 4)} for k in (8, 10, 12)]
+    mc = m["piyasa_degeri"]
+    return {
+        "gunluk_degisim": r(c.iloc[-1] / c.iloc[-2] - 1, 4),
+        "piyasa_degeri": mc, "net_kar_12ay": m.get("ttm_kar"), "ozkaynak": m.get("ozkaynak"),
+        "graham": graham, "kazanc_verimi": r(1 / m["pe"], 4) if m["pe"] else None, "fk_senaryo": senaryo,
+        "ortalamalar": sev, "kesisim": kes, "mayer": r(p / s200.iloc[-1]) if np.isfinite(s200.iloc[-1]) else None,
+        "bollinger": {"pctb": r(pctb.iloc[-1]), "bant_genislik": r(((ust - alt) / mid).iloc[-1], 4)},
+        "macd_hist": r(m["macd_hist"], 3), "rsi": r(m["rsi"], 1),
+        "zirve_52h": r(c.tail(252).max()), "dip_52h": r(c.tail(252).min()),
+        "ath": r(c.max()), "ath_uzaklik": r(p / c.max() - 1, 4), "ath_gun": int(len(c) - 1 - c.index.get_loc(ath_i)),
+        "atl": r(c.min()), "veri_yil": r(gun / 365.25, 1),
+        "toplam_getiri": r(c.iloc[-1] / c.iloc[0] - 1, 4), "yillik_bilesik": r(cagr, 4),
+        "maks_dusus": r(maxdd, 4), "mevcut_dusus": r(dd.iloc[-1], 4), "calmar": r(cagr / abs(maxdd)) if cagr is not None and maxdd < 0 else None,
+        "var95_gunluk": r(np.percentile(ret.tail(504), 5), 4), "oynaklik": r(m["vol_yillik"], 4),
+        "amihud_1mn": r(amihud, 3), "tavan_1y": int((son1y >= 0.095).sum()), "taban_1y": int((son1y <= -0.095).sum()),
+        "hacim_20g_orani": r(m["hacim_orani"]), "dca_12ay": dca,
+        "gecmis": [r(x) for x in c.tail(130).values],   # son ~6 ay kapanis (mini grafik)
+    }
+
+
+# ---------------- TUZAK FILTRELERI ----------------
+def tuzaklar(m, vd, d, hb=None):
+    """Her kayit: {kod, aciklama, siddet}. siddet 'ele' -> portfoye girmez, 'uyari' -> puan duser/not edilir."""
+    t = []
+    def ekle(kod, ac, sid): t.append({"kod": kod, "aciklama": ac, "siddet": sid})
+    p = m["fiyat"]
+    if (m["gunluk_tl_hacim"] or 0) < 5e6:
+        ekle("likidite", "Günlük işlem hacmi 5 Mn ₺'nin altında: çıkış zor, fiyat kolay oynar", "ele")
+    if m["ema200"] and m["ema50"] and p < m["ema200"] and m["ema50"] < m["ema200"] \
+            and (m["mdi"] or 0) > (m["pdi"] or 0) and (m["adx"] or 0) > 25:
+        ekle("dusen_bicak", "Güçlü düşüş trendi (fiyat < SMA200, SMA50 < SMA200, ADX>25): ucuz görünüp düşmeye devam edebilir", "ele")
+    if not m["banka"]:
+        if (m["ttm_kar"] or 0) > 0 and m["faal_nakit"] is not None and m["faal_nakit"] < 0:
+            ekle("nakit_kalitesi", "Kâr pozitif ama faaliyet nakit akışı negatif: kâr kâğıt üstünde olabilir", "ele")
+        if (m["borc_ozk"] or 0) > 250 and m["cari_oran"] is not None and m["cari_oran"] < 1:
+            ekle("borc", "Borç/özkaynak çok yüksek ve cari oran 1'in altında: finansman riski", "ele")
+        elif (m["borc_ozk"] or 0) > 150:
+            ekle("borc_uyari", "Borç/özkaynak yüksek (%.0f)" % m["borc_ozk"], "uyari")
+        if (m["net_marj"] or 0) > 0.35:
+            ekle("kar_sisme", "Net kâr marjı olağandışı yüksek: enflasyon muhasebesinin parasal kazancı veya tek seferlik gelir olabilir", "uyari")
+    if vd:
+        if vd["iskonto"] > 0.30 and ((m["kar_buyume"] is not None and m["kar_buyume"] < -0.20) or (m["roe"] is not None and m["roe"] < 0.05)):
+            ekle("deger_tuzagi", "İskontolu görünüyor ama kâr düşüyor veya özkaynak getirisi çok zayıf: klasik değer tuzağı", "ele")
+        if vd["iskonto"] > 0.70:
+            ekle("asiri_iskonto", "İskonto %70'in üstünde: adil değer büyük ihtimalle güvenilmez, KAP'tan elle doğrula", "uyari")
+        if vd["kotumser"] > 0 and vd["iyimser"] / vd["kotumser"] > 3:
+            ekle("belirsiz_deger", "Değerleme yöntemleri birbirinden çok farklı sonuç veriyor", "uyari")
+    if d:
+        if (d["tavan_1y"] + d["taban_1y"]) >= 12:
+            ekle("manipulasyon", "Son 1 yılda çok sık tavan/taban: aşırı spekülatif", "ele")
+        elif (d["tavan_1y"] + d["taban_1y"]) >= 6:
+            ekle("spekulatif", "Sık tavan/taban görülüyor", "uyari")
+    if (m["getiri20"] or 0) > 0.60 and (m["rsi"] or 0) > 80:
+        ekle("sisirme", "20 günde %60'tan fazla yükselmiş ve RSI>80: tepe alma riski", "ele")
+    if hb:
+        kat = set(hb.get("kategoriler", []))
+        if "konkordato" in kat:
+            ekle("konkordato", "KAP'ta yeniden yapılandırma/konkordato/iflas/tasfiye ifadesi geçen bildirim var: bildirimi mutlaka oku", "ele")
+        if "bedelli" in kat:
+            ekle("bedelli", "Son 60 günde bedelli sermaye artırımı bildirimi: seyrelme ve finansman ihtiyacı", "uyari")
+        if "dava" in kat:
+            ekle("dava", "Son 60 günde dava/soruşturma/ceza bildirimi var", "uyari")
+        if (hb.get("yz") or {}).get("etki") == "olumsuz":
+            ekle("haber_olumsuz", "Haber/KAP analizi olumsuz: " + (hb["yz"].get("ozet") or "")[:140], "uyari")
+    if m.get("uyarilar"):
+        ekle("veri", "Veri kaynakları uyuşmuyor veya şüpheli: sonuç düşük güvenli", "uyari")
+    return t
+
+ETIKET_K = {"konkordato": "yeniden yapılandırma/iflas", "geri_alim": "pay geri alımı", "yeni_is": "yeni iş ilişkisi",
+            "bedelsiz": "bedelsiz sermaye artırımı", "bedelli": "bedelli sermaye artırımı", "tahsisli": "tahsisli sermaye artırımı",
+            "sermaye_artirimi": "sermaye artırımı", "ortaklik": "ortaklık/iştirak", "temettu": "temettü", "dava": "dava/soruşturma",
+            "borclanma": "borçlanma aracı"}
+
+def ozet_yaz(r, m):
+    """Kural tabanli Turkce analiz ozeti (API gerektirmez)."""
+    g, M, v = [], r["motorlar"], r["adil_deger"]
+    if m["roe"] is not None and m["roe"] > 0.2: g.append("özkaynak getirisi güçlü (%%%.0f)" % (m["roe"] * 100))
+    if m["borc_ozk"] is not None and m["borc_ozk"] < 80 and not m["banka"]: g.append("borçluluk düşük")
+    if m["faal_nakit"] is not None and m["faal_nakit"] > 0: g.append("faaliyet nakit akışı pozitif")
+    if v and v["iskonto"] > 0.2: g.append("adil değerine göre %%%.0f iskontolu" % (v["iskonto"] * 100))
+    if M["zamanlama"] and M["zamanlama"] >= 60: g.append("teknik görünüm olumlu")
+    z = [x["aciklama"] for x in r.get("tuzaklar", [])]
+    if M["risk"] is not None and M["risk"] < 45: z.append("risk skoru düşük (oynaklık/düşüş/likidite)")
+    if M["zamanlama"] is not None and M["zamanlama"] < 40: z.append("zamanlama zayıf, alım için acele etme")
+    hb = r.get("haber")
+    h_ = ""
+    if hb and hb.get("kategoriler"):
+        h_ = " Son 60 gün KAP: " + ", ".join(ETIKET_K.get(k, k) for k in hb["kategoriler"] if k != "finansal_rapor") + "."
+    if hb and hb.get("yz") and hb["yz"].get("ozet"):
+        h_ += " Haber analizi: " + hb["yz"]["ozet"]
+    a = ("Güçlü yanları: " + ", ".join(g) + ". ") if g else "Belirgin bir güçlü yanı yok. "
+    b = ("Dikkat: " + "; ".join(z) + ".") if z else "Belirgin bir tuzak işareti bulunmadı."
+    return a + b + h_
+
+# ---------------- birlestirme ----------------
+def siniflandir(final, q, v_iskonto, t, r, kapsama, yakin_bolge):
+    if kapsama < 0.60 or q is None or r is None:
+        return "Veri yetersiz"
+    if r < 30 or q < 40: return "Uzak dur"
+    d = v_iskonto if v_iskonto is not None else -1
+    if final >= 80 and q >= 70 and d >= 0.30 and (t or 0) >= 55 and r >= 55: return "Çok güçlü aday"
+    if final >= 70 and q >= 60 and d >= 0.20 and r >= 45: return "Güçlü aday"
+    if q >= 55 and d >= 0.15 and (t or 0) >= 50 and yakin_bolge: return "Kademeli alım bölgesi"
+    if q >= 55: return "Takip et"
+    return "Bekle"
+
+def analiz_et(hamlar, haber=None):
+    med = medyanlar(hamlar)
+    sonuc = []
+    mm = {x["sembol"]: x for x in hamlar}
+    for m in hamlar:
+        q, qk = motor_kalite(m)
+        v, vk, vd = motor_deger(m, med)
+        t, tk = motor_zaman(m)
+        r, rk = motor_risk(m)
+        f, fk = motor_akis(m)
+        # eksik veri cezasi: agirlikli kapsama
+        agir = [(0.30, q, qk), (0.30, v, vk), (0.20, t, tk), (0.20, r, rk)]
+        kapsama = sum(w * k for w, _, k in agir)
+        if v is None: kapsama = min(kapsama, 0.5)   # adil deger yoksa listeye girmez
+        top = sum(w * (s if s is not None else 0) * (k) for w, s, k in agir)
+        final = top
+        hb = (haber or {}).get(m["sembol"])
+        if hb and v is not None:
+            final = max(0.0, min(100.0, final + hb.get("kap_skoru", 0)))   # KAP/haber etkisi: -5..+5 puan
+        yakin = bool(m["ema50"]) and abs(m["fiyat"] / m["ema50"] - 1) <= 0.06
+        sinif = siniflandir(final, q, vd["iskonto"] if vd else None, t, r, kapsama, yakin)
+        sonuc.append({
+            "sembol": m["sembol"], "ad": m["ad"], "sektor": m["sektor"],
+            "fiyat": round(m["fiyat"], 2), "son_veri": m["son_veri"],
+            "puan": round(final, 1), "sinif": sinif, "veri_kapsami": round(kapsama, 2),
+            "motorlar": {
+                "kalite": None if q is None else round(q, 1),
+                "deger": None if v is None else round(v, 1),
+                "zamanlama": None if t is None else round(t, 1),
+                "risk": None if r is None else round(r, 1),
+                "para_akisi": None if f is None else round(f, 1),
+            },
+            "adil_deger": vd,
+            "risk_plani": risk_plani(m),
+            "gostergeler": {k: (None if m[k] is None else round(m[k], 3)) for k in
+                            ("rsi", "adx", "cmf20", "hacim_orani", "vol_yillik", "maks_dusus",
+                             "pe", "pb", "ev_ebitda", "roe", "borc_ozk", "ciro_buyume", "kar_buyume")},
+            "haber": hb,
+            "uyarilar": m.get("uyarilar", []),
+            "detay": detay(m["_df"], m) if m.get("_df") is not None else None,
+            "yok_veri": ["AKD / aracı kurum dağılımı", "Takas", "Kademe (derinlik)"],
+        })
+    for r in sonuc:
+        m = mm[r["sembol"]]
+        r["tuzaklar"] = tuzaklar(m, r["adil_deger"], r["detay"], r.get("haber"))
+        if r["sinif"] in ("Çok güçlü aday", "Güçlü aday", "Kademeli alım bölgesi", "Takip et") \
+                and any(x["siddet"] == "ele" for x in r["tuzaklar"]):
+            r["sinif"] = "Tuzak şüphesi"
+        elif r["tuzaklar"]:
+            r["puan"] = round(max(0, r["puan"] - 3 * sum(1 for x in r["tuzaklar"] if x["siddet"] == "uyari")), 1)
+        r["ozet"] = ozet_yaz(r, m)
+    sira = {"Çok güçlü aday": 0, "Güçlü aday": 1, "Kademeli alım bölgesi": 2, "Takip et": 3,
+            "Bekle": 4, "Tuzak şüphesi": 5, "Uzak dur": 6, "Veri yetersiz": 7}
+    sonuc.sort(key=lambda x: (sira[x["sinif"]], -x["puan"]))
+    return sonuc
+
+
+# ---------------- MODEL PORTFOY ----------------
+KURALLAR = [
+    "Yalnızca 'Çok güçlü', 'Güçlü' veya 'Kademeli alım' sınıfı, veri kapsamı ≥ %80 ve tuzak taramasını geçen hisseler girer",
+    "En fazla 10 hisse, bir sektörden en fazla 3 hisse, tek hisse en fazla %15",
+    "Ağırlık düşük oynaklığa daha çok pay verir (ters oynaklık); en az %10 nakit",
+    "Uygun aday azsa fazlası nakitte kalır; hiç aday yoksa portföy tamamen nakittir",
+    "Mevcut hisse puanı 60'ın altına düşerse, 'Uzak dur', 'Tuzak şüphesi' veya 'Veri yetersiz' olursa çıkarılır (gereksiz al-sat olmasın diye aksi halde korunur)",
+]
+
+def model_portfoy(sonuc, onceki, bugun):
+    by = {x["sembol"]: x for x in sonuc}
+    eski = {p["sembol"]: p for p in (onceki or {}).get("pozisyonlar", [])}
+    ok_sinif = ("Çok güçlü aday", "Güçlü aday", "Kademeli alım bölgesi")
+    cikar = {"Uzak dur", "Tuzak şüphesi", "Veri yetersiz"}
+    secilen, cikanlar = [], []
+    for s_, p in eski.items():
+        x = by.get(s_)
+        if x and x["puan"] >= 60 and x["sinif"] not in cikar:
+            secilen.append(s_)
+        else:
+            sebep = "Hisse taramada yok" if not x else f"Puan {x['puan']}, sınıf '{x['sinif']}'"
+            cikanlar.append({"sembol": s_, "sebep": sebep})
+    sek = {}
+    for s_ in secilen: sek[by[s_]["sektor"]] = sek.get(by[s_]["sektor"], 0) + 1
+    aday = [x for x in sonuc if x["sinif"] in ok_sinif and x["veri_kapsami"] >= 0.8
+            and x["risk_plani"] and x["adil_deger"] and x["sembol"] not in secilen]
+    for x in sorted(aday, key=lambda z: -z["puan"]):
+        if len(secilen) >= 10: break
+        if sek.get(x["sektor"], 0) >= 3: continue
+        secilen.append(x["sembol"]); sek[x["sektor"]] = sek.get(x["sektor"], 0) + 1
+    if not secilen:
+        return {"olusturma": bugun, "nakit_orani": 1.0, "pozisyonlar": [], "sektor_dagilimi": {}, "cikanlar": cikanlar,
+                "kurallar": KURALLAR, "not": "Şu an kriterleri geçen hisse yok: tamamen nakitte kal."}
+    yatirim = min(0.90, 0.18 * len(secilen))
+    ters = {s_: 1 / max(by[s_]["gostergeler"].get("vol_yillik") or 0.4, 0.15) for s_ in secilen}
+    w = {s_: yatirim * ters[s_] / sum(ters.values()) for s_ in secilen}
+    for _ in range(3):
+        w = {k: min(0.15, max(0.04, v)) for k, v in w.items()}
+        top = sum(w.values())
+        w = {k: v * yatirim / top for k, v in w.items()}
+    poz = []
+    for s_ in secilen:
+        x = by[s_]; o = eski.get(s_, {})
+        giris = o.get("giris_fiyati", x["fiyat"])
+        poz.append({"sembol": s_, "ad": x["ad"], "sektor": x["sektor"], "agirlik": round(w[s_], 4),
+                    "giris_tarihi": o.get("giris_tarihi", bugun), "giris_fiyati": giris,
+                    "fiyat": x["fiyat"], "getiri": round(x["fiyat"] / giris - 1, 4),
+                    "hedef": round(x["adil_deger"]["adil_deger"], 2), "zarar_kes": x["risk_plani"]["zarar_kes"],
+                    "puan": x["puan"], "sinif": x["sinif"], "ozet": x["ozet"]})
+    poz.sort(key=lambda z: -z["agirlik"])
+    sd = {}
+    for q in poz: sd[q["sektor"]] = round(sd.get(q["sektor"], 0) + q["agirlik"], 4)
+    return {"olusturma": bugun, "nakit_orani": round(1 - sum(q["agirlik"] for q in poz), 4),
+            "pozisyonlar": poz, "sektor_dagilimi": sd, "cikanlar": cikanlar, "kurallar": KURALLAR}
+
+def yz_yorum(portfoy, tuzak_sayisi):
+    """Opsiyonel: ANTHROPIC_API_KEY varsa Claude'a portfoyu elestirtir. Yoksa None."""
+    anahtar = os.environ.get("ANTHROPIC_API_KEY")
+    if not anahtar: return None
+    import urllib.request
+    veri = {"nakit_orani": portfoy["nakit_orani"], "elenen_tuzak_hisse_sayisi": tuzak_sayisi,
+            "sektor_dagilimi": portfoy.get("sektor_dagilimi"),
+            "pozisyonlar": [{k: p[k] for k in ("sembol", "sektor", "agirlik", "puan", "getiri", "ozet")} for p in portfoy["pozisyonlar"]]}
+    istek = ("Aşağıdaki BIST model portföyü bir kural tabanlı sistem üretti. SADECE verilen verilere dayan, "
+             "yeni rakam veya haber uydurma. Türkçe, en fazla 180 kelime yaz: (1) portföyün genel riski ve yoğunlaşma, "
+             "(2) en zayıf 2 pozisyon ve neden, (3) elle doğrulanması gereken noktalar (AKD, takas, KAP). "
+             "Getiri garantisi verme, al-sat emri verme.\n\n" + json.dumps(veri, ensure_ascii=False))
+    try:
+        r = urllib.request.Request("https://api.anthropic.com/v1/messages",
+            data=json.dumps({"model": "claude-sonnet-5-5", "max_tokens": 700,
+                             "messages": [{"role": "user", "content": istek}]}).encode(),
+            headers={"content-type": "application/json", "x-api-key": anahtar, "anthropic-version": "2023-06-01"})
+        j = json.load(urllib.request.urlopen(r, timeout=60))
+        return "".join(b.get("text", "") for b in j.get("content", []))
+    except Exception as e:
+        print("YZ yorumu alinamadi:", e); return None
+
+def main():
+    yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hisseler.txt")
+    semboller = [s.strip().upper() for s in open(yol, encoding="utf-8") if s.strip() and not s.startswith("#")]
+    hamlar, hatali = [], []
+    for s in semboller:
+        try:
+            df, info, fin = veri_al(s)
+            m = ham(s, df, info, fin)
+            (hamlar if m else hatali).append(m if m else s)
+        except Exception as e:
+            hatali.append(s)
+    haber, haber_ozet = None, None
+    try:
+        hj = json.load(open("haber.json", encoding="utf-8"))
+        haber, haber_ozet = hj.get("hisseler"), {"guncelleme": hj.get("guncelleme"), "kaynaklar": hj.get("kaynaklar"), "yz_aktif": hj.get("yz_aktif")}
+    except Exception:
+        pass
+    sonuc = analiz_et(hamlar, haber) if hamlar else []
+    onceki = None
+    try:
+        onceki = json.load(open("analiz.json", encoding="utf-8")).get("model_portfoy")
+    except Exception:
+        pass
+    bugun = dt.datetime.utcnow().strftime("%Y-%m-%d")
+    portfoy = model_portfoy(sonuc, onceki, bugun)
+    yz = yz_yorum(portfoy, sum(1 for x in sonuc if x["sinif"] == "Tuzak şüphesi")) if portfoy["pozisyonlar"] else None
+    cikti = {
+        "guncelleme": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
+        "kaynak": "Yahoo Finance (BIST fiyatları gecikmeli, temel veriler bildirim tarihine bağlı)",
+        "uyari": "Yatırım tavsiyesi değildir. Garanti getiri vermez. Karar öncesi KAP raporlarını kontrol edin.",
+        "taranan": len(hamlar), "veri_alinamayan": hatali,
+        "haber_durumu": haber_ozet,
+        "model_portfoy": portfoy,
+        "yz_yorum": yz or "Yapay zeka yorumu kapalı (API anahtarı yok). Aşağıdaki özetler kural tabanlıdır.",
+        "yz_aktif": bool(yz),
+        "hisseler": sonuc,
+    }
+    with open("analiz.json", "w", encoding="utf-8") as f:
+        json.dump(cikti, f, ensure_ascii=False, indent=1)
+    print("Tamam:", len(hamlar), "hisse,", len(hatali), "veri alinamadi")
+
+if __name__ == "__main__":
+    main()
