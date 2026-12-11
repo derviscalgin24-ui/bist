@@ -1,8 +1,8 @@
 kullanilan: haber_motoru5.py analiz_motoru4.py
   KAP TUPRS: CompanyNotFoundError: Company not found in KAP member list: 'TUPRS'
-  KAP ALARK: CompanyNotFoundError: Company not found in KAP member list: 'ALARK'
-  KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
   KAP BIMAS: CompanyNotFoundError: Company not found in KAP member list: 'BIMAS'
+  KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
+  KAP ASELS: CompanyNotFoundError: Company not found in KAP member list: 'ASELS'
 Tamam: 13 hisse, yz: 0
 haber cikis kodu: 0
 Tamam: 57 hisse, 0 veri alinamadi
