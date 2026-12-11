@@ -1,0 +1,192 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f1419"><link rel="manifest" href="manifest2.webmanifest">
+<link rel="icon" href="icon-192.png"><title>BIST PRO Terminal</title>
+<style>
+:root{--bg:#0f1419;--kart:#1a222c;--yz:#e8edf2;--sl:#8b98a5;--ac:#3ecf8e;--rd:#ff6b6b;--sr:#f5c542}
+@media(prefers-color-scheme:light){:root{--bg:#f4f6f8;--kart:#fff;--yz:#15202b;--sl:#5b6b7a;--ac:#12a566}}
+*{box-sizing:border-box}body{margin:0;font:15px system-ui,sans-serif;background:var(--bg);color:var(--yz);padding-bottom:env(safe-area-inset-bottom)}
+header{padding:calc(12px + env(safe-area-inset-top)) 14px 4px}h1{font-size:18px;margin:0}small{color:var(--sl)}
+#q{width:calc(100% - 28px);margin:8px 14px 0;padding:10px 12px;border-radius:10px;border:1px solid var(--sl);background:var(--kart);color:var(--yz);font-size:15px}
+#f{display:flex;gap:6px;overflow-x:auto;padding:8px 14px}
+#f button{white-space:nowrap;border:1px solid var(--sl);background:none;color:var(--yz);border-radius:16px;padding:6px 12px;font-size:14px}
+#f button.on{background:var(--ac);color:#000;border-color:var(--ac)}
+.k{background:var(--kart);margin:8px 14px;border-radius:12px;padding:12px}
+.s{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.t{font-weight:700;font-size:16px}.p{font-size:20px;font-weight:700;color:var(--ac)}
+.c{font-size:11px;padding:2px 8px;border-radius:10px;background:var(--ac);color:#000;margin-left:4px}
+.st{background:none;border:0;font-size:22px;color:var(--sl);padding:0 4px}.st.on{color:var(--sr)}
+.m{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:8px;text-align:center;font-size:11px;color:var(--sl)}
+.m b{display:block;font-size:14px;color:var(--yz)}
+.d{display:none;margin-top:10px;font-size:13px;line-height:1.55}.k.a .d{display:block}
+.u{color:var(--sr)}.y{color:var(--rd)}
+#o{position:fixed;inset:0;background:var(--bg);overflow:auto;display:none;z-index:9;padding:calc(10px + env(safe-area-inset-top)) 14px 40px}
+#o .b{background:none;border:1px solid var(--sl);color:var(--yz);border-radius:16px;padding:6px 14px;font-size:14px}
+#o h2{font-size:15px;margin:18px 0 6px;color:var(--ac)}
+#o table{width:100%;border-collapse:collapse;font-size:13px}#o td{padding:5px 0;border-bottom:1px solid #8883}
+#o td:last-child{text-align:right}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:8px}.g>div{background:var(--kart);border-radius:10px;padding:8px;font-size:12px;color:var(--sl)}
+.g b{display:block;font-size:16px;color:var(--yz)}
+.ps{color:var(--ac)}.ng{color:var(--rd)}
+.w{font-size:11px;color:var(--sl);padding:10px 14px 30px}
+#i{display:none;margin:8px 14px;padding:10px;border:1px dashed var(--ac);border-radius:10px;font-size:13px}
+</style></head><body>
+<header><h1>BIST PRO TERMİNAL</h1><small id="g">Yükleniyor…</small></header>
+<div id="i">📲 Uygulama gibi kullanmak için Chrome menüsü (⋮) → <b>Ana ekrana ekle</b> / <b>Uygulamayı yükle</b>.
+<button onclick="this.parentNode.remove();localStorage.setItem('ipucu','1')">Tamam</button></div>
+<input id="q" placeholder="Hisse ara (örn. THYAO)" oninput="ciz()">
+<div id="f"></div><div id="l"></div><div class="w" id="w"></div><div id="o"></div>
+<script>
+const SINIF=["Sinyaller","Model Portföy","Haber Radarı","Tümü","⭐ Takip","Tuzak şüphesi","Çok güçlü aday","Güçlü aday","Kademeli alım bölgesi","Takip et","Bekle","Uzak dur","Veri yetersiz"];
+let D=null,sec="Sinyaller",T=[];
+const AKR=a=>a.startsWith("AL")?"#2ecc71":a.startsWith("SAT")?"#ff5a5f":(a=="İZLE"||a=="TUT")?"#4aa3ff":a=="BEKLE"?"#f1c40f":"#ff5a5f";
+const RENK={"yeşil":"#2ecc71","sarı":"#f1c40f","kırmızı":"#ff5a5f","gri":"#7f8c8d"};
+try{T=JSON.parse(localStorage.getItem("takip")||"[]")}catch(e){}
+const kaydet=()=>{try{localStorage.setItem("takip",JSON.stringify(T))}catch(e){}};
+const n=(x,d=2)=>x==null?"—":Number(x).toFixed(d);
+function yildiz(s,ev){ev.stopPropagation();T=T.includes(s)?T.filter(x=>x!=s):[...T,s];kaydet();ciz()}
+
+const yz=(x,d=1)=>x==null?"—":"%"+(x*100).toFixed(d);
+const sg=x=>x==null?"":(x>=0?"ps":"ng");
+function grafik(a){if(!a||a.length<2)return"";const mn=Math.min(...a),mx=Math.max(...a),W=320,H=70;
+ const p=a.map((y,i)=>(i*W/(a.length-1)).toFixed(1)+","+(H-(y-mn)/(mx-mn||1)*H).toFixed(1)).join(" ");
+ return `<svg viewBox="0 0 ${W} ${H}" width="100%" height="80"><polyline points="${p}" fill="none" stroke="var(--ac)" stroke-width="2"/></svg>`}
+function ac(s,k){
+ const h=D.hisseler.find(x=>x.sembol==s),d=h.detay||{},v=h.adil_deger,r=h.risk_plani,M=h.motorlar,gs=h.gostergeler||{};
+ const T2=(a)=>`<table>${a.filter(Boolean).map(([k,x,c])=>`<tr><td>${k}</td><td class="${c||""}">${x}</td></tr>`).join("")}</table>`;
+ o.innerHTML=`<button class="b" onclick="o.style.display='none';document.body.style.overflow=''">← Geri</button>
+ <h1 style="margin-top:12px">${h.sembol} <span class="c" style="background:${RENK[SY(h).renk]}">${SY(h).seviye}</span></h1>
+ <div class="k" style="margin:8px 0;border-left:6px solid ${RENK[SY(h).renk]}"><b style="font-size:17px">${SY(h).aksiyon||h.sinif}</b>${(SY(h).gerekce||[]).map(x=>`<div style="font-size:13px;margin-top:5px;line-height:1.45">• ${x}</div>`).join("")}<small style="display:block;margin-top:8px">Sistem sinyali kural tabanlıdır; yatırım tavsiyesi değildir. AKD/takas ve KAP'ı elle teyit et.</small></div><small>${h.ad} · ${h.sektor}</small>
+ <div class="g" style="margin-top:10px"><div><b>${h.fiyat} ₺</b>Fiyat (${h.son_veri})</div><div><b class="${sg(d.gunluk_degisim)}">${yz(d.gunluk_degisim,2)}</b>Günlük değişim</div>
+ <div><b>${d.piyasa_degeri?(d.piyasa_degeri/1e9).toFixed(2)+" Mr ₺":"—"}</b>Piyasa değeri</div><div><b>${d.net_kar_12ay?(d.net_kar_12ay/1e9).toFixed(2)+" Mr ₺":"—"}</b>Net kâr (son 12 ay)</div>
+ <div><b>${n(gs.pe,1)}</b>F/K</div><div><b>${n(gs.pb)}</b>PD/DD</div></div>
+ <h2>Sağlık skoru: ${h.puan}/100</h2>${T2([["Kalite",n(M.kalite,0)],["Değerleme",n(M.deger,0)],["Zamanlama",n(M.zamanlama,0)],["Risk (yüksek=güvenli)",n(M.risk,0)],["Para akışı",n(M.para_akisi,0)],["Veri kapsamı","%"+Math.round(h.veri_kapsami*100)]])}
+ <h2>Değerleme</h2>${T2([v&&["Adil değer (çoklu yöntem)",n(v.adil_deger)+" ₺"],v&&["İskonto","%"+n(v.iskonto*100,1),sg(v.iskonto)],v&&["Kötümser / İyimser",n(v.kotumser)+" / "+n(v.iyimser)],
+  v&&["Güvenlik marjı alım fiyatı %20/%30/%40",v.iskonto_fiyatlari["%20"]+" / "+v.iskonto_fiyatlari["%30"]+" / "+v.iskonto_fiyatlari["%40"]],
+  d.graham&&["Graham adil değeri",d.graham.deger+" ₺ (iskonto "+yz(d.graham.iskonto,0)+")"],d.kazanc_verimi!=null&&["Kazanç verimi (1/FK)",yz(d.kazanc_verimi)],
+  ...(d.fk_senaryo||[]).map(x=>["F/K "+x.fk+" senaryosu",x.fiyat+" ₺ ("+yz(x.fark,0)+")",sg(x.fark)])])}
+ ${!v?"<small>Adil değer hesaplanamadı (yetersiz veya şüpheli veri).</small>":""}
+ <h2>Tuzak kontrolü</h2>${(h.tuzaklar||[]).length?h.tuzaklar.map(t=>`<div class="${t.siddet=='ele'?'y':'u'}" style="font-size:13px;margin:4px 0">${t.siddet=='ele'?'⛔ ELE':'⚠ Uyarı'}: ${t.aciklama}</div>`).join(""):'<small>Belirgin tuzak işareti bulunmadı.</small>'}
+ ${h.ozet?`<div style="font-size:13px;margin-top:8px;line-height:1.5">${h.ozet}</div>`:""}
+
+ <h2>KAP ve haberler</h2>${(()=>{const b=h.haber;if(!b)return"<small>Bu hisse için henüz haber/KAP verisi toplanmadı (kısa listede değil veya motor çalışmadı).</small>";
+  let x=`<small>KAP skoru (son 60 gün): <b>${b.kap_skoru>0?"+":""}${b.kap_skoru}</b> (puana en fazla ±5 yansır)</small>`;
+  if(b.yz)x+=`<div style="font-size:13px;margin:8px 0;line-height:1.5">🤖 <b>${b.yz.etki.toUpperCase()}</b>: ${b.yz.ozet}${(b.yz.riskler||[]).map(r=>`<br>⚠ ${r}`).join("")}${(b.yz.dogrulanacak||[]).map(r=>`<br>☐ Doğrula: ${r}`).join("")}</div>`;
+  x+=(b.olaylar||[]).map(o=>`<div style="font-size:13px;margin:6px 0"><a style="color:var(--ac)" href="${o.url}" target="_blank" rel="noopener">${o.tarih} · ${o.konu}</a><br><small>${(o.kategoriler||[]).map(k=>KE[k]||k).join(" · ")}</small></div>`).join("");
+  x+=(b.haberler||[]).map(n=>`<div style="font-size:13px;margin:6px 0"><a style="color:var(--yz)" href="${n.url}" target="_blank" rel="noopener">${n.baslik}</a><br><small>${n.kaynak} · ${n.tarih}</small></div>`).join("");
+  return x})()}
+ <h2>Teknik</h2>${cizGrafik(h)}${T2([["RSI (14)",d.rsi],["MACD histogram",d.macd_hist,sg(d.macd_hist)],["ADX / hacim oranı (5g/60g)",n(gs.adx,0)+" / "+n(gs.hacim_orani)],
+  ...(d.ortalamalar||[]).map(x=>[x.ad,x.seviye+" ₺ ("+yz(x.uzaklik)+")",sg(x.uzaklik)]),
+  d.kesisim&&["Son kesişim",d.kesisim.tur+" · "+d.kesisim.tarih],d.mayer!=null&&["Mayer çarpanı (fiyat/SMA200)",d.mayer+"x"],
+  d.bollinger&&["Bollinger %B / bant genişliği",n(d.bollinger.pctb)+" / "+yz(d.bollinger.bant_genislik,0)],
+  ["52 hafta dip / zirve",d.dip_52h+" / "+d.zirve_52h+" ₺"],["Tarihi zirveye uzaklık",yz(d.ath_uzaklik,0)+" ("+d.ath_gun+" işlem günü önce)"]])}
+ <h2>Risk (${d.veri_yil} yıllık veri)</h2>${T2([["Yıllık oynaklık",yz(d.oynaklik,0)],["Maks. düşüş",yz(d.maks_dusus,0),"ng"],["Şu an zirveden",yz(d.mevcut_dusus,0),"ng"],["Günlük VaR %95",yz(d.var95_gunluk,1),"ng"],
+  ["Calmar oranı",d.calmar],["Toplam / yıllık bileşik getiri",yz(d.toplam_getiri,0)+" / "+yz(d.yillik_bilesik,0)],["Amihud (1 Mn ₺ piyasa etkisi, %)",d.amihud_1mn],["Son 1 yıl tavan / taban",d.tavan_1y+" / "+d.taban_1y]])}
+ ${r?`<h2>Risk planı</h2>${T2([["Zarar-kes",r.zarar_kes+" ₺"],["Önerilen pozisyon","%"+n(r.onerilen_pozisyon_orani*100,1)+" sermaye (en çok %10)"]])}`:""}
+ ${d.dca_12ay?`<h2>Aylık 2.500 ₺ düzenli alım (son ${d.dca_12ay.ay} ay)</h2>${T2([["Yatırılan",d.dca_12ay.yatirilan+" ₺"],["Bugünkü değer",d.dca_12ay.deger+" ₺ ("+yz(d.dca_12ay.getiri)+")",sg(d.dca_12ay.getiri)],["Ort. maliyet",d.dca_12ay.ort_maliyet+" ₺"]])}`:""}
+ ${(h.uyarilar||[]).length?`<h2>⚠ Veri uyarıları</h2>${h.uyarilar.map(x=>`<div class="u">• ${x}</div>`).join("")}`:""}
+ <h2>AKD / takas teyidi (elle)</h2><small>AKD ve takas ücretsiz otomatik veriyle gelmez. Adayı Fintables veya aracı kurum uygulamanda kontrol edip işaretle.</small>
+ ${TEYIT.map((t,i)=>`<div style="padding:6px 0;font-size:14px" onclick="tdeg('${h.sembol}',${i})">${tgetir(h.sembol).includes(i)?"☑":"☐"} ${t}</div>`).join("")}
+ <h2>Kaynaklar ve doğrulama</h2><div style="font-size:13px;line-height:1.8"><a style="color:var(--ac)" href="https://fintables.com/sirketler/${h.sembol}" target="_blank" rel="noopener">Fintables ${h.sembol} (AKD/takas için üyelik+lisans gerekir)</a><br><a style="color:var(--ac)" href="https://www.kap.org.tr/tr/bildirim-sorgu" target="_blank" rel="noopener">KAP bildirim sorgu</a> (hisse kodu: ${h.sembol})<br>
+ <a style="color:var(--ac)" href="https://ekonomininsesi.com/borsa/hisse-analiz/${h.sembol}" target="_blank" rel="noopener">Karşılaştırma için: Ekonominin Sesi ${h.sembol} sayfası</a></div>
+ <div class="y" style="margin-top:10px;font-size:12px">Veri YOK: ${h.yok_veri.join(", ")}</div>
+ <div class="w">Yatırım tavsiyesi değildir. Geçmiş performans geleceği garanti etmez.</div>`;
+ const st=o.scrollTop;o.style.display="block";o.scrollTop=k?st:0;document.body.style.overflow="hidden";
+}
+const TEYIT=["Son 5 işgününde net alıcı kurumlar var (AKD)","Takasta ilk 5 kurumun payı artıyor / dengeli","Yabancı payı (MKK) düşmüyor","KAP'ta olumsuz bildirim yok (sermaye artırımı, dava, borç yapılandırma)"];
+function tgetir(s){try{return JSON.parse(localStorage.getItem("teyit_"+s)||"[]")}catch(e){return[]}}
+function tdeg(s,i){let a=tgetir(s);a=a.includes(i)?a.filter(x=>x!=i):[...a,i];try{localStorage.setItem("teyit_"+s,JSON.stringify(a))}catch(e){};ac(s,1);ciz()}
+
+
+const KE={konkordato:"Yeniden yapılandırma/iflas",geri_alim:"Geri alım",yeni_is:"Yeni iş ilişkisi",bedelsiz:"Bedelsiz",bedelli:"Bedelli sermaye artırımı",tahsisli:"Tahsisli artırım",sermaye_artirimi:"Sermaye artırımı",ortaklik:"Ortaklık/iştirak",temettu:"Temettü",dava:"Dava/soruşturma",borclanma:"Borçlanma aracı",finansal_rapor:"Finansal rapor"};
+function radar(){
+ const L=D.hisseler.filter(h=>h.haber&&((h.haber.olaylar||[]).length||(h.haber.haberler||[]).length)).sort((a,b)=>b.haber.kap_skoru-a.haber.kap_skoru);
+ const d=D.haber_durumu;
+ let s=`<div class="k"><b>📰 Haber ve KAP radarı</b><div style="font-size:12px;color:var(--sl);margin-top:4px">${d?`Son güncelleme: ${d.guncelleme}<br>Kaynaklar: ${d.kaynaklar}`:"Haber verisi henüz yok. Actions'ta motor bir kez çalışınca dolar."}</div></div>`;
+ return s+(L.length?L.map(h=>{const k=h.haber.kap_skoru,y=h.haber.yz;
+  return `<div class="k" onclick="ac('${h.sembol}')"><div class="s"><div><div class="t">${h.sembol} <span class="c">${h.sinif}</span></div><small>${(h.haber.kategoriler||[]).filter(x=>x!='finansal_rapor').map(x=>KE[x]||x).join(" · ")||"Haber başlıkları var"}</small></div>
+  <div class="${k>0?'ps':k<0?'ng':''}" style="font-weight:700">${k>0?"+":""}${k}</div></div>
+  ${y?`<small style="display:block;margin-top:6px">🤖 ${y.etki.toUpperCase()}: ${y.ozet}</small>`:""}</div>`}).join(""):'<div class="k">Henüz haber/KAP verisi olan hisse yok.</div>');
+}
+function portfoy(){
+ const P=D.model_portfoy,pc=x=>(x*100).toFixed(1)+"%";
+ let s=`<div class="k"><div class="s"><b>Model portföy</b><small>${P.olusturma}</small></div>
+ <div class="m" style="grid-template-columns:repeat(3,1fr)"><div><b>${P.pozisyonlar.length}</b>Hisse</div><div><b>${pc(1-P.nakit_orani)}</b>Yatırım</div><div><b>${pc(P.nakit_orani)}</b>Nakit</div></div>
+ ${P.not?`<p class="u">${P.not}</p>`:""}</div>`;
+ s+=`<div class="k"><b>${D.yz_aktif?"🤖 Yapay zeka yorumu":"📝 Özet"}</b><div style="font-size:13px;line-height:1.55;margin-top:6px;white-space:pre-wrap">${D.yz_yorum}</div></div>`;
+ s+=P.pozisyonlar.map(p=>`<div class="k" onclick="ac('${p.sembol}')"><div class="s"><div><div class="t">${p.sembol} <span class="c">%${(p.agirlik*100).toFixed(1)}</span></div><small>${p.ad} · ${p.sektor}</small></div>
+  <div class="${p.getiri>=0?'ps':'ng'}" style="font-weight:700">${p.getiri>=0?"+":""}${(p.getiri*100).toFixed(1)}%</div></div>
+  <div style="font-size:13px;margin-top:6px">Giriş ${p.giris_fiyati} (${p.giris_tarihi}) · Şimdi ${p.fiyat}<br>Hedef (adil değer) <b>${p.hedef}</b> · Zarar-kes <b>${p.zarar_kes}</b></div>
+  <small style="display:block;margin-top:6px;line-height:1.45">${p.ozet}</small></div>`).join("");
+ if(P.cikanlar&&P.cikanlar.length)s+=`<div class="k"><b>Son güncellemede çıkarılanlar</b>${P.cikanlar.map(c=>`<div style="font-size:13px;margin-top:4px">${c.sembol}: ${c.sebep}</div>`).join("")}</div>`;
+ s+=`<div class="k"><b>Portföy kuralları</b>${P.kurallar.map(k=>`<div style="font-size:12px;color:var(--sl);margin-top:4px">• ${k}</div>`).join("")}</div>`;
+ return s}
+
+const SY=h=>h.sinyal||{renk:"gri",aksiyon:"",seviye:"",gerekce:[]};
+function kart2(h){const s=SY(h),v=h.adil_deger,sv=h.seviyeler;
+ return `<div class="k" style="border-left:6px solid ${RENK[s.renk]}" onclick="ac('${h.sembol}')"><div class="s"><div><div class="t">${h.sembol} <span class="c" style="background:${AKR(s.aksiyon)}">${s.aksiyon}</span></div><small>${s.seviye} · ${h.ad}</small></div><div class="p">${h.puan}</div></div>
+ <small style="display:block;margin-top:6px">${h.fiyat} ₺${v?` · adil değer ${n(v.adil_deger)} (iskonto %${n(v.iskonto*100,0)})`:""}${sv?` · alım ${sv.alim_bolgesi[0]}–${sv.alim_bolgesi[1]} · satış ${sv.satis_bolgesi[0]}–${sv.satis_bolgesi[1]}`:""}</small></div>`}
+function sinyaller(){
+ const H=D.hisseler,ozet=D.sinyal_ozeti;
+ if(!ozet)return '<div class="k">Sinyal verisi henüz yok. Yeni analiz motoru çalışınca dolar.</div>';
+ const grup=(b,f)=>{const L=H.filter(f);return L.length?`<h3 style="margin:14px 14px 0;font-size:14px">${b} (${L.length})</h3>`+L.map(kart2).join(""):""};
+ return `<div class="k"><b>Sinyal özeti</b><div class="m" style="grid-template-columns:repeat(4,1fr)"><div><b style="color:${RENK["yeşil"]}">${ozet.yesil}</b>Yeşil</div><div><b style="color:${RENK["sarı"]}">${ozet.sari}</b>Sarı</div><div><b style="color:${RENK["kırmızı"]}">${ozet.kirmizi}</b>Kırmızı</div><div><b style="color:${RENK["gri"]}">${ozet.gri}</b>Devre dışı</div></div>
+ <small style="display:block;margin-top:8px;line-height:1.5">Yeşil: iyi/çok iyi · Sarı: orta · Kırmızı: riskli/çok riskli (devre dışı, alım sinyali verilmez). Sinyaller kural tabanlıdır, yatırım tavsiyesi değildir.</small></div>`
+ +grup("🟢 AL sinyali (alım bölgesinde)",h=>SY(h).aksiyon.startsWith("AL"))
+ +grup("🔴 SAT uyarısı (satış bölgesi / zarar-kes / modelden çıkış)",h=>SY(h).aksiyon.startsWith("SAT"))
+ +grup("🟢 İZLE: kaliteli, alım bölgesini bekle",h=>SY(h).aksiyon=="İZLE")
+ +grup("🟢 TUT (model portföyde)",h=>SY(h).aksiyon=="TUT")
+ +grup("🟡 Orta: bekle",h=>SY(h).renk=="sarı"&&SY(h).aksiyon!="SAT BÖLGESİ"&&!SY(h).aksiyon.startsWith("SAT"))
+ +grup("🔴 Riskli ve çok riskli (devre dışı)",h=>SY(h).renk=="kırmızı");
+}
+function cizGrafik(h){
+ const g=h.grafik,sv=h.seviyeler;if(!g||!sv)return"<small>Bu hisse için grafik üretilmedi (devre dışı veya veri yetersiz).</small>";
+ const W=360,Ht=270,L=6,R=58,T0=12,B0=20,pw=W-L-R,ph=Ht-T0-B0,N=g.c.length;
+ const cm=Math.min(...g.c),cx=Math.max(...g.c),lo=cm*0.88,hi=cx*1.12;
+ const ok=y=>y!=null&&y>=lo&&y<=hi;
+ let a=[...g.c];[g.e50,g.e200].forEach(s=>s.forEach(y=>{if(y!=null)a.push(y)}));
+ const lv=[...sv.alim_bolgesi,...sv.satis_bolgesi,...sv.destekler.map(d=>d.fiyat),...sv.direncler.map(d=>d.fiyat),...sv.uyari_cizgileri.map(d=>d.fiyat)].filter(ok);
+ a=a.concat(lv);const mn=Math.min(...a),mx=Math.max(...a),pad=(mx-mn)*0.04||1;
+ const Y=y=>T0+ph-(y-(mn-pad))/((mx+pad)-(mn-pad))*ph,X=i=>L+i*pw/(N-1);
+ const pl=s=>s.map((y,i)=>y==null?null:X(i).toFixed(1)+","+Y(y).toFixed(1)).filter(Boolean).join(" ");
+ let o=`<svg viewBox="0 0 ${W} ${Ht}" width="100%" style="background:var(--kart);border-radius:10px">`;
+ const band=(b,c)=>{const y1=Y(Math.min(Math.max(b[1],mn-pad),mx+pad)),y2=Y(Math.max(Math.min(b[0],mx+pad),mn-pad));if(b[1]>=mn-pad&&b[0]<=mx+pad)o+=`<rect x="${L}" y="${y1.toFixed(1)}" width="${pw}" height="${Math.max(2,y2-y1).toFixed(1)}" fill="${c}" opacity="0.22"/>`};
+ band(sv.alim_bolgesi,"#2ecc71");band(sv.satis_bolgesi,"#ff5a5f");
+ const lab=[];
+ const hline=(y,c,d,t,w)=>{if(!ok(y))return;o+=`<line x1="${L}" x2="${L+pw}" y1="${Y(y).toFixed(1)}" y2="${Y(y).toFixed(1)}" stroke="${c}" stroke-width="${w||1}" ${d?`stroke-dasharray="${d}"`:""}/>`;lab.push({y:Y(y),t:t+" "+y,c})};
+ sv.destekler.forEach(d=>hline(d.fiyat,"#2ecc71","4 3","Destek"));
+ sv.direncler.forEach(d=>hline(d.fiyat,"#ff5a5f","4 3","Direnç"));
+ sv.uyari_cizgileri.forEach(u=>{const c=u.tur=="stop"?"#ff2d55":u.tur=="hedef"?"#4aa3ff":"#ff9f1a";hline(u.fiyat,c,u.tur=="stop"?"":"2 3",u.ad.replace("kırılımı","kır."),u.tur=="stop"?1.6:1)});
+ o+=`<polyline points="${pl(g.e200)}" fill="none" stroke="#b36bff" stroke-width="1.2"/><polyline points="${pl(g.e50)}" fill="none" stroke="#ff9f1a" stroke-width="1.2"/><polyline points="${pl(g.c)}" fill="none" stroke="var(--yz)" stroke-width="1.8"/>`;
+ (sv.isaretler||[]).forEach(m=>{const i=g.t.indexOf(m.tarih);if(i<0||!ok(m.fiyat))return;const x=X(i),y=Y(m.fiyat),up=m.tur=="tepe";
+  o+=`<path d="${up?`M${x-5},${y-9}L${x+5},${y-9}L${x},${y-2}Z`:`M${x-5},${y+9}L${x+5},${y+9}L${x},${y+2}Z`}" fill="${up?"#ff5a5f":"#2ecc71"}"/><text x="${x}" y="${up?y-12:y+19}" font-size="8" text-anchor="middle" fill="var(--sl)">${m.etiket}</text>`});
+ const py=Y(g.c[N-1]);o+=`<circle cx="${X(N-1)}" cy="${py}" r="3.5" fill="var(--ac)"/>`;lab.push({y:py,t:"Fiyat "+g.c[N-1],c:"var(--ac)",b:1});
+ lab.sort((p,q)=>p.y-q.y);for(let i=1;i<lab.length;i++)if(lab[i].y-lab[i-1].y<9)lab[i].y=lab[i-1].y+9;
+ lab.forEach(t=>{o+=`<text x="${L+pw+3}" y="${(t.y+3).toFixed(1)}" font-size="8.5" fill="${t.c}" ${t.b?'font-weight="700"':""}>${t.t}</text>`});
+ o+=`<text x="${L}" y="${Ht-5}" font-size="8" fill="var(--sl)">${g.t[0]}</text><text x="${L+pw}" y="${Ht-5}" font-size="8" text-anchor="end" fill="var(--sl)">${g.t[N-1]}</text></svg>`;
+ return o+`<small style="display:block;margin-top:4px;line-height:1.5">▬ fiyat · <span style="color:#ff9f1a">EMA50</span> · <span style="color:#b36bff">EMA200</span> · <span style="color:#2ecc71">yeşil bant: alım bölgesi</span> · <span style="color:#ff5a5f">kırmızı bant: satış bölgesi</span> · ▲ tepe ▼ dip · kırmızı düz çizgi: zarar-kes · mavi: hedef · turuncu noktalı: kırılım uyarısı</small>`}
+function ciz(){
+ const SAY=s=>s=="Tümü"?D.hisseler.length:D.hisseler.filter(h=>h.sinif==s).length;
+ f.innerHTML=SINIF.map(s=>`<button class="${s==sec?'on':''}" onclick="sec='${s}';ciz()">${s}${["Sinyaller","Model Portföy","Haber Radarı","⭐ Takip"].includes(s)?"":" ("+SAY(s)+")"}</button>`).join("");
+ const aq=q.value.trim().toUpperCase();
+ if(sec=='Model Portföy'&&!aq){l.innerHTML=portfoy();return}
+ if(sec=='Sinyaller'&&!aq){l.innerHTML=sinyaller();return}
+ if(sec=='Haber Radarı'&&!aq){l.innerHTML=radar();return}
+ const L=D.hisseler.filter(h=>(aq?h.sembol.includes(aq)||h.ad.toUpperCase().includes(aq):
+   sec=="Tümü"||(sec=="⭐ Takip"?T.includes(h.sembol):h.sinif==sec)));
+ l.innerHTML=L.length?L.map(h=>{
+  const v=h.adil_deger,M=h.motorlar;
+  const sg_=h.sinyal||{renk:"gri",seviye:"",aksiyon:""};
+  return `<div class="k" style="border-left:6px solid ${RENK[sg_.renk]}" onclick="ac('${h.sembol}')">
+  <div class="s"><div><div class="t">${h.sembol} <span class="c" style="background:${AKR(sg_.aksiyon||"")}">${sg_.aksiyon||h.sinif}</span></div><small>${h.ad} · ${h.sektor}</small></div>
+  <div style="display:flex;align-items:center"><div class="p">${h.puan}</div><button class="st ${T.includes(h.sembol)?'on':''}" onclick="yildiz('${h.sembol}',event)">★</button></div></div>
+  <div class="m"><div><b>${n(M.kalite,0)}</b>Kalite</div><div><b>${n(M.deger,0)}</b>Değer</div><div><b>${n(M.zamanlama,0)}</b>Zaman</div><div><b>${n(M.risk,0)}</b>Risk</div><div><b>${n(M.para_akisi,0)}</b>Akış</div></div>
+  <small>${sg_.seviye} · ${h.sinif} · ${h.fiyat} TL${v?` · adil değer ${n(v.adil_deger)} · iskonto %${n(v.iskonto*100,0)}`:""}${(h.uyarilar||[]).length?" · ⚠":""}${tgetir(h.sembol).length==4?" · ✓ teyitli":""}${h.haber&&(h.haber.olaylar||[]).length?" · 📰":""}</small></div>`}).join(""):'<div class="k">Bu görünümde hisse yok.</div>';
+}
+if(!localStorage.getItem("ipucu")&&!matchMedia("(display-mode: standalone)").matches)i.style.display="block";
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+fetch("analiz.json?"+Date.now()).then(r=>r.json()).then(j=>{D=j;
+ g.textContent=`Güncelleme: ${j.guncelleme} · ${j.taranan} hisse tarandı`;
+ w.textContent=j.kaynak+". "+j.uyari;
+ ciz()}).catch(()=>{g.textContent="Veri yok: GitHub'da Actions → Analiz Motoru → Run workflow çalıştırın."});
+</script></body></html>
