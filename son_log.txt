@@ -1,18 +1,7 @@
-kullanilan: haber_motoru3.py analiz_motoru4.py
-KAP GET network error Server disconnected without sending a response. (attempt 1/3)
-KAP GET network error Server disconnected without sending a response. (attempt 2/3)
-KAP GET network error Server disconnected without sending a response. (attempt 3/3)
-KAP GET network error Server disconnected without sending a response. (attempt 1/3)
-KAP GET network error Server disconnected without sending a response. (attempt 2/3)
-KAP GET network error Server disconnected without sending a response. (attempt 3/3)
-KAP GET network error Server disconnected without sending a response. (attempt 1/3)
-KAP GET network error Server disconnected without sending a response. (attempt 2/3)
-KAP GET network error Server disconnected without sending a response. (attempt 3/3)
-KAP GET network error Server disconnected without sending a response. (attempt 1/3)
-KAP GET network error Server disconnected without sending a response. (attempt 2/3)
-KAP GET network error Server disconnected without sending a response. (attempt 3/3)
+kullanilan: haber_motoru5.py analiz_motoru4.py
   KAP TUPRS: CompanyNotFoundError: Company not found in KAP member list: 'TUPRS'
   KAP BIMAS: CompanyNotFoundError: Company not found in KAP member list: 'BIMAS'
+  KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
   KAP ALARK: CompanyNotFoundError: Company not found in KAP member list: 'ALARK'
 Tamam: 13 hisse, yz: 0
 haber cikis kodu: 0
