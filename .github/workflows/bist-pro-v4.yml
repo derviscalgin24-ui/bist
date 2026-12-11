@@ -1,0 +1,48 @@
+name: Analiz Motoru v4
+on:
+  schedule:
+    - cron: "45 3 * * 1-5"
+    - cron: "0 8 * * 1-5"
+    - cron: "30 14 * * 1-5"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: analiz-v4
+  cancel-in-progress: false
+jobs:
+  analiz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Kurulum
+        run: |
+          pip install yfinance pandas numpy
+          pip install kap-client || echo "kap-client kurulamadi"
+      - name: Motorlar
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          YZ_WEB: ${{ vars.YZ_WEB }}
+        run: |
+          set +e
+          HABER=$(ls haber_motoru*.py | sort -V | tail -1)
+          ANALIZ=$(ls analiz_motoru*.py | sort -V | tail -1)
+          echo "kullanilan: $HABER $ANALIZ" > son_log.txt
+          python $HABER >> son_log.txt 2>&1
+          echo "haber cikis kodu: $?" >> son_log.txt
+          python $ANALIZ >> son_log.txt 2>&1
+          echo "analiz cikis kodu: $?" >> son_log.txt
+          tail -30 son_log.txt
+      - name: Kaydet
+        if: always()
+        run: |
+          git config user.name "analiz-bot"
+          git config user.email "bot@users.noreply.github.com"
+          for f in analiz.json haber.json son_log.txt; do [ -f "$f" ] && git add "$f"; done
+          git commit -m "analiz guncelle" || echo "degisiklik yok"
+          git pull --rebase || true
+          git push
