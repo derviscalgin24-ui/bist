@@ -1,54 +1,20 @@
-  KAP AEFES: RuntimeError
-  KAP AKBNK: RuntimeError
-  KAP AKSA: RuntimeError
-  KAP AKSEN: RuntimeError
-  KAP ALARK: RuntimeError
-  KAP ARCLK: RuntimeError
-  KAP ASELS: RuntimeError
-  KAP BIMAS: RuntimeError
-  KAP BRSAN: RuntimeError
-  KAP BTCIM: RuntimeError
-  KAP CCOLA: RuntimeError
-  KAP CIMSA: RuntimeError
-  KAP DOAS: RuntimeError
-  KAP DOHOL: RuntimeError
-  KAP EGEEN: RuntimeError
-  KAP EKGYO: RuntimeError
-  KAP ENJSA: RuntimeError
-  KAP ENKAI: RuntimeError
-  KAP EREGL: RuntimeError
-  KAP FROTO: RuntimeError
-  KAP GARAN: RuntimeError
-  KAP GUBRF: RuntimeError
-  KAP HALKB: RuntimeError
-  KAP HEKTS: RuntimeError
-  KAP ISCTR: RuntimeError
-  KAP ISMEN: RuntimeError
-  KAP KCHOL: RuntimeError
-  KAP KONTR: RuntimeError
-  KAP KRDMD: RuntimeError
-  KAP LOGO: RuntimeError
-  KAP MAVI: RuntimeError
-  KAP MGROS: RuntimeError
-  KAP MPARK: RuntimeError
-  KAP ODAS: RuntimeError
-  KAP OTKAR: RuntimeError
-  KAP OYAKC: RuntimeError
-  KAP PETKM: RuntimeError
-  KAP PGSUS: RuntimeError
-  KAP SAHOL: RuntimeError
-  KAP SASA: RuntimeError
-Traceback (most recent call last):
-  File "/home/runner/work/bist/bist/haber_motoru.py", line 148, in <module>
-    main()
-  File "/home/runner/work/bist/bist/haber_motoru.py", line 140, in main
-    if kap: kap.close()
-            ^^^^^^^^^
-AttributeError: 'Kap' object has no attribute 'close'
-haber cikis kodu: 1
-/home/runner/work/bist/bist/analiz_motoru.py:579: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  bugun = dt.datetime.utcnow().strftime("%Y-%m-%d")
-/home/runner/work/bist/bist/analiz_motoru.py:583: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  "guncelleme": dt.datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC"),
+kullanilan: haber_motoru3.py analiz_motoru4.py
+KAP GET network error Server disconnected without sending a response. (attempt 1/3)
+KAP GET network error Server disconnected without sending a response. (attempt 2/3)
+KAP GET network error Server disconnected without sending a response. (attempt 3/3)
+KAP GET network error Server disconnected without sending a response. (attempt 1/3)
+KAP GET network error Server disconnected without sending a response. (attempt 2/3)
+KAP GET network error Server disconnected without sending a response. (attempt 3/3)
+KAP GET network error Server disconnected without sending a response. (attempt 1/3)
+KAP GET network error Server disconnected without sending a response. (attempt 2/3)
+KAP GET network error Server disconnected without sending a response. (attempt 3/3)
+KAP GET network error Server disconnected without sending a response. (attempt 1/3)
+KAP GET network error Server disconnected without sending a response. (attempt 2/3)
+KAP GET network error Server disconnected without sending a response. (attempt 3/3)
+  KAP TUPRS: CompanyNotFoundError: Company not found in KAP member list: 'TUPRS'
+  KAP BIMAS: CompanyNotFoundError: Company not found in KAP member list: 'BIMAS'
+  KAP ALARK: CompanyNotFoundError: Company not found in KAP member list: 'ALARK'
+Tamam: 13 hisse, yz: 0
+haber cikis kodu: 0
 Tamam: 57 hisse, 0 veri alinamadi
 analiz cikis kodu: 0
