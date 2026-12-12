@@ -1,11 +1,11 @@
 {
- "guncelleme": "2026-12-11 16:01 UTC",
+ "guncelleme": "2026-12-12 15:27 UTC",
  "kaynak": "Yahoo Finance (BIST fiyatları gecikmeli, temel veriler bildirim tarihine bağlı)",
  "uyari": "Yatırım tavsiyesi değildir. Garanti getiri vermez. Karar öncesi KAP raporlarını kontrol edin.",
  "taranan": 57,
  "veri_alinamayan": [],
  "haber_durumu": {
-  "guncelleme": "2026-12-11 16:00 UTC",
+  "guncelleme": "2026-12-12 15:26 UTC",
   "kaynaklar": "KAP erişilemedi, Google News başlıkları (başlıkla tespit edilen olaylar doğrulanmalı)",
   "yz_aktif": false
  },
@@ -16,8 +16,8 @@
   "gri": 17,
   "al": [],
   "sat": [
-   "BIMAS",
    "ASELS",
+   "BIMAS",
    "EREGL",
    "BRSAN",
    "EGEEN",
@@ -34,7 +34,7 @@
   ]
  },
  "model_portfoy": {
-  "olusturma": "2026-12-11",
+  "olusturma": "2026-12-12",
   "nakit_orani": 0.82,
   "pozisyonlar": [
    {
@@ -72,8 +72,8 @@
    "gri": 17,
    "al": [],
    "sat": [
-    "BIMAS",
     "ASELS",
+    "BIMAS",
     "EREGL",
     "BRSAN",
     "EGEEN",
@@ -105,18 +105,18 @@
    "motorlar": {
     "kalite": 86.6,
     "deger": 100.0,
-    "zamanlama": 48.3,
+    "zamanlama": 48.5,
     "risk": 72.7,
-    "para_akisi": 10.2
+    "para_akisi": 10.7
    },
    "adil_deger": {
     "adil_deger": 534.9836161880693,
     "kotumser": 198.50944305956853,
-    "iyimser": 1029.6974692777808,
+    "iyimser": 1034.4636191559418,
     "yontemler": {
      "F/K": 534.98,
      "PD/DD": 198.51,
-     "FD/FAVOK": 1029.7
+     "FD/FAVOK": 1034.46
     },
     "iskonto": 0.40652388149325047,
     "iskonto_fiyatlari": {
@@ -135,13 +135,13 @@
    "gostergeler": {
     "rsi": 39.836,
     "adx": 17.649,
-    "cmf20": -0.187,
-    "hacim_orani": 0.93,
+    "cmf20": -0.188,
+    "hacim_orani": 0.941,
     "vol_yillik": 0.403,
     "maks_dusus": -0.349,
     "pe": 4.857,
     "pb": 1.17,
-    "ev_ebitda": 2.512,
+    "ev_ebitda": 2.352,
     "roe": 0.241,
     "borc_ozk": 9.769,
     "ciro_buyume": 0.657,
@@ -159,16 +159,16 @@
       "tarih": "2026-11-14"
      },
      {
-      "baslik": "TUPRS Hisse Haberleri: 2 Kurumdan Yüklü Alım",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG53dm9rc25rMmJnZ1dVM2xrVldCYkJ3bExUNWgwZ0QtWjBueVJyOFI2ZkxMSEVpUjBJajA4SnNUOEY5c1c1Ty10RjZIQTB2RjI0VFdLdlpreXBIc0xreGVmRmlPYVZWYUZXZDh2ZmQ1VXMteUdSMGFHVmF1Ti1uVklrQQ?oc=5",
-      "tarih": "2026-11-15"
-     },
-     {
       "baslik": "Tüpraş (TUPRS) 2026 3. Çeyrek Bilanço Analizi Ve Yorumu",
       "kaynak": "Finans Hattı",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ05NRG9XeXI1TnRKZFZocmhMaWtQV2NraklYb1FKVU1PZlNocWFlMzlaOUdZTG5weG1TWUQ2SzNpdWlRdzJ5alhlaWpVSWItajI5OXh5Sjk5N01PREl3R3JZWk4tSVlEQlBaSzNyOWFlOHBCOHVRV0V6Ym1LNmdPWTNtWEFZRkZWdUJyUG5xSTNIUQ?oc=5",
       "tarih": "2026-12-02"
+     },
+     {
+      "baslik": "TUPRS Hisse Haberleri: 2 Kurumdan Yüklü Alım",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG53dm9rc25rMmJnZ1dVM2xrVldCYkJ3bExUNWgwZ0QtWjBueVJyOFI2ZkxMSEVpUjBJajA4SnNUOEY5c1c1Ty10RjZIQTB2RjI0VFdLdlpreXBIc0xreGVmRmlPYVZWYUZXZDh2ZmQ1VXMteUdSMGFHVmF1Ti1uVklrQQ?oc=5",
+      "tarih": "2026-11-15"
      },
      {
       "baslik": "TUPRS Hisse Hedef Fiyat: 490 TL Beklentisi",
@@ -281,7 +281,7 @@
     "amihud_1mn": 0.0,
     "tavan_1y": 0,
     "taban_1y": 0,
-    "hacim_20g_orani": 0.93,
+    "hacim_20g_orani": 0.94,
     "dca_12ay": {
      "ay": 12,
      "yatirilan": 30000,
@@ -933,857 +933,12 @@
    }
   },
   {
-   "sembol": "BIMAS",
-   "ad": "BIM Birlesik Magazalar A.S.",
-   "sektor": "Consumer Defensive",
-   "fiyat": 375.75,
-   "son_veri": "2026-12-11",
-   "puan": 46.8,
-   "sinif": "Takip et",
-   "veri_kapsami": 1.0,
-   "motorlar": {
-    "kalite": 55.6,
-    "deger": 0.0,
-    "zamanlama": 65.9,
-    "risk": 79.8,
-    "para_akisi": 16.7
-   },
-   "adil_deger": {
-    "adil_deger": 176.63885055276333,
-    "kotumser": 132.2817252949654,
-    "iyimser": 276.6888109882402,
-    "yontemler": {
-     "F/K": 276.69,
-     "PD/DD": 132.28,
-     "FD/FAVOK": 176.64
-    },
-    "iskonto": -1.1272217228777803,
-    "iskonto_fiyatlari": {
-     "%20": 141.31,
-     "%30": 123.65,
-     "%40": 105.98
-    },
-    "yontem_sayisi": 3
-   },
-   "risk_plani": {
-    "zarar_kes": 354.73,
-    "zarar_mesafe": 0.0559,
-    "onerilen_pozisyon_orani": 0.1,
-    "not": "Sermayenin %1'ini riske atan boyut, tek hisse en fazla %10"
-   },
-   "gostergeler": {
-    "rsi": 50.467,
-    "adx": 14.067,
-    "cmf20": -0.333,
-    "hacim_orani": 1.075,
-    "vol_yillik": 0.332,
-    "maks_dusus": -0.335,
-    "pe": 13.788,
-    "pb": 2.006,
-    "ev_ebitda": 13.293,
-    "roe": 0.145,
-    "borc_ozk": 30.841,
-    "ciro_buyume": 0.054,
-    "kar_buyume": 0.531
-   },
-   "haber": {
-    "kap_skoru": 1,
-    "kategoriler": [
-     "temettu"
-    ],
-    "olaylar": [
-     {
-      "tarih": "2026-12-07",
-      "konu": "Aralık temettü takvimi belli oldu, TCELL ve BIMAS dahil 14 şirket öne çıkıyor",
-      "ozet": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdU82ZTFDZENpZFZRa21Ya2h5bVVEMUhqdV85TElCYTFnQUtzdmdaVk96SDdxRjNGWUtUU1dmRVJ3dGdZdEd3Z2ZxdlloMnRFOWZNVXQ2bGMwU084V1dfdTlnQ29oYUZpM1U0aEhtMG1PQlR2b1ZEU1M2QjNoV1czVjhwMHNuRjJMUzNRWTdpU3I3bHlhc1E?oc=5",
-      "kategoriler": [
-       "temettu"
-      ],
-      "kaynak": "haber başlığı"
-     }
-    ],
-    "haberler": [
-     {
-      "baslik": "BIMAS Hisse Hedef Fiyatı Güncellendi: %57 Yükseliş Potansiyeli",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2xqV19RdE8tV2dnazFBenRtbFg5eU9VYlN0YS1Ec2VvcmZOUk9EeFBCaThQclhjTk5zWXpPX1BxclFwZ09oa1NpeFpLNExtc0ZuWVp0ZFdIbTM0TG9INENINmowdWhFMXFBWGIyQTZZRERoSnFHOUI0Ump1UDk1S1JaS0F5R1kxTGxV?oc=5",
-      "tarih": "2026-11-18"
-     },
-     {
-      "baslik": "Aralık temettü takvimi belli oldu, TCELL ve BIMAS dahil 14 şirket öne çıkıyor",
-      "kaynak": "Paratic Haber",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdU82ZTFDZENpZFZRa21Ya2h5bVVEMUhqdV85TElCYTFnQUtzdmdaVk96SDdxRjNGWUtUU1dmRVJ3dGdZdEd3Z2ZxdlloMnRFOWZNVXQ2bGMwU084V1dfdTlnQ29oYUZpM1U0aEhtMG1PQlR2b1ZEU1M2QjNoV1czVjhwMHNuRjJMUzNRWTdpU3I3bHlhc1E?oc=5",
-      "tarih": "2026-12-07"
-     },
-     {
-      "baslik": "BIM BIRLESIK MAG - KAP Haberleri - 2026-12-01 tarihli",
-      "kaynak": "Bloomberght",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9lWUY0Q3M4dXBBd01PWHZqWkZXRlNxUmJKWUVKVHlEbkdyelNTNWpDMm9UaHgtd1B0Rm9LYjhjeEJScjczeEktSDNXUk1ubVctLVhUQ29zZ1FGdmRjQlppOXhSYVdLMk5DaS12bnhpQlZUY1ljc05MaHZuRTh1VDA?oc=5",
-      "tarih": "2026-12-01"
-     },
-     {
-      "baslik": "KAP *** BİM BİRLEŞİK MAĞAZALAR A.Ş. *** BIMAS *** Şirket Genel Bilgi Formu",
-      "kaynak": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3oyWUpMOEItU2Y5aHlFdkxXX0xhQnViZDQwSTVCZ3p6eHZkRmZEYUpBbldpRy1NN3NxOUVqdkp1ZDg4cy1zQ2d4TWg3VVFndnlxQTJHX2VOczJ4a2I0UHJXNEY0U25HalMwU3V1V3lpMEtzWGZkbkp1dTlGamtrNXg4eWl3RU8tOE1nNkZYTThFU3ZJRkhNTnNvWUp2NW9MZWZkbnZRTk5rN2lnN0tmanpXNFdDMms?oc=5",
-      "tarih": "2026-12-01"
-     },
-     {
-      "baslik": "İş Yatırım'dan BIMAS Için Teknik Analiz Ve Beklenti",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODhHRlljeVBIR2lsYkJUT3lfa0tpd2RIR083aU1mUDJMTTZHRll4TXB6d093RW8teTdPTS1aa2xZcnhBcERzaDR1cURSNnMydlNETDVCVFpwWGJpQ2NNYjU0NlVjZlNiRkhuX0ZyQ25EUzduUDVveGlzdjhyY0lSdWJn?oc=5",
-      "tarih": "2026-12-09"
-     },
-     {
-      "baslik": "Borsada Para Girişi: THYAO, ASELS, BIMAS Öne Çıktı",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2ljM2lYVG9kbnNja1JQYlY2bmtvWEdEOGp1TWFRdWlwWUtSUkVHcTJISk52cmNWZ0NQcnRUdVpCOU5QMUdZYU1IY2ZRZXdHamFLamhLNXRtdTUzNF9mRzJINEZrZU9jTlRPYm0wSFVpdURlMFgtNXJRelpyelVaZQ?oc=5",
-      "tarih": "2026-12-09"
-     },
-     {
-      "baslik": "BofA'dan YKBNK, BIMAS, TUPRS'de Yüklü Satışlar",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmRReTFMaV9MeXRSMkZOcGN2aE5hLXlYeHpnZU55cVRDTXhxYW0xeVd1djlQZjkwSkIzSHdpSUxiUGFGTzdTaTJUZGo4eW5ERXlrUWVwb21RTW93c21INnhWdUpIbGlBWFhhRGVET2pjUnhqVzZBV1c3OFJPTDRQQ01vYXM0UzVvUFVsQ2ZB?oc=5",
-      "tarih": "2026-12-11"
-     },
-     {
-      "baslik": "BofA'nın Alım-Satım İşlemleri: YKBNK, BIMAS, ASELS, THYAO",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZDloSHBtUGxvVG01YU1rZlc1QlNEVUxpWmhVd0MzZ0l4VnJGZnVnSDc4NFpHaTNQUmZYRnhpVEVZS0dNMk0wWjhrWTdBdkI3VXE1Y0hjOF9jZENzQ3RkVTBNWnZHRGxwNDZvdkxCbXROMVBja2ItMjItYkI0d1hRbXpR?oc=5",
-      "tarih": "2026-12-08"
-     }
-    ],
-    "yz": null
-   },
-   "uyarilar": [],
-   "detay": {
-    "gunluk_degisim": -0.0007,
-    "piyasa_degeri": 444617457664.0,
-    "net_kar_12ay": 32246057000.0,
-    "ozkaynak": 221686578000.0,
-    "graham": {
-     "deger": 338.93,
-     "iskonto": -0.1086
-    },
-    "kazanc_verimi": 0.0725,
-    "fk_senaryo": [
-     {
-      "fk": 8,
-      "fiyat": 218.01,
-      "fark": -0.4198
-     },
-     {
-      "fk": 10,
-      "fiyat": 272.51,
-      "fark": -0.2747
-     },
-     {
-      "fk": 12,
-      "fiyat": 327.02,
-      "fark": -0.1297
-     }
-    ],
-    "ortalamalar": [
-     {
-      "ad": "EMA 21",
-      "seviye": 373.93,
-      "uzaklik": 0.0049
-     },
-     {
-      "ad": "SMA 20",
-      "seviye": 374.12,
-      "uzaklik": 0.0043
-     },
-     {
-      "ad": "SMA 50",
-      "seviye": 380.04,
-      "uzaklik": -0.0113
-     },
-     {
-      "ad": "SMA 200",
-      "seviye": 378.29,
-      "uzaklik": -0.0067
-     }
-    ],
-    "kesisim": {
-     "tur": "Altın Kesişim",
-     "tarih": "2025-07-29"
-    },
-    "mayer": 0.99,
-    "bollinger": {
-     "pctb": 0.54,
-     "bant_genislik": 0.1037
-    },
-    "macd_hist": 1.296,
-    "rsi": 50.5,
-    "zirve_52h": 433.75,
-    "dip_52h": 262.04,
-    "ath": 433.75,
-    "ath_uzaklik": -0.1337,
-    "ath_gun": 56,
-    "atl": 27.55,
-    "veri_yil": 5.0,
-    "toplam_getiri": 9.685,
-    "yillik_bilesik": 0.607,
-    "maks_dusus": -0.3347,
-    "mevcut_dusus": -0.1337,
-    "calmar": 1.81,
-    "var95_gunluk": -0.0313,
-    "oynaklik": 0.3316,
-    "amihud_1mn": 0.0,
-    "tavan_1y": 0,
-    "taban_1y": 0,
-    "hacim_20g_orani": 1.07,
-    "dca_12ay": {
-     "ay": 12,
-     "yatirilan": 30000,
-     "deger": 31960.79,
-     "getiri": 0.0654,
-     "ort_maliyet": 352.7
-    }
-   },
-   "yok_veri": [
-    "AKD / aracı kurum dağılımı",
-    "Takas",
-    "Kademe (derinlik)"
-   ],
-   "tuzaklar": [],
-   "ozet": "Güçlü yanları: borçluluk düşük, faaliyet nakit akışı pozitif, teknik görünüm olumlu. Belirgin bir tuzak işareti bulunmadı. Son 60 gün KAP: temettü.",
-   "seviyeler": {
-    "destekler": [
-     {
-      "fiyat": 366.82,
-      "guc": 2
-     },
-     {
-      "fiyat": 357.29,
-      "guc": 4
-     },
-     {
-      "fiyat": 348.92,
-      "guc": 4
-     }
-    ],
-    "direncler": [
-     {
-      "fiyat": 380.72,
-      "guc": 2
-     },
-     {
-      "fiyat": 393.72,
-      "guc": 6
-     },
-     {
-      "fiyat": 404.9,
-      "guc": 2
-     }
-    ],
-    "alim_bolgesi": [
-     366.82,
-     373.77
-    ],
-    "satis_bolgesi": [
-     373.77,
-     380.72
-    ],
-    "uyari_cizgileri": [
-     {
-      "ad": "Zarar-kes",
-      "fiyat": 354.73,
-      "tur": "stop"
-     },
-     {
-      "ad": "Hedef",
-      "fiyat": 380.72,
-      "tur": "hedef"
-     },
-     {
-      "ad": "Destek kırılımı",
-      "fiyat": 361.32,
-      "tur": "uyari"
-     },
-     {
-      "ad": "Direnç kırılımı",
-      "fiyat": 386.44,
-      "tur": "uyari"
-     }
-    ],
-    "isaretler": [
-     {
-      "tur": "dip",
-      "tarih": "2025-12-11",
-      "fiyat": 260.22,
-      "etiket": "52h dip"
-     },
-     {
-      "tur": "tepe",
-      "tarih": "2026-09-22",
-      "fiyat": 443.25,
-      "etiket": "52h tepe"
-     },
-     {
-      "tur": "dip",
-      "tarih": "2026-11-26",
-      "fiyat": 358.25,
-      "etiket": "son dip"
-     },
-     {
-      "tur": "tepe",
-      "tarih": "2026-11-30",
-      "fiyat": 380.5,
-      "etiket": "son tepe"
-     }
-    ]
-   },
-   "grafik": {
-    "t": [
-     "2026-06-11",
-     "2026-06-12",
-     "2026-06-15",
-     "2026-06-16",
-     "2026-06-17",
-     "2026-06-18",
-     "2026-06-19",
-     "2026-06-22",
-     "2026-06-23",
-     "2026-06-24",
-     "2026-06-25",
-     "2026-06-26",
-     "2026-06-29",
-     "2026-06-30",
-     "2026-07-01",
-     "2026-07-02",
-     "2026-07-03",
-     "2026-07-06",
-     "2026-07-07",
-     "2026-07-08",
-     "2026-07-09",
-     "2026-07-10",
-     "2026-07-13",
-     "2026-07-14",
-     "2026-07-16",
-     "2026-07-17",
-     "2026-07-20",
-     "2026-07-21",
-     "2026-07-22",
-     "2026-07-23",
-     "2026-07-24",
-     "2026-07-27",
-     "2026-07-28",
-     "2026-07-29",
-     "2026-07-30",
-     "2026-07-31",
-     "2026-08-03",
-     "2026-08-04",
-     "2026-08-05",
-     "2026-08-06",
-     "2026-08-07",
-     "2026-08-10",
-     "2026-08-11",
-     "2026-08-12",
-     "2026-08-13",
-     "2026-08-14",
-     "2026-08-17",
-     "2026-08-18",
-     "2026-08-19",
-     "2026-08-20",
-     "2026-08-21",
-     "2026-08-24",
-     "2026-08-25",
-     "2026-08-26",
-     "2026-08-27",
-     "2026-08-28",
-     "2026-08-31",
-     "2026-09-01",
-     "2026-09-02",
-     "2026-09-03",
-     "2026-09-04",
-     "2026-09-07",
-     "2026-09-08",
-     "2026-09-09",
-     "2026-09-10",
-     "2026-09-11",
-     "2026-09-14",
-     "2026-09-15",
-     "2026-09-16",
-     "2026-09-17",
-     "2026-09-18",
-     "2026-09-21",
-     "2026-09-22",
-     "2026-09-23",
-     "2026-09-24",
-     "2026-09-25",
-     "2026-09-28",
-     "2026-09-29",
-     "2026-09-30",
-     "2026-10-01",
-     "2026-10-02",
-     "2026-10-05",
-     "2026-10-06",
-     "2026-10-07",
-     "2026-10-08",
-     "2026-10-09",
-     "2026-10-12",
-     "2026-10-13",
-     "2026-10-14",
-     "2026-10-15",
-     "2026-10-16",
-     "2026-10-19",
-     "2026-10-20",
-     "2026-10-21",
-     "2026-10-22",
-     "2026-10-23",
-     "2026-10-26",
-     "2026-10-27",
-     "2026-10-28",
-     "2026-10-30",
-     "2026-11-02",
-     "2026-11-03",
-     "2026-11-04",
-     "2026-11-05",
-     "2026-11-06",
-     "2026-11-09",
-     "2026-11-10",
-     "2026-11-11",
-     "2026-11-12",
-     "2026-11-13",
-     "2026-11-16",
-     "2026-11-17",
-     "2026-11-18",
-     "2026-11-19",
-     "2026-11-20",
-     "2026-11-23",
-     "2026-11-24",
-     "2026-11-25",
-     "2026-11-26",
-     "2026-11-27",
-     "2026-11-30",
-     "2026-12-01",
-     "2026-12-02",
-     "2026-12-03",
-     "2026-12-04",
-     "2026-12-07",
-     "2026-12-08",
-     "2026-12-09",
-     "2026-12-10",
-     "2026-12-11"
-    ],
-    "c": [
-     376.25,
-     375.76,
-     389.6,
-     381.69,
-     380.2,
-     389.39,
-     380.95,
-     376.72,
-     380.45,
-     371.75,
-     373.24,
-     372.25,
-     368.77,
-     363.05,
-     362.31,
-     355.35,
-     354.85,
-     368.77,
-     372.0,
-     373.49,
-     362.81,
-     370.26,
-     372.0,
-     382.19,
-     393.87,
-     383.68,
-     397.59,
-     390.64,
-     397.35,
-     388.15,
-     377.96,
-     380.95,
-     387.16,
-     384.18,
-     380.7,
-     387.9,
-     376.72,
-     383.43,
-     379.95,
-     379.95,
-     383.43,
-     381.94,
-     374.98,
-     381.69,
-     374.24,
-     372.5,
-     379.7,
-     402.56,
-     414.0,
-     408.53,
-     414.0,
-     409.77,
-     414.99,
-     415.73,
-     411.26,
-     413.0,
-     403.06,
-     405.8,
-     403.81,
-     410.27,
-     413.25,
-     415.49,
-     417.97,
-     424.93,
-     427.41,
-     432.14,
-     427.17,
-     413.25,
-     405.5,
-     418.0,
-     419.75,
-     433.0,
-     430.25,
-     433.75,
-     422.75,
-     424.75,
-     426.5,
-     421.75,
-     418.5,
-     408.0,
-     414.0,
-     413.5,
-     409.25,
-     394.25,
-     401.0,
-     402.75,
-     396.5,
-     411.25,
-     408.0,
-     401.5,
-     381.0,
-     371.0,
-     385.5,
-     385.5,
-     369.0,
-     373.0,
-     374.5,
-     363.0,
-     364.75,
-     347.5,
-     356.0,
-     359.5,
-     372.5,
-     369.25,
-     371.75,
-     381.5,
-     381.25,
-     377.5,
-     388.0,
-     395.5,
-     394.5,
-     393.25,
-     389.75,
-     384.0,
-     374.25,
-     370.25,
-     368.0,
-     359.75,
-     360.0,
-     370.75,
-     370.75,
-     371.5,
-     370.0,
-     365.75,
-     373.0,
-     365.75,
-     372.25,
-     377.25,
-     376.0,
-     375.75
-    ],
-    "e50": [
-     368.39,
-     368.68,
-     369.5,
-     369.98,
-     370.38,
-     371.12,
-     371.51,
-     371.71,
-     372.06,
-     372.04,
-     372.09,
-     372.1,
-     371.97,
-     371.62,
-     371.25,
-     370.63,
-     370.01,
-     369.96,
-     370.04,
-     370.18,
-     369.89,
-     369.9,
-     369.98,
-     370.46,
-     371.38,
-     371.86,
-     372.87,
-     373.57,
-     374.5,
-     375.04,
-     375.15,
-     375.38,
-     375.84,
-     376.17,
-     376.35,
-     376.8,
-     376.8,
-     377.06,
-     377.17,
-     377.28,
-     377.52,
-     377.69,
-     377.59,
-     377.75,
-     377.61,
-     377.41,
-     377.5,
-     378.48,
-     379.87,
-     381.0,
-     382.29,
-     383.37,
-     384.61,
-     385.83,
-     386.83,
-     387.85,
-     388.45,
-     389.13,
-     389.71,
-     390.51,
-     391.4,
-     392.35,
-     393.35,
-     394.59,
-     395.88,
-     397.3,
-     398.47,
-     399.05,
-     399.3,
-     400.04,
-     400.81,
-     402.07,
-     403.18,
-     404.38,
-     405.1,
-     405.87,
-     406.68,
-     407.27,
-     407.71,
-     407.72,
-     407.97,
-     408.18,
-     408.23,
-     407.68,
-     407.42,
-     407.23,
-     406.81,
-     406.99,
-     407.03,
-     406.81,
-     405.8,
-     404.43,
-     403.69,
-     402.98,
-     401.64,
-     400.52,
-     399.5,
-     398.07,
-     396.76,
-     394.83,
-     393.31,
-     391.98,
-     391.22,
-     390.36,
-     389.63,
-     389.31,
-     388.99,
-     388.54,
-     388.52,
-     388.79,
-     389.02,
-     389.18,
-     389.21,
-     389.0,
-     388.42,
-     387.71,
-     386.94,
-     385.87,
-     384.86,
-     384.3,
-     383.77,
-     383.29,
-     382.77,
-     382.1,
-     381.75,
-     381.12,
-     380.77,
-     380.63,
-     380.45,
-     380.27
-    ],
-    "e200": [
-     320.2,
-     320.75,
-     321.44,
-     322.04,
-     322.62,
-     323.28,
-     323.85,
-     324.38,
-     324.94,
-     325.4,
-     325.88,
-     326.34,
-     326.76,
-     327.12,
-     327.47,
-     327.75,
-     328.02,
-     328.43,
-     328.86,
-     329.3,
-     329.64,
-     330.04,
-     330.46,
-     330.97,
-     331.6,
-     332.12,
-     332.77,
-     333.35,
-     333.98,
-     334.52,
-     334.95,
-     335.41,
-     335.93,
-     336.41,
-     336.85,
-     337.36,
-     337.75,
-     338.2,
-     338.62,
-     339.03,
-     339.47,
-     339.89,
-     340.24,
-     340.65,
-     340.99,
-     341.3,
-     341.68,
-     342.29,
-     343.0,
-     343.66,
-     344.36,
-     345.01,
-     345.7,
-     346.4,
-     347.04,
-     347.7,
-     348.25,
-     348.82,
-     349.37,
-     349.98,
-     350.61,
-     351.25,
-     351.92,
-     352.64,
-     353.39,
-     354.17,
-     354.9,
-     355.48,
-     355.98,
-     356.59,
-     357.22,
-     357.97,
-     358.69,
-     359.44,
-     360.07,
-     360.71,
-     361.37,
-     361.97,
-     362.53,
-     362.98,
-     363.49,
-     363.99,
-     364.44,
-     364.74,
-     365.1,
-     365.47,
-     365.78,
-     366.23,
-     366.65,
-     367.0,
-     367.14,
-     367.17,
-     367.36,
-     367.54,
-     367.55,
-     367.61,
-     367.67,
-     367.63,
-     367.6,
-     367.4,
-     367.29,
-     367.21,
-     367.26,
-     367.28,
-     367.32,
-     367.47,
-     367.6,
-     367.7,
-     367.9,
-     368.18,
-     368.44,
-     368.69,
-     368.9,
-     369.05,
-     369.1,
-     369.11,
-     369.1,
-     369.01,
-     368.92,
-     368.93,
-     368.95,
-     368.98,
-     368.99,
-     368.96,
-     369.0,
-     368.96,
-     369.0,
-     369.08,
-     369.15,
-     369.21
-    ]
-   },
-   "sinyal": {
-    "renk": "sarı",
-    "seviye": "Orta",
-    "aksiyon": "SAT BÖLGESİ",
-    "devre_disi": false,
-    "gerekce": [
-     "Kalite 56 · Değer 0 · Zaman 66 · Risk 80",
-     "Adil değer 176.64 ₺, iskonto %-113",
-     "Fiyat satış bölgesinde (373.77–380.72) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
-    ]
-   }
-  },
-  {
    "sembol": "ASELS",
    "ad": "ASELSAN Elektronik Sanayi ve Ticaret Anonim Sirketi",
    "sektor": "Industrials",
    "fiyat": 349.0,
    "son_veri": "2026-12-11",
-   "puan": 45.9,
+   "puan": 47.9,
    "sinif": "Takip et",
    "veri_kapsami": 1.0,
    "motorlar": {
@@ -1791,16 +946,16 @@
     "deger": 0.0,
     "zamanlama": 76.2,
     "risk": 57.7,
-    "para_akisi": 10.5
+    "para_akisi": 10.6
    },
    "adil_deger": {
     "adil_deger": 68.75463472746566,
     "kotumser": 30.84696471173533,
-    "iyimser": 266.45814882349197,
+    "iyimser": 272.6485029061396,
     "yontemler": {
      "F/K": 68.75,
      "PD/DD": 30.85,
-     "FD/FAVOK": 266.46
+     "FD/FAVOK": 272.65
     },
     "iskonto": -4.0760214403492965,
     "iskonto_fiyatlari": {
@@ -1819,22 +974,23 @@
    "gostergeler": {
     "rsi": 57.113,
     "adx": 16.889,
-    "cmf20": -0.156,
-    "hacim_orani": 0.937,
+    "cmf20": -0.155,
+    "hacim_orani": 0.939,
     "vol_yillik": 0.506,
     "maks_dusus": -0.435,
     "pe": 36.563,
     "pb": 4.751,
-    "ev_ebitda": 29.104,
+    "ev_ebitda": 29.024,
     "roe": 0.13,
     "borc_ozk": 25.585,
     "ciro_buyume": 0.351,
     "kar_buyume": 0.816
    },
    "haber": {
-    "kap_skoru": 1,
+    "kap_skoru": 3,
     "kategoriler": [
-     "temettu"
+     "temettu",
+     "yeni_is"
     ],
     "olaylar": [
      {
@@ -1858,12 +1014,32 @@
       "kaynak": "haber başlığı"
      },
      {
+      "tarih": "2026-11-24",
+      "konu": "ASELS Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları",
+      "ozet": "",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZuV0lCRzNfRkJ0eXpiN01YalhMaW1yQlFlUjZXWmR4VlNuWl9IbXVIVnVZZUhGMVVOOG8xYVh0Z0tvUXF6TE9MRWxNNU42aWxmVFVib1JkblhVYktYOFlZelhtYUs0TDV1N09VZVMzUXlkLVdyNk9DdGs4aFJKOUVnV3RHZjA0RTlIcXVKRQ?oc=5",
+      "kategoriler": [
+       "temettu"
+      ],
+      "kaynak": "haber başlığı"
+     },
+     {
       "tarih": "2026-11-23",
       "konu": "ASELSAN yatırımcılarına temettü ödemesi yarın: Hisse başına ne kadar dağıtılacak?",
       "ozet": "",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkVFZWhwZF8xVGxIRkNBY3BVUGt1OUFoMDVrWW0xLWRaUGhkMnQta0c2S2F4ZXIyek1VWHdtT0duVE1oNXRvUmU5V1ZVNkNsNmJLa1RGWF91Nl95X2hvQkFkano2MFo0NUtmZmxiZ1FFVFlqMGNQQmVIb3dyeHhVVnBvWkRDbVV0R0d4dGFnVXNHUUJIZHJnRl9PaUZBV2FidVVidTVOeU9UVHR6bWJyU2J0a2E?oc=5",
       "kategoriler": [
        "temettu"
+      ],
+      "kaynak": "haber başlığı"
+     },
+     {
+      "tarih": "2026-11-16",
+      "konu": "ASELSAN hisse: Yeni İş İlişkisi",
+      "ozet": "",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZS0J1dFBkSThwQU1yQ1dpSVdKeGItZklfX19TbGFleHdveW5SR0N0b2N5MGsyWWdKVTNHYVYzY1Y3WHNJYWc1WnktVGNyQ0xERmN3UFdrU0kwdw?oc=5",
+      "kategoriler": [
+       "yeni_is"
       ],
       "kaynak": "haber başlığı"
      }
@@ -1888,22 +1064,10 @@
       "tarih": "2026-11-18"
      },
      {
-      "baslik": "ASELS Hisse Haberleri: Bank Of America'dan Yüklü Alım",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcmJHMVh4djdneDgtNlJaVjJQb0pUYWdhc216MFY0czZXeFdqVXhCQ013alNXSzRIYWRyaUhMQ0hsdXh4MkF1MkozYUdIRFVmcTAzTkVGNk82VXNueGpDZzhoNVBFVnRpd3R0LU1IMDRJRE5fQnVrSzRSbUNPZ2dtLXdqWkxzUkR2aGRR?oc=5",
-      "tarih": "2026-12-07"
-     },
-     {
       "baslik": "ASELSAN'dan temettü ödemesi: Hisse başına net 0,36 TL ödeyecek",
       "kaynak": "Borsa Gundem",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDh5SWtwb0g2eVhMNk1YaVhxem52Nm5saVZGT3U1ck9zR2hVM2RKX0I0VG9wRHZGVFE1ZDhTX1o1d2ZocUM1UGVraVlGeFRTOFFfX18wTGEydkEtOHpRWThvVEd1US04U2tFemtaRjNyV05hckhsczh6aW9ZYUpNMl9pbjBMbzZUelRhVjJNS1F6YWt4?oc=5",
       "tarih": "2026-11-24"
-     },
-     {
-      "baslik": "ASELSAN hisse: Kurumsal Yönetim İlkelerine Uyum Derecelendirmesi",
-      "kaynak": "ssbulten.com.tr",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6cGw2Y3dsVkwzQlAwLWRwYks5cXByLWpOX0NkUHYyQmxTZGtDUlg5a19ISFQyb0ZXT2ZkZm5Rc1gtMlRabmtpVVpnZ2JIVFRONE1PM2dQemVLQQ?oc=5",
-      "tarih": "2026-12-10"
      },
      {
       "baslik": "ASELS Hedef Fiyat Raporu: 16 Kurumdan %46 Prim Beklentisi",
@@ -1912,9 +1076,21 @@
       "tarih": "2026-11-15"
      },
      {
+      "baslik": "ASELSAN hisse: Yeni İş İlişkisi",
+      "kaynak": "ssbulten.com.tr",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZS0J1dFBkSThwQU1yQ1dpSVdKeGItZklfX19TbGFleHdveW5SR0N0b2N5MGsyWWdKVTNHYVYzY1Y3WHNJYWc1WnktVGNyQ0xERmN3UFdrU0kwdw?oc=5",
+      "tarih": "2026-11-16"
+     },
+     {
       "baslik": "Aselsan’ın hisse fiyatında temettü düzeltmesi yapıldı",
       "kaynak": "Borsa Gundem",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWTh0UjlfNlZ1LWNRTl8ycFRpNEdHLUVqdFRidkVNaWhPOXRESjhkdl9LbGNpQjk2aGFRcVdmUXZ5a2RhNHI1bEd6aHVneXRZMFZ6NnQ0UmItcUY1M0gzTGlydTZacXFibVJ1WWMzbll4ekdUbU9yY3lxUE5jTlEycG1FSEVMWHBiZE1n?oc=5",
+      "tarih": "2026-11-24"
+     },
+     {
+      "baslik": "ASELS Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZuV0lCRzNfRkJ0eXpiN01YalhMaW1yQlFlUjZXWmR4VlNuWl9IbXVIVnVZZUhGMVVOOG8xYVh0Z0tvUXF6TE9MRWxNNU42aWxmVFVib1JkblhVYktYOFlZelhtYUs0TDV1N09VZVMzUXlkLVdyNk9DdGs4aFJKOUVnV3RHZjA0RTlIcXVKRQ?oc=5",
       "tarih": "2026-11-24"
      }
     ],
@@ -2019,7 +1195,7 @@
      "siddet": "uyari"
     }
    ],
-   "ozet": "Güçlü yanları: borçluluk düşük, faaliyet nakit akışı pozitif, teknik görünüm olumlu. Dikkat: Değerleme yöntemleri birbirinden çok farklı sonuç veriyor. Son 60 gün KAP: temettü.",
+   "ozet": "Güçlü yanları: borçluluk düşük, faaliyet nakit akışı pozitif, teknik görünüm olumlu. Dikkat: Değerleme yöntemleri birbirinden çok farklı sonuç veriyor. Son 60 gün KAP: temettü, yeni iş ilişkisi.",
    "seviyeler": {
     "destekler": [
      {
@@ -2650,6 +1826,838 @@
    }
   },
   {
+   "sembol": "BIMAS",
+   "ad": "BIM Birlesik Magazalar A.S.",
+   "sektor": "Consumer Defensive",
+   "fiyat": 375.75,
+   "son_veri": "2026-12-11",
+   "puan": 45.8,
+   "sinif": "Takip et",
+   "veri_kapsami": 1.0,
+   "motorlar": {
+    "kalite": 55.6,
+    "deger": 0.0,
+    "zamanlama": 65.9,
+    "risk": 79.8,
+    "para_akisi": 16.7
+   },
+   "adil_deger": {
+    "adil_deger": 173.45592080537654,
+    "kotumser": 132.2817252949654,
+    "iyimser": 276.6888109882402,
+    "yontemler": {
+     "F/K": 276.69,
+     "PD/DD": 132.28,
+     "FD/FAVOK": 173.46
+    },
+    "iskonto": -1.1662564082871771,
+    "iskonto_fiyatlari": {
+     "%20": 138.76,
+     "%30": 121.42,
+     "%40": 104.07
+    },
+    "yontem_sayisi": 3
+   },
+   "risk_plani": {
+    "zarar_kes": 354.73,
+    "zarar_mesafe": 0.0559,
+    "onerilen_pozisyon_orani": 0.1,
+    "not": "Sermayenin %1'ini riske atan boyut, tek hisse en fazla %10"
+   },
+   "gostergeler": {
+    "rsi": 50.467,
+    "adx": 14.067,
+    "cmf20": -0.333,
+    "hacim_orani": 1.075,
+    "vol_yillik": 0.332,
+    "maks_dusus": -0.335,
+    "pe": 13.788,
+    "pb": 2.006,
+    "ev_ebitda": 13.285,
+    "roe": 0.145,
+    "borc_ozk": 30.841,
+    "ciro_buyume": 0.054,
+    "kar_buyume": 0.531
+   },
+   "haber": {
+    "kap_skoru": 0,
+    "kategoriler": [],
+    "olaylar": [],
+    "haberler": [
+     {
+      "baslik": "BIMAS Hisse Hedef Fiyatı Güncellendi: %57 Yükseliş Potansiyeli",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQ2xqV19RdE8tV2dnazFBenRtbFg5eU9VYlN0YS1Ec2VvcmZOUk9EeFBCaThQclhjTk5zWXpPX1BxclFwZ09oa1NpeFpLNExtc0ZuWVp0ZFdIbTM0TG9INENINmowdWhFMXFBWGIyQTZZRERoSnFHOUI0Ump1UDk1S1JaS0F5R1kxTGxV?oc=5",
+      "tarih": "2026-11-18"
+     },
+     {
+      "baslik": "BIMAS Hisse Yorumları (BIM MAGAZALAR Güncel Yorumlar)",
+      "kaynak": "Mynet Finans",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vV0hOUUtCVVhDQWEzYmIyLWxkWWoxR3BSTWFGRmZGM2RyeGhtR1U1VDItZnBzS3lkSjNWRUU4aVJtY2oxVW5ucU5zQnl1dTQtejhSbDgwMnNoQlUyVWp3TFdKRVY1Qjk1aGpJd3E2TGpPVi0wTTAtbQ?oc=5",
+      "tarih": "2026-12-11"
+     },
+     {
+      "baslik": "KAP *** BİM BİRLEŞİK MAĞAZALAR A.Ş. *** BIMAS *** Şirket Genel Bilgi Formu",
+      "kaynak": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3oyWUpMOEItU2Y5aHlFdkxXX0xhQnViZDQwSTVCZ3p6eHZkRmZEYUpBbldpRy1NN3NxOUVqdkp1ZDg4cy1zQ2d4TWg3VVFndnlxQTJHX2VOczJ4a2I0UHJXNEY0U25HalMwU3V1V3lpMEtzWGZkbkp1dTlGamtrNXg4eWl3RU8tOE1nNkZYTThFU3ZJRkhNTnNvWUp2NW9MZWZkbnZRTk5rN2lnN0tmanpXNFdDMms?oc=5",
+      "tarih": "2026-12-01"
+     },
+     {
+      "baslik": "BIM BIRLESIK MAG - KAP Haberleri - 2026-12-01 tarihli",
+      "kaynak": "Bloomberght",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yeTY3QVY3WkxNMW5Fd0VGV00tQkV1eEVmSjk3QTltNDVSVHdyWWFxY0lKbEVtT2RGNWxZeEdYWGUwTUJKc285Uk1aTDJrenprUm9PdnhQNXRMRUpURG96UlFCdTNVOWtUTV8tcXItaURnUHpJemZmb0FQSnY2ZGM?oc=5",
+      "tarih": "2026-12-01"
+     },
+     {
+      "baslik": "İş Yatırım'dan BIMAS Için Teknik Analiz Ve Beklenti",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQODhHRlljeVBIR2lsYkJUT3lfa0tpd2RIR083aU1mUDJMTTZHRll4TXB6d093RW8teTdPTS1aa2xZcnhBcERzaDR1cURSNnMydlNETDVCVFpwWGJpQ2NNYjU0NlVjZlNiRkhuX0ZyQ25EUzduUDVveGlzdjhyY0lSdWJn?oc=5",
+      "tarih": "2026-12-09"
+     },
+     {
+      "baslik": "Para Girişi Olan Hisseler: THYAO, YKBNK, BIMAS (11.12.2026)",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNThlWVhTUlZpcE1laFZTWTl6VTM3MXhDLTFIR3FlX29BUjFmenJYNW56bkpCSEMza3lZbXZReTJvOWo4dlc3Nm5QTWVtU1JxeGdCd1kzTXhBbVByVzQwaVNMRHFFWlZ5YzItcjktR1N1NjJQNEl5U0xkc21HeURqLXpNWms?oc=5",
+      "tarih": "2026-12-11"
+     },
+     {
+      "baslik": "QNB Yatırım Tarafından Satılan Hisseler: BIMAS, ASELS, TUPRS Lider",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPeURlUG8xOXgtSnIyZ3g3bDJTXzF5WWc3UTJCZzVDLThVZkdTNDk3VkdUMXBLT3lpU2VST1dsZDEtNVY0YWlpNTNVUlNUX1g1N2pWT0g0UHZmbWVnb2otNF8xWjJoWmZsRE1SeHRjZGZYcXBYTkNBWWxhblJjZF8zSTdiMUhfX0pGTDNwTkswWTRQUHM?oc=5",
+      "tarih": "2026-12-11"
+     },
+     {
+      "baslik": "Borsada Para Girişi: THYAO, ASELS, BIMAS Öne Çıktı",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2ljM2lYVG9kbnNja1JQYlY2bmtvWEdEOGp1TWFRdWlwWUtSUkVHcTJISk52cmNWZ0NQcnRUdVpCOU5QMUdZYU1IY2ZRZXdHamFLamhLNXRtdTUzNF9mRzJINEZrZU9jTlRPYm0wSFVpdURlMFgtNXJRelpyelVaZQ?oc=5",
+      "tarih": "2026-12-09"
+     }
+    ],
+    "yz": null
+   },
+   "uyarilar": [],
+   "detay": {
+    "gunluk_degisim": -0.0007,
+    "piyasa_degeri": 444617457664.0,
+    "net_kar_12ay": 32246057000.0,
+    "ozkaynak": 221686578000.0,
+    "graham": {
+     "deger": 338.93,
+     "iskonto": -0.1086
+    },
+    "kazanc_verimi": 0.0725,
+    "fk_senaryo": [
+     {
+      "fk": 8,
+      "fiyat": 218.01,
+      "fark": -0.4198
+     },
+     {
+      "fk": 10,
+      "fiyat": 272.51,
+      "fark": -0.2747
+     },
+     {
+      "fk": 12,
+      "fiyat": 327.02,
+      "fark": -0.1297
+     }
+    ],
+    "ortalamalar": [
+     {
+      "ad": "EMA 21",
+      "seviye": 373.93,
+      "uzaklik": 0.0049
+     },
+     {
+      "ad": "SMA 20",
+      "seviye": 374.12,
+      "uzaklik": 0.0043
+     },
+     {
+      "ad": "SMA 50",
+      "seviye": 380.04,
+      "uzaklik": -0.0113
+     },
+     {
+      "ad": "SMA 200",
+      "seviye": 378.29,
+      "uzaklik": -0.0067
+     }
+    ],
+    "kesisim": {
+     "tur": "Altın Kesişim",
+     "tarih": "2025-07-29"
+    },
+    "mayer": 0.99,
+    "bollinger": {
+     "pctb": 0.54,
+     "bant_genislik": 0.1037
+    },
+    "macd_hist": 1.296,
+    "rsi": 50.5,
+    "zirve_52h": 433.75,
+    "dip_52h": 262.04,
+    "ath": 433.75,
+    "ath_uzaklik": -0.1337,
+    "ath_gun": 56,
+    "atl": 27.55,
+    "veri_yil": 5.0,
+    "toplam_getiri": 9.685,
+    "yillik_bilesik": 0.607,
+    "maks_dusus": -0.3347,
+    "mevcut_dusus": -0.1337,
+    "calmar": 1.81,
+    "var95_gunluk": -0.0313,
+    "oynaklik": 0.3316,
+    "amihud_1mn": 0.0,
+    "tavan_1y": 0,
+    "taban_1y": 0,
+    "hacim_20g_orani": 1.07,
+    "dca_12ay": {
+     "ay": 12,
+     "yatirilan": 30000,
+     "deger": 31960.79,
+     "getiri": 0.0654,
+     "ort_maliyet": 352.7
+    }
+   },
+   "yok_veri": [
+    "AKD / aracı kurum dağılımı",
+    "Takas",
+    "Kademe (derinlik)"
+   ],
+   "tuzaklar": [],
+   "ozet": "Güçlü yanları: borçluluk düşük, faaliyet nakit akışı pozitif, teknik görünüm olumlu. Belirgin bir tuzak işareti bulunmadı.",
+   "seviyeler": {
+    "destekler": [
+     {
+      "fiyat": 366.82,
+      "guc": 2
+     },
+     {
+      "fiyat": 357.29,
+      "guc": 4
+     },
+     {
+      "fiyat": 348.92,
+      "guc": 4
+     }
+    ],
+    "direncler": [
+     {
+      "fiyat": 380.72,
+      "guc": 2
+     },
+     {
+      "fiyat": 393.72,
+      "guc": 6
+     },
+     {
+      "fiyat": 404.9,
+      "guc": 2
+     }
+    ],
+    "alim_bolgesi": [
+     366.82,
+     373.77
+    ],
+    "satis_bolgesi": [
+     373.77,
+     380.72
+    ],
+    "uyari_cizgileri": [
+     {
+      "ad": "Zarar-kes",
+      "fiyat": 354.73,
+      "tur": "stop"
+     },
+     {
+      "ad": "Hedef",
+      "fiyat": 380.72,
+      "tur": "hedef"
+     },
+     {
+      "ad": "Destek kırılımı",
+      "fiyat": 361.32,
+      "tur": "uyari"
+     },
+     {
+      "ad": "Direnç kırılımı",
+      "fiyat": 386.44,
+      "tur": "uyari"
+     }
+    ],
+    "isaretler": [
+     {
+      "tur": "dip",
+      "tarih": "2025-12-11",
+      "fiyat": 260.22,
+      "etiket": "52h dip"
+     },
+     {
+      "tur": "tepe",
+      "tarih": "2026-09-22",
+      "fiyat": 443.25,
+      "etiket": "52h tepe"
+     },
+     {
+      "tur": "dip",
+      "tarih": "2026-11-26",
+      "fiyat": 358.25,
+      "etiket": "son dip"
+     },
+     {
+      "tur": "tepe",
+      "tarih": "2026-11-30",
+      "fiyat": 380.5,
+      "etiket": "son tepe"
+     }
+    ]
+   },
+   "grafik": {
+    "t": [
+     "2026-06-11",
+     "2026-06-12",
+     "2026-06-15",
+     "2026-06-16",
+     "2026-06-17",
+     "2026-06-18",
+     "2026-06-19",
+     "2026-06-22",
+     "2026-06-23",
+     "2026-06-24",
+     "2026-06-25",
+     "2026-06-26",
+     "2026-06-29",
+     "2026-06-30",
+     "2026-07-01",
+     "2026-07-02",
+     "2026-07-03",
+     "2026-07-06",
+     "2026-07-07",
+     "2026-07-08",
+     "2026-07-09",
+     "2026-07-10",
+     "2026-07-13",
+     "2026-07-14",
+     "2026-07-16",
+     "2026-07-17",
+     "2026-07-20",
+     "2026-07-21",
+     "2026-07-22",
+     "2026-07-23",
+     "2026-07-24",
+     "2026-07-27",
+     "2026-07-28",
+     "2026-07-29",
+     "2026-07-30",
+     "2026-07-31",
+     "2026-08-03",
+     "2026-08-04",
+     "2026-08-05",
+     "2026-08-06",
+     "2026-08-07",
+     "2026-08-10",
+     "2026-08-11",
+     "2026-08-12",
+     "2026-08-13",
+     "2026-08-14",
+     "2026-08-17",
+     "2026-08-18",
+     "2026-08-19",
+     "2026-08-20",
+     "2026-08-21",
+     "2026-08-24",
+     "2026-08-25",
+     "2026-08-26",
+     "2026-08-27",
+     "2026-08-28",
+     "2026-08-31",
+     "2026-09-01",
+     "2026-09-02",
+     "2026-09-03",
+     "2026-09-04",
+     "2026-09-07",
+     "2026-09-08",
+     "2026-09-09",
+     "2026-09-10",
+     "2026-09-11",
+     "2026-09-14",
+     "2026-09-15",
+     "2026-09-16",
+     "2026-09-17",
+     "2026-09-18",
+     "2026-09-21",
+     "2026-09-22",
+     "2026-09-23",
+     "2026-09-24",
+     "2026-09-25",
+     "2026-09-28",
+     "2026-09-29",
+     "2026-09-30",
+     "2026-10-01",
+     "2026-10-02",
+     "2026-10-05",
+     "2026-10-06",
+     "2026-10-07",
+     "2026-10-08",
+     "2026-10-09",
+     "2026-10-12",
+     "2026-10-13",
+     "2026-10-14",
+     "2026-10-15",
+     "2026-10-16",
+     "2026-10-19",
+     "2026-10-20",
+     "2026-10-21",
+     "2026-10-22",
+     "2026-10-23",
+     "2026-10-26",
+     "2026-10-27",
+     "2026-10-28",
+     "2026-10-30",
+     "2026-11-02",
+     "2026-11-03",
+     "2026-11-04",
+     "2026-11-05",
+     "2026-11-06",
+     "2026-11-09",
+     "2026-11-10",
+     "2026-11-11",
+     "2026-11-12",
+     "2026-11-13",
+     "2026-11-16",
+     "2026-11-17",
+     "2026-11-18",
+     "2026-11-19",
+     "2026-11-20",
+     "2026-11-23",
+     "2026-11-24",
+     "2026-11-25",
+     "2026-11-26",
+     "2026-11-27",
+     "2026-11-30",
+     "2026-12-01",
+     "2026-12-02",
+     "2026-12-03",
+     "2026-12-04",
+     "2026-12-07",
+     "2026-12-08",
+     "2026-12-09",
+     "2026-12-10",
+     "2026-12-11"
+    ],
+    "c": [
+     376.25,
+     375.76,
+     389.6,
+     381.69,
+     380.2,
+     389.39,
+     380.95,
+     376.72,
+     380.45,
+     371.75,
+     373.24,
+     372.25,
+     368.77,
+     363.05,
+     362.31,
+     355.35,
+     354.85,
+     368.77,
+     372.0,
+     373.49,
+     362.81,
+     370.26,
+     372.0,
+     382.19,
+     393.87,
+     383.68,
+     397.59,
+     390.64,
+     397.35,
+     388.15,
+     377.96,
+     380.95,
+     387.16,
+     384.18,
+     380.7,
+     387.9,
+     376.72,
+     383.43,
+     379.95,
+     379.95,
+     383.43,
+     381.94,
+     374.98,
+     381.69,
+     374.24,
+     372.5,
+     379.7,
+     402.56,
+     414.0,
+     408.53,
+     414.0,
+     409.77,
+     414.99,
+     415.73,
+     411.26,
+     413.0,
+     403.06,
+     405.8,
+     403.81,
+     410.27,
+     413.25,
+     415.49,
+     417.97,
+     424.93,
+     427.41,
+     432.14,
+     427.17,
+     413.25,
+     405.5,
+     418.0,
+     419.75,
+     433.0,
+     430.25,
+     433.75,
+     422.75,
+     424.75,
+     426.5,
+     421.75,
+     418.5,
+     408.0,
+     414.0,
+     413.5,
+     409.25,
+     394.25,
+     401.0,
+     402.75,
+     396.5,
+     411.25,
+     408.0,
+     401.5,
+     381.0,
+     371.0,
+     385.5,
+     385.5,
+     369.0,
+     373.0,
+     374.5,
+     363.0,
+     364.75,
+     347.5,
+     356.0,
+     359.5,
+     372.5,
+     369.25,
+     371.75,
+     381.5,
+     381.25,
+     377.5,
+     388.0,
+     395.5,
+     394.5,
+     393.25,
+     389.75,
+     384.0,
+     374.25,
+     370.25,
+     368.0,
+     359.75,
+     360.0,
+     370.75,
+     370.75,
+     371.5,
+     370.0,
+     365.75,
+     373.0,
+     365.75,
+     372.25,
+     377.25,
+     376.0,
+     375.75
+    ],
+    "e50": [
+     368.39,
+     368.68,
+     369.5,
+     369.98,
+     370.38,
+     371.12,
+     371.51,
+     371.71,
+     372.06,
+     372.04,
+     372.09,
+     372.1,
+     371.97,
+     371.62,
+     371.25,
+     370.63,
+     370.01,
+     369.96,
+     370.04,
+     370.18,
+     369.89,
+     369.9,
+     369.98,
+     370.46,
+     371.38,
+     371.86,
+     372.87,
+     373.57,
+     374.5,
+     375.04,
+     375.15,
+     375.38,
+     375.84,
+     376.17,
+     376.35,
+     376.8,
+     376.8,
+     377.06,
+     377.17,
+     377.28,
+     377.52,
+     377.69,
+     377.59,
+     377.75,
+     377.61,
+     377.41,
+     377.5,
+     378.48,
+     379.87,
+     381.0,
+     382.29,
+     383.37,
+     384.61,
+     385.83,
+     386.83,
+     387.85,
+     388.45,
+     389.13,
+     389.71,
+     390.51,
+     391.4,
+     392.35,
+     393.35,
+     394.59,
+     395.88,
+     397.3,
+     398.47,
+     399.05,
+     399.3,
+     400.04,
+     400.81,
+     402.07,
+     403.18,
+     404.38,
+     405.1,
+     405.87,
+     406.68,
+     407.27,
+     407.71,
+     407.72,
+     407.97,
+     408.18,
+     408.23,
+     407.68,
+     407.42,
+     407.23,
+     406.81,
+     406.99,
+     407.03,
+     406.81,
+     405.8,
+     404.43,
+     403.69,
+     402.98,
+     401.64,
+     400.52,
+     399.5,
+     398.07,
+     396.76,
+     394.83,
+     393.31,
+     391.98,
+     391.22,
+     390.36,
+     389.63,
+     389.31,
+     388.99,
+     388.54,
+     388.52,
+     388.79,
+     389.02,
+     389.18,
+     389.21,
+     389.0,
+     388.42,
+     387.71,
+     386.94,
+     385.87,
+     384.86,
+     384.3,
+     383.77,
+     383.29,
+     382.77,
+     382.1,
+     381.75,
+     381.12,
+     380.77,
+     380.63,
+     380.45,
+     380.27
+    ],
+    "e200": [
+     320.2,
+     320.75,
+     321.44,
+     322.04,
+     322.62,
+     323.28,
+     323.85,
+     324.38,
+     324.94,
+     325.4,
+     325.88,
+     326.34,
+     326.76,
+     327.12,
+     327.47,
+     327.75,
+     328.02,
+     328.43,
+     328.86,
+     329.3,
+     329.64,
+     330.04,
+     330.46,
+     330.97,
+     331.6,
+     332.12,
+     332.77,
+     333.35,
+     333.98,
+     334.52,
+     334.95,
+     335.41,
+     335.93,
+     336.41,
+     336.85,
+     337.36,
+     337.75,
+     338.2,
+     338.62,
+     339.03,
+     339.47,
+     339.89,
+     340.24,
+     340.65,
+     340.99,
+     341.3,
+     341.68,
+     342.29,
+     343.0,
+     343.66,
+     344.36,
+     345.01,
+     345.7,
+     346.4,
+     347.04,
+     347.7,
+     348.25,
+     348.82,
+     349.37,
+     349.98,
+     350.61,
+     351.25,
+     351.92,
+     352.64,
+     353.39,
+     354.17,
+     354.9,
+     355.48,
+     355.98,
+     356.59,
+     357.22,
+     357.97,
+     358.69,
+     359.44,
+     360.07,
+     360.71,
+     361.37,
+     361.97,
+     362.53,
+     362.98,
+     363.49,
+     363.99,
+     364.44,
+     364.74,
+     365.1,
+     365.47,
+     365.78,
+     366.23,
+     366.65,
+     367.0,
+     367.14,
+     367.17,
+     367.36,
+     367.54,
+     367.55,
+     367.61,
+     367.67,
+     367.63,
+     367.6,
+     367.4,
+     367.29,
+     367.21,
+     367.26,
+     367.28,
+     367.32,
+     367.47,
+     367.6,
+     367.7,
+     367.9,
+     368.18,
+     368.44,
+     368.69,
+     368.9,
+     369.05,
+     369.1,
+     369.11,
+     369.1,
+     369.01,
+     368.92,
+     368.93,
+     368.95,
+     368.98,
+     368.99,
+     368.96,
+     369.0,
+     368.96,
+     369.0,
+     369.08,
+     369.15,
+     369.21
+    ]
+   },
+   "sinyal": {
+    "renk": "sarı",
+    "seviye": "Orta",
+    "aksiyon": "SAT BÖLGESİ",
+    "devre_disi": false,
+    "gerekce": [
+     "Kalite 56 · Değer 0 · Zaman 66 · Risk 80",
+     "Adil değer 173.46 ₺, iskonto %-117",
+     "Fiyat satış bölgesinde (373.77–380.72) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
+    ]
+   }
+  },
+  {
    "sembol": "ALARK",
    "ad": "Alarko Holding A.S.",
    "sektor": "Industrials",
@@ -2668,11 +2676,11 @@
    "adil_deger": {
     "adil_deger": 106.125143135967,
     "kotumser": 100.5,
-    "iyimser": 132.09294878731762,
+    "iyimser": 138.71741582517964,
     "yontemler": {
      "F/K": 106.13,
      "PD/DD": 100.5,
-     "FD/FAVOK": 132.09
+     "FD/FAVOK": 138.72
     },
     "iskonto": 0.05300481082753494,
     "iskonto_fiyatlari": {
@@ -2697,7 +2705,7 @@
     "maks_dusus": -0.469,
     "pe": 6.821,
     "pb": 0.42,
-    "ev_ebitda": 18.679,
+    "ev_ebitda": 18.296,
     "roe": 0.062,
     "borc_ozk": 39.411,
     "ciro_buyume": 7.327,
@@ -2712,9 +2720,9 @@
     "olaylar": [
      {
       "tarih": "2026-12-10",
-      "konu": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
+      "konu": "ALARK: Sermaye Artırımlarına İştirak Kararı",
       "ozet": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
       "kategoriler": [
        "sermaye_artirimi",
        "ortaklik"
@@ -2723,9 +2731,9 @@
      },
      {
       "tarih": "2026-12-10",
-      "konu": "ALARK: Sermaye Artırımlarına İştirak Kararı",
+      "konu": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
       "ozet": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
       "kategoriler": [
        "sermaye_artirimi",
        "ortaklik"
@@ -2758,27 +2766,21 @@
       "tarih": "2026-11-13"
      },
      {
-      "baslik": "ALARKO HLDG - KAP Haberleri - 2026-11-13 tarihli",
-      "kaynak": "Bloomberght",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94dlpJT2k3Q0c0YU90OHFiZXFteFdLc2lvaGM3MDZGRmk4cHNaQ3dSbUpXSTdmWHd1RV9HcW5VYnR4OEwwX1dmbEp3eWxUaUNVR0F4R0ZtUEZqMHE5M2RTMXdqV3VlQVVlS08yMWZ5YzRid2hySFY0cw?oc=5",
-      "tarih": "2026-11-13"
-     },
-     {
       "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ALARK *** Pay Bazında Devre Kesici Bildirimi",
       "kaynak": "Yeni Şafak",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUTMxd1NkU01EV2FONGFxcEpXLTdOV2owLWsyX1ZEV0w0SmZFaDMtUllVcmt6aEdvUUdreVE1SHZnaWYyQVkxUlF3YmpucEhWS19TajRHVmVjSHdLY2ZQbE16dVpJZFNxc1Etc2I0NklBZWkxZFBOZ0xMdlFtZG5hWHJsVmJ6ZXphcDJzQmp0MGMzTTFGM3A1MUEyb0hQbFhCdlRhai0zLTN3TExySEVRR3o4dW5GTnpUalVOTm5SdXNGWDlVSHVuYjJMbktIcDlXMG9EejNJVmFNZ1BuYXBGSQ?oc=5",
       "tarih": "2026-12-08"
      },
      {
-      "baslik": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
-      "tarih": "2026-12-10"
-     },
-     {
       "baslik": "ALARK: Sermaye Artırımlarına İştirak Kararı",
       "kaynak": "Finans Hattı",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
+      "tarih": "2026-12-10"
+     },
+     {
+      "baslik": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
       "tarih": "2026-12-10"
      },
      {
@@ -2792,6 +2794,12 @@
       "kaynak": "Rota Borsa",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkYtNlhfMW9jTC1LbGdNNmhzM09JZWMxUnZvbHZEQWJlZGk3bkYtRjB0b1ZPZkVfVTg1R0ZDTlU1bDFhMGFRSm5Eai1BQWxPU091Ukx1aXY0OHNEYTJfNlNReWVDTE5yZjlWcXV1MXA0MjhLRVkySXNBOWlLWHJPMFhvTGxFZEZBeE9NaGVTcy1ldzN6R1YtbW5OZ2tRTi0xT3g1Y1JYcw?oc=5",
       "tarih": "2026-12-10"
+     },
+     {
+      "baslik": "Rekabet Kurumu, Alarko Holding (ALARK) kararını açıkladı",
+      "kaynak": "Rota Borsa",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUJxZTgwRGZyYXRwTVVXZHVUM1piTVpzeEU0OXlYV05LakR6M3FzenBzd29haEU2LUZUbzlVYnFnbUQzQUEtVl9ydXdEYTQxWnZJSGotVG83TU1CVHRPd1JiaGptZXlUY212eXk3eUlPZWlPVi1NQ2Zjam1HbDNMSmdn?oc=5",
+      "tarih": "2026-11-13"
      }
     ],
     "yz": null
@@ -3531,19 +3539,19 @@
     "para_akisi": 5.3
    },
    "adil_deger": {
-    "adil_deger": 26.131908136647386,
+    "adil_deger": 26.32557749781348,
     "kotumser": 16.186368293698326,
     "iyimser": 42.70592955878226,
     "yontemler": {
      "F/K": 16.19,
      "PD/DD": 42.71,
-     "FD/FAVOK": 26.13
+     "FD/FAVOK": 26.33
     },
-    "iskonto": -0.1564405919127645,
+    "iskonto": -0.14793300606091053,
     "iskonto_fiyatlari": {
-     "%20": 20.91,
-     "%30": 18.29,
-     "%40": 15.68
+     "%20": 21.06,
+     "%30": 18.43,
+     "%40": 15.8
     },
     "yontem_sayisi": 3
    },
@@ -3562,7 +3570,7 @@
     "maks_dusus": -0.41,
     "pe": 21.91,
     "pb": 0.603,
-    "ev_ebitda": 10.44,
+    "ev_ebitda": 10.266,
     "roe": 0.028,
     "borc_ozk": 46.86,
     "ciro_buyume": 0.346,
@@ -3602,12 +3610,6 @@
       "kaynak": "Rota Borsa",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0lJLUFCclhJY1BoQnhQVjA4aGhySTVCMGJQRHhCb3Roc2VLaVVCSFFjRnZyWlpHUHZyV1ZDZXlzei1GUk9Tb1VaUEYydzVUN2p0azU2NmF2NHpNczlJdGVhUXhMMEZvaHhCRVZWTVdWUE1IYjloUnEtQko2NWpvNHFNaHBuMTgxWFJ4V0tuaFNTVWRIdVFBdndhVTU4THVW?oc=5",
       "tarih": "2026-11-26"
-     },
-     {
-      "baslik": "TUPRS, ASELS, EREGL, ISCTR ve THYAO hisselerinde özel emirle işlem yapıldı",
-      "kaynak": "Rota Borsa",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjVhVE56VW80RlpJZ3VWdHRudUI4STU4TjV6blI2X2U5Y1lRbzdsMW5HVlB3eFZXRnV3T3EyZ0tDVVVoY29vcFhPN1ZVY2V1VHlSaUctQVRnWThsUDlXYzNBTTQxYlNxY0ppYXpqRm9OZV9LU1FHZVVtZDVfYVBpdTFvODQ5SndlMU5ZaXprSlRXMVZNSlRFaWVn?oc=5",
-      "tarih": "2026-11-19"
      }
     ],
     "yz": null
@@ -4321,7 +4323,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 61 · Değer 0 · Zaman 43 · Risk 67",
-     "Adil değer 26.13 ₺, iskonto %-16",
+     "Adil değer 26.33 ₺, iskonto %-15",
      "Fiyat satış bölgesinde (32.58–33.73) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
     ]
    }
@@ -4388,7 +4390,7 @@
       "baslik": "LOGO YAZILIM Hisse Senedi Canlı Grafik",
       "kaynak": "Mynet Finans",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBNm0zc1FUV2RNaldnRUZ2OHQxdC11RTd3Q2Q5Y0lGMnRLZVR4T2MxRlhKZXJpVU1oakZvUHpLS2p0VlFCZ1BZOGFxRXU5M3BZb2FVUTdrVXloenJHckxsdGU1b3k0Y1FuNGc?oc=5",
-      "tarih": "2026-12-11"
+      "tarih": "2026-12-12"
      },
      {
       "baslik": "LOGO Yazılım (LOGO) Paylarında Satış İşlemi: Kurumsal Pay Oranı Yüzde 3'ün Altına Geriledi - Borsa Ekranı",
@@ -4408,7 +4410,7 @@
    "uyarilar": [
     "F/K: tablodan hesap 4.63, Yahoo 11.42 — kaynaklar uyuşmuyor, kontrol et",
     "PD/DD: tablodan hesap 2.28, Yahoo 0.22 — kaynaklar uyuşmuyor, kontrol et",
-    "EV_EBITDA olağandışı (-0.63) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-0.67) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0385,
@@ -5155,11 +5157,11 @@
    "adil_deger": {
     "adil_deger": 302.4121241918606,
     "kotumser": 286.76286743284436,
-    "iyimser": 505.6963779737343,
+    "iyimser": 504.33371845225383,
     "yontemler": {
      "F/K": 302.41,
      "PD/DD": 286.76,
-     "FD/FAVOK": 505.7
+     "FD/FAVOK": 504.33
     },
     "iskonto": -1.1559982151586916,
     "iskonto_fiyatlari": {
@@ -5184,7 +5186,7 @@
     "maks_dusus": -0.649,
     "pe": 25.302,
     "pb": 1.937,
-    "ev_ebitda": 11.884,
+    "ev_ebitda": 11.782,
     "roe": 0.077,
     "borc_ozk": 34.695,
     "ciro_buyume": 0.38,
@@ -5970,19 +5972,19 @@
     "para_akisi": 0.0
    },
    "adil_deger": {
-    "adil_deger": 3001.414056234238,
+    "adil_deger": 2968.9700850529457,
     "kotumser": 1195.2129992635444,
     "iyimser": 3181.9661524497246,
     "yontemler": {
      "F/K": 1195.21,
      "PD/DD": 3181.97,
-     "FD/FAVOK": 3001.41
+     "FD/FAVOK": 2968.97
     },
-    "iskonto": -0.34686515231156534,
+    "iskonto": -0.36158327103114285,
     "iskonto_fiyatlari": {
-     "%20": 2401.13,
-     "%30": 2100.99,
-     "%40": 1800.85
+     "%20": 2375.18,
+     "%30": 2078.28,
+     "%40": 1781.38
     },
     "yontem_sayisi": 3
    },
@@ -6001,7 +6003,7 @@
     "maks_dusus": -0.558,
     "pe": 32.786,
     "pb": 1.273,
-    "ev_ebitda": 21.599,
+    "ev_ebitda": 21.653,
     "roe": 0.006,
     "borc_ozk": 16.25,
     "ciro_buyume": 0.491,
@@ -6743,7 +6745,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 62 · Değer 0 · Zaman 33 · Risk 52",
-     "Adil değer 3001.41 ₺, iskonto %-35",
+     "Adil değer 2968.97 ₺, iskonto %-36",
      "Fiyat satış bölgesinde (4993.55–5182.5) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil",
      "Sık tavan/taban görülüyor",
      "Veri kaynakları uyuşmuyor veya şüpheli: sonuç düşük güvenli"
@@ -6767,19 +6769,19 @@
     "para_akisi": 0.0
    },
    "adil_deger": {
-    "adil_deger": 67.95688886086502,
+    "adil_deger": 67.12202084606942,
     "kotumser": 41.28520054098813,
     "iyimser": 85.71008494407563,
     "yontemler": {
      "F/K": 41.29,
      "PD/DD": 85.71,
-     "FD/FAVOK": 67.96
+     "FD/FAVOK": 67.12
     },
-    "iskonto": 0.4826131620092451,
+    "iskonto": 0.47617787122285316,
     "iskonto_fiyatlari": {
-     "%20": 54.37,
-     "%30": 47.57,
-     "%40": 40.77
+     "%20": 53.7,
+     "%30": 46.99,
+     "%40": 40.27
     },
     "yontem_sayisi": 3
    },
@@ -6798,7 +6800,7 @@
     "maks_dusus": -0.465,
     "pe": 9.995,
     "pb": 0.349,
-    "ev_ebitda": 4.743,
+    "ev_ebitda": 4.737,
     "roe": 0.035,
     "borc_ozk": 4.34,
     "ciro_buyume": 0.015,
@@ -6953,7 +6955,7 @@
      },
      {
       "ad": "Hedef",
-      "fiyat": 67.96,
+      "fiyat": 67.12,
       "tur": "hedef"
      },
      {
@@ -7531,7 +7533,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 52 · Değer 100 · Zaman 64 · Risk 60",
-     "Adil değer 67.96 ₺, iskonto %48",
+     "Adil değer 67.12 ₺, iskonto %48",
      "Fiyat satış bölgesinde (34.35–35.56) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil",
      "Veri kaynakları uyuşmuyor veya şüpheli: sonuç düşük güvenli"
     ]
@@ -7556,11 +7558,11 @@
    "adil_deger": {
     "adil_deger": 112.01057549799837,
     "kotumser": 88.7678709773339,
-    "iyimser": 157.53037074132646,
+    "iyimser": 156.4045648664092,
     "yontemler": {
      "F/K": 88.77,
      "PD/DD": 112.01,
-     "FD/FAVOK": 157.53
+     "FD/FAVOK": 156.4
     },
     "iskonto": 0.30497635488434505,
     "iskonto_fiyatlari": {
@@ -7585,7 +7587,7 @@
     "maks_dusus": -0.372,
     "pe": 7.177,
     "pb": 0.508,
-    "ev_ebitda": 6.353,
+    "ev_ebitda": 6.302,
     "roe": 0.071,
     "borc_ozk": 67.884,
     "ciro_buyume": 0.062,
@@ -8318,30 +8320,30 @@
    "sektor": "Basic Materials",
    "fiyat": 39.38,
    "son_veri": "2026-12-11",
-   "puan": 52.4,
+   "puan": 51.8,
    "sinif": "Bekle",
    "veri_kapsami": 1.0,
    "motorlar": {
     "kalite": 43.4,
-    "deger": 49.6,
+    "deger": 47.7,
     "zamanlama": 57.2,
     "risk": 65.2,
     "para_akisi": 2.5
    },
    "adil_deger": {
-    "adil_deger": 49.11673510312829,
+    "adil_deger": 48.654807352906495,
     "kotumser": 36.72364750771071,
     "iyimser": 55.79567325385616,
     "yontemler": {
      "F/K": 55.8,
      "PD/DD": 36.72,
-     "FD/FAVOK": 49.12
+     "FD/FAVOK": 48.65
     },
-    "iskonto": 0.1982365891089719,
+    "iskonto": 0.19062466361275632,
     "iskonto_fiyatlari": {
-     "%20": 39.29,
-     "%30": 34.38,
-     "%40": 29.47
+     "%20": 38.92,
+     "%30": 34.06,
+     "%40": 29.19
     },
     "yontem_sayisi": 3
    },
@@ -8360,7 +8362,7 @@
     "maks_dusus": -0.491,
     "pe": 8.283,
     "pb": 0.914,
-    "ev_ebitda": 8.372,
+    "ev_ebitda": 8.296,
     "roe": 0.11,
     "borc_ozk": 64.605,
     "ciro_buyume": 0.023,
@@ -8498,7 +8500,7 @@
      },
      {
       "ad": "Hedef",
-      "fiyat": 49.12,
+      "fiyat": 48.65,
       "tur": "hedef"
      },
      {
@@ -9075,8 +9077,8 @@
     "aksiyon": "BEKLE",
     "devre_disi": false,
     "gerekce": [
-     "Kalite 43 · Değer 50 · Zaman 57 · Risk 65",
-     "Adil değer 49.12 ₺, iskonto %20",
+     "Kalite 43 · Değer 48 · Zaman 57 · Risk 65",
+     "Adil değer 48.65 ₺, iskonto %19",
      "Orta düzey: alım için daha net bir fırsat bekle"
     ]
    }
@@ -9100,11 +9102,11 @@
    "adil_deger": {
     "adil_deger": 289.0139759289297,
     "kotumser": 169.42589424331743,
-    "iyimser": 616.6771984051626,
+    "iyimser": 609.1644863755798,
     "yontemler": {
      "F/K": 289.01,
      "PD/DD": 169.43,
-     "FD/FAVOK": 616.68
+     "FD/FAVOK": 609.16
     },
     "iskonto": -0.5215527158732878,
     "iskonto_fiyatlari": {
@@ -9129,7 +9131,7 @@
     "maks_dusus": -0.348,
     "pe": 12.451,
     "pb": 1.899,
-    "ev_ebitda": 7.675,
+    "ev_ebitda": 7.679,
     "roe": 0.152,
     "borc_ozk": 60.949,
     "ciro_buyume": 0.073,
@@ -9878,19 +9880,19 @@
     "para_akisi": 74.7
    },
    "adil_deger": {
-    "adil_deger": 196.5037180997377,
+    "adil_deger": 197.97996503448576,
     "kotumser": 145.89041419235807,
     "iyimser": 307.01205031856387,
     "yontemler": {
      "F/K": 307.01,
      "PD/DD": 145.89,
-     "FD/FAVOK": 196.5
+     "FD/FAVOK": 197.98
     },
-    "iskonto": -0.38546996785992826,
+    "iskonto": -0.375139145784662,
     "iskonto_fiyatlari": {
-     "%20": 157.2,
-     "%30": 137.55,
-     "%40": 117.9
+     "%20": 158.38,
+     "%30": 138.59,
+     "%40": 118.79
     },
     "yontem_sayisi": 3
    },
@@ -9909,7 +9911,7 @@
     "maks_dusus": -0.538,
     "pe": 8.596,
     "pb": 1.87,
-    "ev_ebitda": 20.024,
+    "ev_ebitda": 19.826,
     "roe": 0.218,
     "borc_ozk": 95.687,
     "ciro_buyume": -0.262,
@@ -10635,7 +10637,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 49 · Değer 0 · Zaman 65 · Risk 55",
-     "Adil değer 196.50 ₺, iskonto %-39",
+     "Adil değer 197.98 ₺, iskonto %-38",
      "Fiyat satış bölgesinde (267.4–276.5) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
     ]
    }
@@ -10657,7 +10659,7 @@
     "para_akisi": 8.1
    },
    "adil_deger": {
-    "adil_deger": 77.09999847412108,
+    "adil_deger": 77.09999847412111,
     "kotumser": 26.766225613024517,
     "iyimser": 77.36808330926209,
     "yontemler": {
@@ -10665,7 +10667,7 @@
      "PD/DD": 26.77,
      "FD/FAVOK": 77.1
     },
-    "iskonto": -2.220446049250313e-16,
+    "iskonto": 2.220446049250313e-16,
     "iskonto_fiyatlari": {
      "%20": 61.68,
      "%30": 53.97,
@@ -10688,7 +10690,7 @@
     "maks_dusus": -0.95,
     "pe": 10.118,
     "pb": 2.034,
-    "ev_ebitda": 6.672,
+    "ev_ebitda": 6.558,
     "roe": 0.201,
     "borc_ozk": 45.096,
     "ciro_buyume": 0.01,
@@ -10834,7 +10836,7 @@
      },
      {
       "ad": "Hedef",
-      "fiyat": 79.42,
+      "fiyat": 77.1,
       "tur": "hedef"
      },
      {
@@ -11412,7 +11414,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 54 · Değer 0 · Zaman 44 · Risk 63",
-     "Adil değer 77.10 ₺, iskonto %-0",
+     "Adil değer 77.10 ₺, iskonto %0",
      "Fiyat satış bölgesinde (77.98–79.42) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
     ]
    }
@@ -11436,11 +11438,11 @@
    "adil_deger": {
     "adil_deger": 16.066234312949813,
     "kotumser": 14.61933760407188,
-    "iyimser": 26.936871330665753,
+    "iyimser": 26.833362361403307,
     "yontemler": {
      "F/K": 16.07,
      "PD/DD": 14.62,
-     "FD/FAVOK": 26.94
+     "FD/FAVOK": 26.83
     },
     "iskonto": -0.04069186267734981,
     "iskonto_fiyatlari": {
@@ -11465,7 +11467,7 @@
     "maks_dusus": -0.442,
     "pe": 12.213,
     "pb": 0.974,
-    "ev_ebitda": 5.46,
+    "ev_ebitda": 5.375,
     "roe": 0.08,
     "borc_ozk": 2.184,
     "ciro_buyume": -0.111,
@@ -12982,11 +12984,11 @@
    "adil_deger": {
     "adil_deger": 402.75,
     "kotumser": 314.84589587566916,
-    "iyimser": 471.9622275996473,
+    "iyimser": 462.7661683677825,
     "yontemler": {
      "F/K": 314.85,
      "PD/DD": 402.75,
-     "FD/FAVOK": 471.96
+     "FD/FAVOK": 462.77
     },
     "iskonto": 0.0,
     "iskonto_fiyatlari": {
@@ -13011,7 +13013,7 @@
     "maks_dusus": -0.457,
     "pe": 12.988,
     "pb": 0.706,
-    "ev_ebitda": 5.761,
+    "ev_ebitda": 5.768,
     "roe": 0.054,
     "borc_ozk": 38.851,
     "ciro_buyume": 0.033,
@@ -13757,11 +13759,11 @@
    "adil_deger": {
     "adil_deger": 62.592903405823854,
     "kotumser": 42.07651947496362,
-    "iyimser": 288.00991054893376,
+    "iyimser": 286.1060291710124,
     "yontemler": {
      "F/K": 42.08,
      "PD/DD": 62.59,
-     "FD/FAVOK": 288.01
+     "FD/FAVOK": 286.11
     },
     "iskonto": -0.6056133288530141,
     "iskonto_fiyatlari": {
@@ -13786,7 +13788,7 @@
     "maks_dusus": -0.324,
     "pe": 19.546,
     "pb": 1.089,
-    "ev_ebitda": 4.763,
+    "ev_ebitda": 4.713,
     "roe": 0.056,
     "borc_ozk": 81.019,
     "ciro_buyume": -0.039,
@@ -14526,24 +14528,24 @@
    "motorlar": {
     "kalite": 46.0,
     "deger": 0.0,
-    "zamanlama": 30.9,
+    "zamanlama": 31.0,
     "risk": 64.4,
-    "para_akisi": 16.4
+    "para_akisi": 16.9
    },
    "adil_deger": {
-    "adil_deger": 25.08901419964003,
+    "adil_deger": 27.357691180307004,
     "kotumser": 21.839006969456722,
     "iyimser": 38.78542210769349,
     "yontemler": {
      "F/K": 21.84,
      "PD/DD": 38.79,
-     "FD/FAVOK": 25.09
+     "FD/FAVOK": 27.36
     },
-    "iskonto": -0.1710304329608987,
+    "iskonto": -0.07392100331607376,
     "iskonto_fiyatlari": {
-     "%20": 20.07,
-     "%30": 17.56,
-     "%40": 15.05
+     "%20": 21.89,
+     "%30": 19.15,
+     "%40": 16.41
     },
     "yontem_sayisi": 3
    },
@@ -14556,13 +14558,13 @@
    "gostergeler": {
     "rsi": 31.907,
     "adx": 37.12,
-    "cmf20": -0.468,
-    "hacim_orani": 1.07,
+    "cmf20": -0.47,
+    "hacim_orani": 1.08,
     "vol_yillik": 0.408,
     "maks_dusus": -0.431,
     "pe": 9.69,
     "pb": 0.318,
-    "ev_ebitda": 23.657,
+    "ev_ebitda": 23.456,
     "roe": 0.033,
     "borc_ozk": 60.365,
     "ciro_buyume": -0.053,
@@ -14647,7 +14649,7 @@
     "amihud_1mn": 0.002,
     "tavan_1y": 3,
     "taban_1y": 1,
-    "hacim_20g_orani": 1.07,
+    "hacim_20g_orani": 1.08,
     "dca_12ay": {
      "ay": 12,
      "yatirilan": 30000,
@@ -15284,7 +15286,7 @@
     "devre_disi": false,
     "gerekce": [
      "Kalite 46 · Değer 0 · Zaman 31 · Risk 64",
-     "Adil değer 25.09 ₺, iskonto %-17",
+     "Adil değer 27.36 ₺, iskonto %-7",
      "Fiyat satış bölgesinde (35.71–36.7) veya adil değere yakın: pozisyon varsa kâr almayı değerlendir, yeni alım için uygun değil"
     ]
    }
@@ -15308,11 +15310,11 @@
    "adil_deger": {
     "adil_deger": 178.60000610351562,
     "kotumser": 141.09715225976188,
-    "iyimser": 1681.0459498613916,
+    "iyimser": 1728.4185555533286,
     "yontemler": {
      "F/K": 178.6,
      "PD/DD": 141.1,
-     "FD/FAVOK": 1681.05
+     "FD/FAVOK": 1728.42
     },
     "iskonto": 0.0,
     "iskonto_fiyatlari": {
@@ -15337,7 +15339,7 @@
     "maks_dusus": -0.464,
     "pe": 7.203,
     "pb": 0.532,
-    "ev_ebitda": 7.857,
+    "ev_ebitda": 7.812,
     "roe": 0.074,
     "borc_ozk": 120.02,
     "ciro_buyume": 0.153,
@@ -16162,34 +16164,22 @@
     ],
     "haberler": [
      {
+      "baslik": "KAP *** TÜRKİYE SİGORTA A.Ş. *** TURSG *** Payların Geri Alınmasına İlişkin Bildirim",
+      "kaynak": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNc2RNTjRZUHNIeUZHeHVKQUkxNDEzdjhXOElCV2NydHdxRlh2d1V2bS1QMDRFTDF1UzIyc0QyUlMxZU5pMHIzb1FNYjI3cGl3TVlya0gybmRvdy16Mzg1U1BQcC00M0NUZXozeDRzVGdvcFdQNGx4dTcwWlUtdWVrSklwZjdhcjI2Mk80aUxWV2hrYXNxdEQxQ0dNa0tRdndJTWVQYTB6NlN6dUFfX19OelV2ZTJFQVBGb0Z2cWJBYmF1UWFF?oc=5",
+      "tarih": "2026-11-25"
+     },
+     {
       "baslik": "Borsa İstanbul'da 28,6 Milyon Lotluk Geri Alım Rüzgarı: Türkiye Sigorta, Özderici GYO ve Garanti BBVA Zirvede",
       "kaynak": "Para Analiz",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUVabXdrenB6dVo2UjFicXZySVVZc0lyUmxnMUdKQ3NMMEdvS1J5M3otUnRpNHhnQkVxRmwzM3RmaXlvOU9JR09xbXRHWWZkUG14UUdHdTVfNnY0c3RfWDdaZ0dmWDhvT0t5MDVoVmp3OUFUeXY2ajNGLWJNUE9wYl9teWt1b2hzQjBDYjdOdW0xenBiRkFmdHZTVDE4b0p1RnlHampuOW9EemhPM1Vzb05B?oc=5",
       "tarih": "2026-11-21"
      },
      {
-      "baslik": "KAP *** TÜRKİYE SİGORTA A.Ş. *** TURSG *** Payların Geri Alınmasına İlişkin Bildirim",
-      "kaynak": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0xVRE5jUC1wa1ZlcE1FMU1rVzRGOWZSeTRIS0RJeHktWFM1V1UxWkt5SmRweXU0MkgwaVZTeXpYeG5XbXpoSHoxWkRWZGZTZUFNNTNkcGhGRWowM3BtemUyMWJFcHVEc1NZWWZIWndTRWctUmVTVjcwS0dRREg0bmxHME9oUTd1RU9GUXg2cDI5WlBWczA0QWxxbklhcnlkWklCYlU2MUVxR2R2eUtqWUUxWnp5Zk9FdXVfZjRHUWlxOUNR?oc=5",
-      "tarih": "2026-11-26"
-     },
-     {
       "baslik": "TURSG Haber: Türkiye Sigorta TMSF'ye 1.6 Milyar TL İade Etti",
       "kaynak": "Finans Hattı",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTR5c0xnQWdBNENFSmtRUVVQMExvU1dVVEZfMGp4MXFjemF3NEJldGtoZnZEc2dUT0wybi1ydFJHYVN3cmxoQlRETEQ4djloWFQ1TlBIQVUza1NnVzRjVndhTEtRam5UdmFtaXdoTks3Z3A4dldBQWNzdVpkTkt4MHRydDVYRXVYdGZZ?oc=5",
       "tarih": "2026-11-13"
-     },
-     {
-      "baslik": "TURSG 1.6 Milyar TL Ödeme Yaptı: Belirsizlik Bitti Mi?",
-      "kaynak": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTJTWUF2a2R3Wi0xbUFjTnRxblREN2lyVnBBZnV5N2FjcmZxajdyalpTTS12UnpBNmRlRkJYcVAwZlE2Q3BOejhHYmRQaWVwRm9nUUpmOXlTTElXNTdFRXZUYVF1dm9JNkdzZU9rdVpCM01FV2owUUdGUDZLMzRWSzNVbWxHeWdlLVFv?oc=5",
-      "tarih": "2026-11-13"
-     },
-     {
-      "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** TURSG *** Pay Bazında Devre Kesici Bildirimi",
-      "kaynak": "Yeni Şafak",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUDJCTzhRZGZ0ajNoNTY2aXcxbS1BdWY3SHdFRG9yTkh2VzE4QTFsZTBYRmY5TnVfVm1pTE5jMXdmS0doR2swZ3YtR1JrQnNCS3hNaHRYVEZfaWtReFZqcm9hY054ckV6QmNjbnFMU3pTLTFMY1B6VFM1OEtjWHNqWXVkX0Zya1NnZTN2aWM5Y2Q0RFY3bEVJbHYzdWpKVVVUSHkxaFJmbW5SVXBaMldLMHYwVXFraE1CUjlLR19XVDdaQk1mVHRpY3RvT2syR3hTSXJzMlY3eFdkbTdRWnl5Xw?oc=5",
-      "tarih": "2026-12-08"
      },
      {
       "baslik": "38 Şirketten Geri Alım Hamlesi: GARAN, TURSG Öne Çıktı",
@@ -16204,6 +16194,18 @@
       "tarih": "2026-12-09"
      },
      {
+      "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** TURSG *** Pay Bazında Devre Kesici Bildirimi",
+      "kaynak": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUDJCTzhRZGZ0ajNoNTY2aXcxbS1BdWY3SHdFRG9yTkh2VzE4QTFsZTBYRmY5TnVfVm1pTE5jMXdmS0doR2swZ3YtR1JrQnNCS3hNaHRYVEZfaWtReFZqcm9hY054ckV6QmNjbnFMU3pTLTFMY1B6VFM1OEtjWHNqWXVkX0Zya1NnZTN2aWM5Y2Q0RFY3bEVJbHYzdWpKVVVUSHkxaFJmbW5SVXBaMldLMHYwVXFraE1CUjlLR19XVDdaQk1mVHRpY3RvT2syR3hTSXJzMlY3eFdkbTdRWnl5Xw?oc=5",
+      "tarih": "2026-12-08"
+     },
+     {
+      "baslik": "TURSG 1.6 Milyar TL Ödeme Yaptı: Belirsizlik Bitti Mi?",
+      "kaynak": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTJTWUF2a2R3Wi0xbUFjTnRxblREN2lyVnBBZnV5N2FjcmZxajdyalpTTS12UnpBNmRlRkJYcVAwZlE2Q3BOejhHYmRQaWVwRm9nUUpmOXlTTElXNTdFRXZUYVF1dm9JNkdzZU9rdVpCM01FV2owUUdGUDZLMzRWSzNVbWxHeWdlLVFv?oc=5",
+      "tarih": "2026-11-13"
+     },
+     {
       "baslik": "Ziraat Yatırım İşlem Verileri: ASELS Satışta, TURSG Alışta Önde",
       "kaynak": "Finans Hattı",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHlkcTBfWTlfbVZ3Qk5XaEIxaDlkeU5UdWFwd2NMLWdiaDVQcWR3dnZjZjRUQ1ZEbWVJQWVDNmlwRGd5aE4xY2pKejdhVjBMdm9qNDhQWXU3SlYxOWpuRk1jdVFYWDlaa0pWVTNSY3JoYk5Pcko2YnlEWm1Da1pHb05NN0ItLUxGYUJHS2tNeTlzRlpQX0tqS1FoWDdCZw?oc=5",
@@ -16213,7 +16215,7 @@
     "yz": null
    },
    "uyarilar": [
-    "EV_EBITDA olağandışı (-1.19) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-1.24) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0288,
@@ -17008,7 +17010,7 @@
     "yz": null
    },
    "uyarilar": [
-    "EV_EBITDA olağandışı (0.36) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (0.40) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": 0.0125,
@@ -18545,11 +18547,11 @@
    "adil_deger": {
     "adil_deger": 289.270974782388,
     "kotumser": 108.11358913633873,
-    "iyimser": 327.849942557473,
+    "iyimser": 327.42589927333955,
     "yontemler": {
      "F/K": 289.27,
      "PD/DD": 108.11,
-     "FD/FAVOK": 327.85
+     "FD/FAVOK": 327.43
     },
     "iskonto": 0.0406918626773497,
     "iskonto_fiyatlari": {
@@ -18574,7 +18576,7 @@
     "maks_dusus": -0.665,
     "pe": 11.258,
     "pb": 2.187,
-    "ev_ebitda": 7.987,
+    "ev_ebitda": 7.874,
     "roe": 0.194,
     "borc_ozk": 28.791,
     "ciro_buyume": 0.177,
@@ -18591,16 +18593,6 @@
       "konu": "Gübretaş’tan (GUBRF) 5.3 Milyon TL’lik Yeni Pay Geri Alımı",
       "ozet": "",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTExnRHd5cXFrVlV6aHE3TDBrbEN5VEVZWVM4S3BKbTVBZ052QTdRei1YTWRsSXFWUEY3MTZWUmVPWjhQYURNX1lqLVpxM0hQOHJLbEhzX3RyeFg2anY4OG1IV29LOVR2WWJTTkdhbl9kVDN1YThYYW45eHAtSGpVUnVfX1J6Zw?oc=5",
-      "kategoriler": [
-       "geri_alim"
-      ],
-      "kaynak": "haber başlığı"
-     },
-     {
-      "tarih": "2026-12-08",
-      "konu": "Gübretaş’tan (GUBRF) geri alım açıklaması",
-      "ozet": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XWFdXVE9lV1M1akd3bWhUOGZ5RDJEZHI0cmRDczNXcGJJV2V6Q21JUHZOOTVjS0Z1WWp6ZjllVmVMd3VpdWZfM096NGNEN1dVTDB4Tmx0NG1iNERqQWJBYjZDN215UjdnRjNDd01VcG9QQQ?oc=5",
       "kategoriler": [
        "geri_alim"
       ],
@@ -18669,22 +18661,10 @@
       "tarih": "2026-12-08"
      },
      {
-      "baslik": "Gübre Fabrikaları (GUBRF) 150.000 TL nominal pay geri aldı",
-      "kaynak": "Borsatek",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETXN4akZoOWxveXJ3RmNFSENrbHFyQVdQZHFUMlRfaHU2elRKdk5tN2d6Wlpqc1kyZ0RSWHpxOEhVcUtXbHhPN2w4eWt5d0xlakVTOXN5Nnl6aFFlNk9IN2h3T1FFMVN6?oc=5",
-      "tarih": "2026-11-18"
-     },
-     {
       "baslik": "Gübretaş’tan (GUBRF) geri alım açıklaması",
       "kaynak": "Rota Borsa",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1GazRBczNpUy02bWEyMnJYMGZXUFVhcXM1d3VnRmhNRDRhTl9jU1FSNVNQV1VmSHFYenpUNTZRZjIwWWtubXJGSk5ZNnk3ZmhGWEtnSThEN0wwc1NidDNpdUFHODB3TW1acVJaZTZaV19nZw?oc=5",
       "tarih": "2026-11-18"
-     },
-     {
-      "baslik": "Gübretaş’tan (GUBRF) geri alım açıklaması",
-      "kaynak": "Rota Borsa",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9XWFdXVE9lV1M1akd3bWhUOGZ5RDJEZHI0cmRDczNXcGJJV2V6Q21JUHZOOTVjS0Z1WWp6ZjllVmVMd3VpdWZfM096NGNEN1dVTDB4Tmx0NG1iNERqQWJBYjZDN215UjdnRjNDd01VcG9QQQ?oc=5",
-      "tarih": "2026-12-08"
      }
     ],
     "yz": null
@@ -19436,11 +19416,11 @@
    "adil_deger": {
     "adil_deger": 25.26950203376115,
     "kotumser": 19.500287790489548,
-    "iyimser": 178.03910771922793,
+    "iyimser": 177.4600527976342,
     "yontemler": {
      "F/K": 25.27,
      "PD/DD": 19.5,
-     "FD/FAVOK": 178.04
+     "FD/FAVOK": 177.46
     },
     "iskonto": -0.06927316658886995,
     "iskonto_fiyatlari": {
@@ -19465,7 +19445,7 @@
     "maks_dusus": -0.539,
     "pe": 10.365,
     "pb": 1.389,
-    "ev_ebitda": 2.435,
+    "ev_ebitda": 2.369,
     "roe": 0.134,
     "borc_ozk": 40.981,
     "ciro_buyume": 0.228,
@@ -19480,7 +19460,7 @@
       "baslik": "MAVI GIYIM Hisse Senedi Canlı Grafik",
       "kaynak": "Mynet Finans",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DTDlEbHUwdVVybndMOXVPSnBlRmZnek05VXRYSTRnRXJaOFp0TVZBcl8yc1hoX0NzcHJGeEpqV3ZoejBjdllvb0FUWm1oQy05S0swVVNQbGpZXzVmZENoRldZTjdmdWM?oc=5",
-      "tarih": "2026-12-11"
+      "tarih": "2026-12-12"
      },
      {
       "baslik": "MAVI Hissesi İçin 8 Aracı Kurumdan Hedef Fiyat Güncellemesi",
@@ -20255,19 +20235,19 @@
     "para_akisi": 1.5
    },
    "adil_deger": {
-    "adil_deger": 246.98998962609846,
+    "adil_deger": 246.65319604304813,
     "kotumser": 111.26012150607585,
     "iyimser": 338.67793756969166,
     "yontemler": {
      "F/K": 111.26,
      "PD/DD": 338.68,
-     "FD/FAVOK": 246.99
+     "FD/FAVOK": 246.65
     },
-    "iskonto": 0.5744766877668811,
+    "iskonto": 0.5738956552755226,
     "iskonto_fiyatlari": {
-     "%20": 197.59,
-     "%30": 172.89,
-     "%40": 148.19
+     "%20": 197.32,
+     "%30": 172.66,
+     "%40": 147.99
     },
     "yontem_sayisi": 3
    },
@@ -20286,7 +20266,7 @@
     "maks_dusus": -0.502,
     "pe": 9.157,
     "pb": 0.311,
-    "ev_ebitda": 10.268,
+    "ev_ebitda": 10.162,
     "roe": 0.034,
     "borc_ozk": 42.746,
     "ciro_buyume": -0.349,
@@ -20442,11 +20422,11 @@
    "adil_deger": {
     "adil_deger": 60.19345156587683,
     "kotumser": 59.98371871046493,
-    "iyimser": 265.60607902584553,
+    "iyimser": 263.4330052305389,
     "yontemler": {
      "F/K": 60.19,
      "PD/DD": 59.98,
-     "FD/FAVOK": 265.61
+     "FD/FAVOK": 263.43
     },
     "iskonto": 0.3211886086041499,
     "iskonto_fiyatlari": {
@@ -20471,7 +20451,7 @@
     "maks_dusus": -0.501,
     "pe": 5.555,
     "pb": 0.498,
-    "ev_ebitda": 2.617,
+    "ev_ebitda": 2.585,
     "roe": 0.09,
     "borc_ozk": 53.554,
     "ciro_buyume": 0.119,
@@ -20613,18 +20593,18 @@
    "motorlar": {
     "kalite": 38.1,
     "deger": 66.6,
-    "zamanlama": 22.8,
+    "zamanlama": 22.9,
     "risk": 60.1,
-    "para_akisi": 9.3
+    "para_akisi": 9.8
    },
    "adil_deger": {
     "adil_deger": 82.66464904851453,
     "kotumser": 55.977253721400494,
-    "iyimser": 140.44540024815242,
+    "iyimser": 140.8943873962398,
     "yontemler": {
      "F/K": 82.66,
      "PD/DD": 55.98,
-     "FD/FAVOK": 140.45
+     "FD/FAVOK": 140.89
     },
     "iskonto": 0.26631271983887084,
     "iskonto_fiyatlari": {
@@ -20643,13 +20623,13 @@
    "gostergeler": {
     "rsi": 34.281,
     "adx": 18.181,
-    "cmf20": -0.311,
-    "hacim_orani": 0.91,
+    "cmf20": -0.313,
+    "hacim_orani": 0.92,
     "vol_yillik": 0.347,
     "maks_dusus": -0.51,
     "pe": 7.112,
     "pb": 1.086,
-    "ev_ebitda": 9.219,
+    "ev_ebitda": 9.061,
     "roe": 0.153,
     "borc_ozk": 109.362,
     "ciro_buyume": -0.05,
@@ -20731,10 +20711,10 @@
     "calmar": 0.51,
     "var95_gunluk": -0.0343,
     "oynaklik": 0.347,
-    "amihud_1mn": 0.003,
+    "amihud_1mn": 0.002,
     "tavan_1y": 0,
     "taban_1y": 0,
-    "hacim_20g_orani": 0.91,
+    "hacim_20g_orani": 0.92,
     "dca_12ay": {
      "ay": 12,
      "yatirilan": 30000,
@@ -20932,30 +20912,30 @@
    "sektor": "Consumer Defensive",
    "fiyat": 58.25,
    "son_veri": "2026-12-11",
-   "puan": 44.8,
+   "puan": 44.6,
    "sinif": "Uzak dur",
    "veri_kapsami": 0.96,
    "motorlar": {
     "kalite": 39.5,
-    "deger": 55.2,
+    "deger": 54.4,
     "zamanlama": 31.2,
     "risk": 59.1,
     "para_akisi": 10.5
    },
    "adil_deger": {
-    "adil_deger": 74.7396019154893,
-    "kotumser": 74.44256730639196,
+    "adil_deger": 74.44256730639196,
+    "kotumser": 73.98614409459867,
     "iyimser": 102.34816566305759,
     "yontemler": {
      "F/K": 74.44,
      "PD/DD": 102.35,
-     "FD/FAVOK": 74.74
+     "FD/FAVOK": 73.99
     },
-    "iskonto": 0.2206273714721504,
+    "iskonto": 0.21751758291390366,
     "iskonto_fiyatlari": {
-     "%20": 59.79,
-     "%30": 52.32,
-     "%40": 44.84
+     "%20": 59.55,
+     "%30": 52.11,
+     "%40": 44.67
     },
     "yontem_sayisi": 3
    },
@@ -20974,7 +20954,7 @@
     "maks_dusus": -0.56,
     "pe": 7.945,
     "pb": 0.402,
-    "ev_ebitda": 6.103,
+    "ev_ebitda": 6.015,
     "roe": 0.051,
     "borc_ozk": 118.252,
     "ciro_buyume": -0.122,
@@ -21279,12 +21259,12 @@
    },
    "adil_deger": {
     "adil_deger": 15.220000267028809,
-    "kotumser": 13.189827066261671,
+    "kotumser": 12.734306474911959,
     "iyimser": 17.182052015306674,
     "yontemler": {
      "F/K": 15.22,
      "PD/DD": 17.18,
-     "FD/FAVOK": 13.19
+     "FD/FAVOK": 12.73
     },
     "iskonto": 0.0,
     "iskonto_fiyatlari": {
@@ -21309,7 +21289,7 @@
     "maks_dusus": -0.557,
     "pe": 10.153,
     "pb": 0.625,
-    "ev_ebitda": 6.975,
+    "ev_ebitda": 6.929,
     "roe": 0.062,
     "borc_ozk": 36.43,
     "ciro_buyume": -0.006,
@@ -21605,11 +21585,11 @@
    "adil_deger": {
     "adil_deger": 10.020000457763672,
     "kotumser": 9.49432930247941,
-    "iyimser": 17.493676270979215,
+    "iyimser": 17.465468770997102,
     "yontemler": {
      "F/K": 9.49,
      "PD/DD": 10.02,
-     "FD/FAVOK": 17.49
+     "FD/FAVOK": 17.47
     },
     "iskonto": 0.0,
     "iskonto_fiyatlari": {
@@ -21634,7 +21614,7 @@
     "maks_dusus": -0.382,
     "pe": 10.23,
     "pb": 1.002,
-    "ev_ebitda": 10.988,
+    "ev_ebitda": 10.887,
     "roe": 0.098,
     "borc_ozk": 75.053,
     "ciro_buyume": 0.112,
@@ -21765,19 +21745,19 @@
     "para_akisi": 1.5
    },
    "adil_deger": {
-    "adil_deger": 39.28942807277148,
+    "adil_deger": 38.30482171278266,
     "kotumser": 26.367070631293196,
     "iyimser": 40.51891675156717,
     "yontemler": {
      "F/K": 26.37,
      "PD/DD": 40.52,
-     "FD/FAVOK": 39.29
+     "FD/FAVOK": 38.3
     },
-    "iskonto": -0.6060299568944583,
+    "iskonto": -0.6473121568678144,
     "iskonto_fiyatlari": {
-     "%20": 31.43,
-     "%30": 27.5,
-     "%40": 23.57
+     "%20": 30.64,
+     "%30": 26.81,
+     "%40": 22.98
     },
     "yontem_sayisi": 3
    },
@@ -21796,7 +21776,7 @@
     "maks_dusus": -0.498,
     "pe": 19.584,
     "pb": 1.057,
-    "ev_ebitda": 12.61,
+    "ev_ebitda": 12.601,
     "roe": 0.054,
     "borc_ozk": 96.145,
     "ciro_buyume": 0.156,
@@ -21952,7 +21932,7 @@
     "rsi": 29.045,
     "adx": 38.991,
     "cmf20": -0.267,
-    "hacim_orani": 1.08,
+    "hacim_orani": 1.081,
     "vol_yillik": 0.385,
     "maks_dusus": -0.417,
     "pe": 4.374,
@@ -22890,9 +22870,9 @@
    "motorlar": {
     "kalite": 46.9,
     "deger": null,
-    "zamanlama": 66.6,
+    "zamanlama": 66.7,
     "risk": 76.4,
-    "para_akisi": 25.7
+    "para_akisi": 25.9
    },
    "adil_deger": null,
    "risk_plani": {
@@ -22904,8 +22884,8 @@
    "gostergeler": {
     "rsi": 68.361,
     "adx": 21.726,
-    "cmf20": -0.071,
-    "hacim_orani": 0.972,
+    "cmf20": -0.07,
+    "hacim_orani": 0.975,
     "vol_yillik": 0.342,
     "maks_dusus": -0.305,
     "pe": null,
@@ -22978,7 +22958,7 @@
     "amihud_1mn": 0.0,
     "tavan_1y": 1,
     "taban_1y": 0,
-    "hacim_20g_orani": 0.97,
+    "hacim_20g_orani": 0.98,
     "dca_12ay": {
      "ay": 12,
      "yatirilan": 30000,
@@ -23044,7 +23024,7 @@
     "maks_dusus": -0.511,
     "pe": null,
     "pb": 0.482,
-    "ev_ebitda": 30.351,
+    "ev_ebitda": 30.282,
     "roe": -0.04,
     "borc_ozk": 44.087,
     "ciro_buyume": 0.012,
@@ -23158,7 +23138,7 @@
     "deger": null,
     "zamanlama": 38.6,
     "risk": 62.7,
-    "para_akisi": 7.8
+    "para_akisi": 8.0
    },
    "adil_deger": null,
    "risk_plani": {
@@ -23170,13 +23150,13 @@
    "gostergeler": {
     "rsi": 32.746,
     "adx": 39.804,
-    "cmf20": -0.249,
-    "hacim_orani": 0.876,
+    "cmf20": -0.248,
+    "hacim_orani": 0.88,
     "vol_yillik": 0.421,
     "maks_dusus": -0.425,
     "pe": null,
     "pb": 0.364,
-    "ev_ebitda": 4.651,
+    "ev_ebitda": 4.687,
     "roe": -0.012,
     "borc_ozk": 71.091,
     "ciro_buyume": -0.06,
@@ -23290,7 +23270,7 @@
     "deger": null,
     "zamanlama": 26.5,
     "risk": 77.7,
-    "para_akisi": 8.3
+    "para_akisi": 8.4
    },
    "adil_deger": null,
    "risk_plani": {
@@ -23442,7 +23422,7 @@
     "maks_dusus": -0.551,
     "pe": null,
     "pb": 1.748,
-    "ev_ebitda": 20.533,
+    "ev_ebitda": 20.871,
     "roe": -0.071,
     "borc_ozk": 44.085,
     "ciro_buyume": -0.204,
@@ -23574,7 +23554,7 @@
     "maks_dusus": -0.487,
     "pe": null,
     "pb": 0.603,
-    "ev_ebitda": 22.49,
+    "ev_ebitda": 22.906,
     "roe": -0.011,
     "borc_ozk": 214.679,
     "ciro_buyume": 0.377,
@@ -23706,7 +23686,7 @@
     "maks_dusus": -0.699,
     "pe": null,
     "pb": 0.09,
-    "ev_ebitda": 47.879,
+    "ev_ebitda": 47.952,
     "roe": -0.273,
     "borc_ozk": 98.738,
     "ciro_buyume": -0.4,
@@ -23963,8 +23943,8 @@
    },
    "gostergeler": {
     "rsi": 34.688,
-    "adx": 32.629,
-    "cmf20": -0.257,
+    "adx": 32.642,
+    "cmf20": -0.255,
     "hacim_orani": 0.706,
     "vol_yillik": 0.478,
     "maks_dusus": -0.476,
@@ -23978,7 +23958,7 @@
    },
    "haber": null,
    "uyarilar": [
-    "EV_EBITDA olağandışı (-33.12) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-32.74) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0266,
@@ -24117,7 +24097,7 @@
    },
    "haber": null,
    "uyarilar": [
-    "EV_EBITDA olağandışı (266.00) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (265.21) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0167,
@@ -24248,7 +24228,7 @@
     "maks_dusus": -0.636,
     "pe": null,
     "pb": 0.315,
-    "ev_ebitda": 16.019,
+    "ev_ebitda": 15.899,
     "roe": -0.11,
     "borc_ozk": 66.489,
     "ciro_buyume": 0.335,
@@ -24393,7 +24373,7 @@
    },
    "haber": null,
    "uyarilar": [
-    "EV_EBITDA olağandışı (-21.92) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-21.77) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0139,
@@ -24819,7 +24799,7 @@
    },
    "haber": null,
    "uyarilar": [
-    "EV_EBITDA olağandışı (-26.26) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-26.17) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": -0.0076,
@@ -24958,7 +24938,7 @@
    },
    "haber": null,
    "uyarilar": [
-    "EV_EBITDA olağandışı (-61.03) — veri şüpheli, kullanılmadı"
+    "EV_EBITDA olağandışı (-61.26) — veri şüpheli, kullanılmadı"
    ],
    "detay": {
     "gunluk_degisim": 0.0298,
