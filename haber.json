@@ -1,5 +1,5 @@
 {
- "guncelleme": "2026-12-12 18:20 UTC",
+ "guncelleme": "2026-12-12 20:22 UTC",
  "kaynaklar": "KAP erişilemedi, Google News başlıkları (başlıkla tespit edilen olaylar doğrulanmalı)",
  "yz_aktif": false,
  "hisseler": {
@@ -39,12 +39,6 @@
      "tarih": "2026-11-22"
     },
     {
-     "baslik": "Tüpraş 3. Çeyrek Bilanço Analizi: TUPRS Beklentileri Aştı",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWdkVVMyYTVEZUpJVmlpaXpjWTFDWkxIbEJwVE5idWE4VlNxZ296QlZjdWZteHl2RlJjYzFHOHNFOVJfV0Uta21ZRWJNR1hJLVZvY0ctSV9uUnF4X0UtaS1SVGNraERzWDh6Ti1NSllKalZWX2FmdE9PV1I0c0Q3UE9RUXdkN1VkelNQZlhR?oc=5",
-     "tarih": "2026-11-18"
-    },
-    {
      "baslik": "TUPRS Hisselerinde Yüklü Kurumsal Alımlar",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXkwMGxsS3lod2c1ZnhiZWxPZFpoRVJyajlXQXVCejZTMUhkczRsUlpVbmJJUmhsME1JYUxwbFJKcDVwbzRwaHR0WERuNkx4UWRWY2RDSnJYNXJUbXlGVFd2c2phVHRfenRNbHppbU1Mb01ZVGhHT3F3X25kSVItcVBaMDZSNXE0YjZN?oc=5",
@@ -55,6 +49,12 @@
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWx3NlRiSkptUDA3dkllRG04dDhrQ2liX0psV0k2MVhKamdjSUg5ZmRXa1F6U25NSFlULU15Z1dpSV9FZXhDN1l2S2NBamJ5NjVjXzdXVzRXeVRYZS1YT2o0b0dDSmVVTmNvUEg4OUtWYTlMTXo0TnRNNUNNNC1Hcno4RWswSzkxX3lxREJOTUdzeDdW?oc=5",
      "tarih": "2026-11-22"
+    },
+    {
+     "baslik": "Tüpraş 3. Çeyrek Bilanço Analizi: TUPRS Beklentileri Aştı",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWdkVVMyYTVEZUpJVmlpaXpjWTFDWkxIbEJwVE5idWE4VlNxZ296QlZjdWZteHl2RlJjYzFHOHNFOVJfV0Uta21ZRWJNR1hJLVZvY0ctSV9uUnF4X0UtaS1SVGNraERzWDh6Ti1NSllKalZWX2FmdE9PV1I0c0Q3UE9RUXdkN1VkelNQZlhR?oc=5",
+     "tarih": "2026-11-18"
     }
    ],
    "yz": null
@@ -127,10 +127,10 @@
      "tarih": "2026-12-11"
     },
     {
-     "baslik": "BofA'nın Günlük İşlem Liderleri: THYAO, ASELS (10.12.2026)",
+     "baslik": "Açığa Satışta Zirve Yapan Hisseler: ASELS, THYAO, AKBNK Listede",
      "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORUkxa01VX01KZXFKU2ZzOVdQVzJESG9sZ0JXWWwzN3p4eURTU0dYOFNhYjJIOXc2cS1FOHFGMDZ1akZmQ2pSOThSQmNLeTVPT2xBVThtVWhGRmlvNnBTUjd6dkhQdUtMNmx3SVk1T3p6WEhMb0NFYXNRYnBvNm5YM1JyRmg4dm8?oc=5",
-     "tarih": "2026-12-10"
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRUJNazVZS3VpUnE2M1hVc2J5TzA3X2x3c0pWNU5sVVRFYWdrdVJNVUJob2pGNTQteVVGQUczZ0pUcGVNajFycno4X3U3N2lNX05GcFlzbzBucGhBb0cxTFpuY1B4aG8zOHVQbTBJOThTUnRXUTBNdzhYSzNYWkdlSWtXOVR4OENBTTliTDJn?oc=5",
+     "tarih": "2026-12-12"
     }
    ],
    "yz": null
@@ -184,28 +184,28 @@
    ],
    "haberler": [
     {
-     "baslik": "Turkcell (TCELL) temettü ödemesi Aralık 2026 || Turkcell temettü ödemesi ne zaman yapılacak?",
-     "kaynak": "Bigpara",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmdhcDBocUlENFlldzJXYzNyWUFwSENhV3ZrNGpWaWNMSEZrd3dZV0Z1ckJqWEJ3MmRxUGhvOHNzd2k4RlBTV3M2M21UdmZIY0VJcG50VnNubW9mVU9qaWVSZnBkSHFOSWtIMUVsWEpOYVdzMW53bUpVWHlTY3FCd2pCUmprTmtrTnVmMkJDVWZUcnVjdTlHWHRRYWZ0eVZUaHMxODNGeUZsWV9HSWRSYUg5VjdsMERicWpmdEpFWGdRemxjOFU5RDlkT1BqXzBoYnBndG5YejA1cVg5OHptb0lrQmxkUm9tNmc?oc=5",
-     "tarih": "2026-12-03"
-    },
-    {
      "baslik": "MKK açıkladı: Turkcell (TCELL) yatırımcılarına temettü ödemesi yaptı! Hisse başına 4 TL",
      "kaynak": "CNBC-e",
      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPR0ZNOW1WczNUTkdndVVrakNEVmd5aTRjb1VwYms0YlVKOW1zcnBfdzExTjJaUm50V0ZqOXBOQkFHVU1PUHVhdXc4b3JFT3AwX1FRbE15ZVZ2M2ZUQ2Y1T183ekpSbmtVTHFxeEhLVDBtem5vU3N4RlRjdFJCcGZiREpxRWhqYkNtWmFBOW9rQmo3ZEgwOUNzLVR1UW5zZGU5bVhYNFB2ZVRZTnJUQ3VWQUxTQVZ1eDBnMnc?oc=5",
      "tarih": "2026-12-11"
     },
     {
-     "baslik": "Turkcell (TCELL) dijital sigorta şirketini 8,5 milyon dolara satıyor",
-     "kaynak": "Paratic Haber",
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3BOaXlWelQ5ZVRTcWNtSzRTNHc0NXR0eUMyMDRqekNsOWdCaXBkR2VvMmtQSHB6R2podXNFSWpPTnJBVkxRYWp3VmNHRDNlN3UxMFd3ZjhUQ3UxZmtPSURCZnhub3RIV3B4dm9xa2lDLUpobFdFOWxubG84MVhEdnVsU2N0S3lWRUtQb0p2cks?oc=5",
-     "tarih": "2026-11-24"
+     "baslik": "Turkcell (TCELL) temettü ödemesi Aralık 2026 || Turkcell temettü ödemesi ne zaman yapılacak?",
+     "kaynak": "Bigpara",
+     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmdhcDBocUlENFlldzJXYzNyWUFwSENhV3ZrNGpWaWNMSEZrd3dZV0Z1ckJqWEJ3MmRxUGhvOHNzd2k4RlBTV3M2M21UdmZIY0VJcG50VnNubW9mVU9qaWVSZnBkSHFOSWtIMUVsWEpOYVdzMW53bUpVWHlTY3FCd2pCUmprTmtrTnVmMkJDVWZUcnVjdTlHWHRRYWZ0eVZUaHMxODNGeUZsWV9HSWRSYUg5VjdsMERicWpmdEpFWGdRemxjOFU5RDlkT1BqXzBoYnBndG5YejA1cVg5OHptb0lrQmxkUm9tNmc?oc=5",
+     "tarih": "2026-12-03"
     },
     {
      "baslik": "Turkcell (TCELL) Temettü Açıklaması: Brüt 4 TL Nakit Ödeme",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VblFqV3JHV184OERLYTNjeUIyZmlhbzZpSmZFNldFVVdFbjZ6dEZJZWpKN0E4d25tRmNFeExNVE1nQW5jbzZPejRFbEFRME1GaWd5ZUZja0JzMi1KUWMwb0l0VGJLMnNNSDQtc3VLZE4zNWRzUE9tQ2c5dEwtdzg?oc=5",
      "tarih": "2026-12-09"
+    },
+    {
+     "baslik": "Turkcell (TCELL) dijital sigorta şirketini 8,5 milyon dolara satıyor",
+     "kaynak": "Paratic Haber",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQR3BOaXlWelQ5ZVRTcWNtSzRTNHc0NXR0eUMyMDRqekNsOWdCaXBkR2VvMmtQSHB6R2podXNFSWpPTnJBVkxRYWp3VmNHRDNlN3UxMFd3ZjhUQ3UxZmtPSURCZnhub3RIV3B4dm9xa2lDLUpobFdFOWxubG84MVhEdnVsU2N0S3lWRUtQb0p2cks?oc=5",
+     "tarih": "2026-11-24"
     },
     {
      "baslik": "KAP *** BORSA İSTANBUL A.Ş. *** TCELL *** Hak Kullanımı",
@@ -266,16 +266,16 @@
    "olaylar": [],
    "haberler": [
     {
-     "baslik": "Gedik Yatırım model portföyden DOHOL'ü çıkarttı BIMAS'ı ekledi",
-     "kaynak": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14d0QwalRxU05MSExrWTBUcGI3X1pLNENfSzIxYUk5ZDU5TF9TUzJBSzYtSHRtdUJHSVF1emRJWExJNlpOSmtHY1NHQ25YVGpBSFJjdkpxMFpOREw1b3BFb1ZyZ01SWGxuR2pxV3FNUVVHQUE?oc=5",
-     "tarih": "2026-11-18"
-    },
-    {
      "baslik": "İş Yatırım HEDEF, DOHOL ve SASA'dan milyonluk alımlar yaptı",
      "kaynak": "Hisse.net",
      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRGR3ckZmeDM5YWpEUWpkSlNYT1o2bHgwZV9FdHo5UDU5c0VDMnJ3bkE0dnJjQ1dqdXpobDFtcmFZNmZVWHdhUGZUeEFkU2llaE91c0gxZGktdjVBc241VUMtQ3R3NGJoYm5EaHIwYW43Rlh3ZzlNblhmVF9Cb3NlZ0pfU21SUmpmb25KZFpEYkNuMUdjNm9SQtIBngFBVV95cUxNM1VhNkZhQWVhR0xXRm91dDlVbEpTM3Y1c2JrbW9hY0NROUJqeFduUks4SUhXX3B5b3V5cmt2UXcxZmpzNVVnUkVxWnpyekx4UEJpVVBwTngteWlxS2FNRVRHNGRFbWJPZ3N2Z212bzMxcHBRMUlBVGRWRFp1RWVMUFJKcExqR1owam1YWmdRMGRpTHlLeXpYM3ZxRDlyZw?oc=5",
      "tarih": "2026-12-11"
+    },
+    {
+     "baslik": "Gedik Yatırım model portföyden DOHOL'ü çıkarttı BIMAS'ı ekledi",
+     "kaynak": "Borsatek",
+     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14d0QwalRxU05MSExrWTBUcGI3X1pLNENfSzIxYUk5ZDU5TF9TUzJBSzYtSHRtdUJHSVF1emRJWExJNlpOSmtHY1NHQ25YVGpBSFJjdkpxMFpOREw1b3BFb1ZyZ01SWGxuR2pxV3FNUVVHQUE?oc=5",
+     "tarih": "2026-11-18"
     }
    ],
    "yz": null
@@ -331,10 +331,22 @@
      "tarih": "2026-11-21"
     },
     {
+     "baslik": "TURSG 1.6 Milyar TL Ödeme Yaptı: Belirsizlik Bitti Mi?",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTJTWUF2a2R3Wi0xbUFjTnRxblREN2lyVnBBZnV5N2FjcmZxajdyalpTTS12UnpBNmRlRkJYcVAwZlE2Q3BOejhHYmRQaWVwRm9nUUpmOXlTTElXNTdFRXZUYVF1dm9JNkdzZU9rdVpCM01FV2owUUdGUDZLMzRWSzNVbWxHeWdlLVFv?oc=5",
+     "tarih": "2026-11-13"
+    },
+    {
      "baslik": "TURSG Haber: Türkiye Sigorta TMSF'ye 1.6 Milyar TL İade Etti",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSTR5c0xnQWdBNENFSmtRUVVQMExvU1dVVEZfMGp4MXFjemF3NEJldGtoZnZEc2dUT0wybi1ydFJHYVN3cmxoQlRETEQ4djloWFQ1TlBIQVUza1NnVzRjVndhTEtRam5UdmFtaXdoTks3Z3A4dldBQWNzdVpkTkt4MHRydDVYRXVYdGZZ?oc=5",
      "tarih": "2026-11-13"
+    },
+    {
+     "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** TURSG *** Pay Bazında Devre Kesici Bildirimi",
+     "kaynak": "Yeni Şafak",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUDJCTzhRZGZ0ajNoNTY2aXcxbS1BdWY3SHdFRG9yTkh2VzE4QTFsZTBYRmY5TnVfVm1pTE5jMXdmS0doR2swZ3YtR1JrQnNCS3hNaHRYVEZfaWtReFZqcm9hY054ckV6QmNjbnFMU3pTLTFMY1B6VFM1OEtjWHNqWXVkX0Zya1NnZTN2aWM5Y2Q0RFY3bEVJbHYzdWpKVVVUSHkxaFJmbW5SVXBaMldLMHYwVXFraE1CUjlLR19XVDdaQk1mVHRpY3RvT2syR3hTSXJzMlY3eFdkbTdRWnl5Xw?oc=5",
+     "tarih": "2026-12-08"
     },
     {
      "baslik": "38 Şirketten Geri Alım Hamlesi: GARAN, TURSG Öne Çıktı",
@@ -347,18 +359,6 @@
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1oNmJKbklMYjRhNlIxWFZ1NFI2bm0xTEZBUGlQaTVmSFQ2dDBmMmx5dGtrR3NTN2tVc2g0X1pBWEJvTV9vS1lvMk5KTVVNVDlGYV9NM3g2X1RDODhOclh6SGx4YkYtSWJiMGFieG9obw?oc=5",
      "tarih": "2026-12-09"
-    },
-    {
-     "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** TURSG *** Pay Bazında Devre Kesici Bildirimi",
-     "kaynak": "Yeni Şafak",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUDJCTzhRZGZ0ajNoNTY2aXcxbS1BdWY3SHdFRG9yTkh2VzE4QTFsZTBYRmY5TnVfVm1pTE5jMXdmS0doR2swZ3YtR1JrQnNCS3hNaHRYVEZfaWtReFZqcm9hY054ckV6QmNjbnFMU3pTLTFMY1B6VFM1OEtjWHNqWXVkX0Zya1NnZTN2aWM5Y2Q0RFY3bEVJbHYzdWpKVVVUSHkxaFJmbW5SVXBaMldLMHYwVXFraE1CUjlLR19XVDdaQk1mVHRpY3RvT2syR3hTSXJzMlY3eFdkbTdRWnl5Xw?oc=5",
-     "tarih": "2026-12-08"
-    },
-    {
-     "baslik": "TURSG 1.6 Milyar TL Ödeme Yaptı: Belirsizlik Bitti Mi?",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeTJTWUF2a2R3Wi0xbUFjTnRxblREN2lyVnBBZnV5N2FjcmZxajdyalpTTS12UnpBNmRlRkJYcVAwZlE2Q3BOejhHYmRQaWVwRm9nUUpmOXlTTElXNTdFRXZUYVF1dm9JNkdzZU9rdVpCM01FV2owUUdGUDZLMzRWSzNVbWxHeWdlLVFv?oc=5",
-     "tarih": "2026-11-13"
     },
     {
      "baslik": "Ziraat Yatırım İşlem Verileri: ASELS Satışta, TURSG Alışta Önde",
@@ -472,6 +472,17 @@
    "olaylar": [
     {
      "tarih": "2026-12-10",
+     "konu": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
+     "ozet": "",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
+     "kategoriler": [
+      "sermaye_artirimi",
+      "ortaklik"
+     ],
+     "kaynak": "haber başlığı"
+    },
+    {
+     "tarih": "2026-12-10",
      "konu": "ALARK: Sermaye Artırımlarına İştirak Kararı",
      "ozet": "",
      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
@@ -483,9 +494,9 @@
     },
     {
      "tarih": "2026-12-10",
-     "konu": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
+     "konu": "Alarko Holding (ALARK) bağlı ortaklıkların sermaye artırımına katılma kararı aldı",
      "ozet": "",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkYtNlhfMW9jTC1LbGdNNmhzM09JZWMxUnZvbHZEQWJlZGk3bkYtRjB0b1ZPZkVfVTg1R0ZDTlU1bDFhMGFRSm5Eai1BQWxPU091Ukx1aXY0OHNEYTJfNlNReWVDTE5yZjlWcXV1MXA0MjhLRVkySXNBOWlLWHJPMFhvTGxFZEZBeE9NaGVTcy1ldzN6R1YtbW5OZ2tRTi0xT3g1Y1JYcw?oc=5",
      "kategoriler": [
       "sermaye_artirimi",
       "ortaklik"
@@ -513,22 +524,22 @@
      "tarih": "2026-12-08"
     },
     {
-     "baslik": "ALARK: Sermaye Artırımlarına İştirak Kararı",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
-     "tarih": "2026-12-10"
-    },
-    {
      "baslik": "Alarko Holding (ALARK): Bağlı Ortaklıkların Sermaye Artırımına Katılımı",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
      "tarih": "2026-12-10"
     },
     {
-     "baslik": "ALARK 2026/3Ç Bilanço Analizi Ve İş Yatırım Yorumu",
+     "baslik": "ALARK: Sermaye Artırımlarına İştirak Kararı",
      "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWRWYWZaMzJERHBGSGdud3FhRm5MeUFQWlNSU1ZqOElwUXQ4U1lqUUw1eW1qckVqQ0ViWmd2RVk3V0RpeVRTTHowUDJ1a0ExUWJycUZaTWlQV0RYYTZBQ3RDQUhuT3laeS02V0U1TDB0eExLSWMydUxUNTRYdkFwT2dDOWRsOGhvOWI1SlZIQWtna2hT?oc=5",
-     "tarih": "2026-12-07"
+     "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1FblhwdndXVzJLd2cyOU9wd3czb1dnaTN5empPWFZTYWlxRGdQeTBNRWpCLXpvbkxzYTU4Y3JPa2MyLUNlWnlSdDFrWE9VdFV2akNWN3dCS0c4SkZHRU9yNVJ4ODdwSlVNNW01RlZiZWNqOFY4UkE?oc=5",
+     "tarih": "2026-12-10"
+    },
+    {
+     "baslik": "Alarko Holding (ALARK) bağlı ortaklıkların sermaye artırımına katılma kararı aldı",
+     "kaynak": "Rota Borsa",
+     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVkYtNlhfMW9jTC1LbGdNNmhzM09JZWMxUnZvbHZEQWJlZGk3bkYtRjB0b1ZPZkVfVTg1R0ZDTlU1bDFhMGFRSm5Eai1BQWxPU091Ukx1aXY0OHNEYTJfNlNReWVDTE5yZjlWcXV1MXA0MjhLRVkySXNBOWlLWHJPMFhvTGxFZEZBeE9NaGVTcy1ldzN6R1YtbW5OZ2tRTi0xT3g1Y1JYcw?oc=5",
+     "tarih": "2026-12-10"
     },
     {
      "baslik": "Rekabet Kurumu, Alarko Holding (ALARK) kararını açıkladı",
@@ -686,22 +697,16 @@
      "tarih": "2026-11-18"
     },
     {
-     "baslik": "BIMAS Hisse Yorumları (BIM MAGAZALAR Güncel Yorumlar)",
-     "kaynak": "Mynet Finans",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vV0hOUUtCVVhDQWEzYmIyLWxkWWoxR3BSTWFGRmZGM2RyeGhtR1U1VDItZnBzS3lkSjNWRUU4aVJtY2oxVW5ucU5zQnl1dTQtejhSbDgwMnNoQlUyVWp3TFdKRVY1Qjk1aGpJd3E2TGpPVi0wTTAtbQ?oc=5",
-     "tarih": "2026-12-11"
-    },
-    {
-     "baslik": "KAP *** BİM BİRLEŞİK MAĞAZALAR A.Ş. *** BIMAS *** Şirket Genel Bilgi Formu",
-     "kaynak": "Yeni Şafak",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT3oyWUpMOEItU2Y5aHlFdkxXX0xhQnViZDQwSTVCZ3p6eHZkRmZEYUpBbldpRy1NN3NxOUVqdkp1ZDg4cy1zQ2d4TWg3VVFndnlxQTJHX2VOczJ4a2I0UHJXNEY0U25HalMwU3V1V3lpMEtzWGZkbkp1dTlGamtrNXg4eWl3RU8tOE1nNkZYTThFU3ZJRkhNTnNvWUp2NW9MZWZkbnZRTk5rN2lnN0tmanpXNFdDMms?oc=5",
-     "tarih": "2026-12-01"
-    },
-    {
      "baslik": "BIM BIRLESIK MAG - KAP Haberleri - 2026-12-01 tarihli",
      "kaynak": "Bloomberght",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5yeTY3QVY3WkxNMW5Fd0VGV00tQkV1eEVmSjk3QTltNDVSVHdyWWFxY0lKbEVtT2RGNWxZeEdYWGUwTUJKc285Uk1aTDJrenprUm9PdnhQNXRMRUpURG96UlFCdTNVOWtUTV8tcXItaURnUHpJemZmb0FQSnY2ZGM?oc=5",
      "tarih": "2026-12-01"
+    },
+    {
+     "baslik": "BIMAS Hisse Yorumları (BIM MAGAZALAR Güncel Yorumlar)",
+     "kaynak": "Mynet Finans",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vV0hOUUtCVVhDQWEzYmIyLWxkWWoxR3BSTWFGRmZGM2RyeGhtR1U1VDItZnBzS3lkSjNWRUU4aVJtY2oxVW5ucU5zQnl1dTQtejhSbDgwMnNoQlUyVWp3TFdKRVY1Qjk1aGpJd3E2TGpPVi0wTTAtbQ?oc=5",
+     "tarih": "2026-12-11"
     },
     {
      "baslik": "İş Yatırım'dan BIMAS Için Teknik Analiz Ve Beklenti",
@@ -726,6 +731,12 @@
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM2ljM2lYVG9kbnNja1JQYlY2bmtvWEdEOGp1TWFRdWlwWUtSUkVHcTJISk52cmNWZ0NQcnRUdVpCOU5QMUdZYU1IY2ZRZXdHamFLamhLNXRtdTUzNF9mRzJINEZrZU9jTlRPYm0wSFVpdURlMFgtNXJRelpyelVaZQ?oc=5",
      "tarih": "2026-12-09"
+    },
+    {
+     "baslik": "BofA'dan YKBNK, BIMAS, TUPRS'de Yüklü Satışlar",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYmRReTFMaV9MeXRSMkZOcGN2aE5hLXlYeHpnZU55cVRDTXhxYW0xeVd1djlQZjkwSkIzSHdpSUxiUGFGTzdTaTJUZGo4eW5ERXlrUWVwb21RTW93c21INnhWdUpIbGlBWFhhRGVET2pjUnhqVzZBV1c3OFJPTDRQQ01vYXM0UzVvUFVsQ2ZB?oc=5",
+     "tarih": "2026-12-11"
     }
    ],
    "yz": null
@@ -750,12 +761,6 @@
    "olaylar": [],
    "haberler": [
     {
-     "baslik": "VAKBN Hisse Grafiği, Fiyatı, Yorumu — BIST:VAKBN",
-     "kaynak": "TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ncjRocXp2TzMzVEpaT0hScE0xdURkTU5XbHI5a3labjFfcWJjanItZWQ1ZlNOTWxxRkdleUtTNG9aRElyY1hDaGQzODl3LXhyclpLRU5PTEpEdw?oc=5",
-     "tarih": "2026-12-10"
-    },
-    {
      "baslik": "KAP *** TÜRKİYE VAKIFLAR BANKASI T.A.O. *** TVB,VAKBN *** Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz",
      "kaynak": "Yeni Şafak",
      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTGRMaHh0cnVQeElEYlFpeFcxYjd3YVlvVF9SXzUyc3Fib3NiUnRtdmRGTDhXTDFjUVUybnlCeXhjSnhad2pRQjhSN3ZIdEwzb3ZSRk1EdHJBbUhIVzA2Yk5Ocmc5YjhENmJyczdhNVI5d2JScEVxSVlsTjh2bXFKUm9kOXRJX0xlT3lHQ0hiX3czVnVYSERJY1FVblVfMjJWdDdSRFprVGtUclB2T3RUUkh0VGZpX1B5T19CRW9rdW53M3dKelp4T250ZkMxMExYQVBWM1AzUFE3TDhFY3poWlR2UnE4MEo1LUhVY1JmaE9Gdk84cXBscHdR?oc=5",
@@ -770,8 +775,8 @@
     {
      "baslik": "KAP *** TÜRKİYE VAKIFLAR BANKASI T.A.O. *** TVB,VAKBN *** Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz",
      "kaynak": "GZT",
-     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNaWpHMDZQOVA5WUdWd016NjJzWHE4WDVSbkFaT1hvYV81bkIzd1hVVkZobVJpM3VIenp1d19pSWVsQlVBanpQdUk3M0oxYXQ3WEZiRm93QldNYlFPMDg0RXJ4b2ljZ0t3ZWpaY2FFQzlsTFlaN3V1cXcwN3A0SmRSbkJiWTJqSjJHY0VLNmlYSFVvTW80bkRKblJETlBQS3c0SjVuQkZBQWE5NUlDRW5EYVE1MVRZSXR6dHVFQVUtbGNpV1I1M19wVmhYZktRaUlYckhSTEVnaHpzWXdyZ0hhWm9vV0E1Ym5IeUxIVElIbEZHZw?oc=5",
-     "tarih": "2026-11-24"
+     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeFoxTjR5ZUhHLURJOUFiZ2dvTTRCWmhCWUU0dVZQMlJJeFUtNjVQQlQtbkp1R29BOXhHUTY5OEI3YlktbGtMT21UT01vRVBURG1FMmZGX0ZsQzNMb0VWazFpR3dENW1WblRETURnclBrVmZoS19mV19hVGd3d1BJc2huZnRTcXJ1WnNkVkhJeUY0bDlISkhZUTJIYmdwZWpfM2ZmR2FlZnY3YktYLUh4MWd6d1Z1LUc1NkVrUmIxaExCY1FZWTdvbmdieHVjSXE3dk5lQ0NRcElMUUtmSnVwbzIxYWZLVDMxWjhsbFBSQ0hrZw?oc=5",
+     "tarih": "2026-12-03"
     },
     {
      "baslik": "Global Menkul'ün Hisse Önerilerinde VAKBN, EREGL, TTKOM, ASTOR ve TUPRS Yer Aldı",
@@ -791,9 +796,9 @@
    "olaylar": [
     {
      "tarih": "2026-11-24",
-     "konu": "ASELSAN'dan temettü ödemesi: Hisse başına net 0,36 TL ödeyecek",
+     "konu": "ASELS Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları",
      "ozet": "",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDh5SWtwb0g2eVhMNk1YaVhxem52Nm5saVZGT3U1ck9zR2hVM2RKX0I0VG9wRHZGVFE1ZDhTX1o1d2ZocUM1UGVraVlGeFRTOFFfX18wTGEydkEtOHpRWThvVEd1US04U2tFemtaRjNyV05hckhsczh6aW9ZYUpNMl9pbjBMbzZUelRhVjJNS1F6YWt4?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZuV0lCRzNfRkJ0eXpiN01YalhMaW1yQlFlUjZXWmR4VlNuWl9IbXVIVnVZZUhGMVVOOG8xYVh0Z0tvUXF6TE9MRWxNNU42aWxmVFVib1JkblhVYktYOFlZelhtYUs0TDV1N09VZVMzUXlkLVdyNk9DdGs4aFJKOUVnV3RHZjA0RTlIcXVKRQ?oc=5",
      "kategoriler": [
       "temettu"
      ],
@@ -801,9 +806,9 @@
     },
     {
      "tarih": "2026-11-24",
-     "konu": "ASELS Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları",
+     "konu": "ASELSAN'dan temettü ödemesi: Hisse başına net 0,36 TL ödeyecek",
      "ozet": "",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZuV0lCRzNfRkJ0eXpiN01YalhMaW1yQlFlUjZXWmR4VlNuWl9IbXVIVnVZZUhGMVVOOG8xYVh0Z0tvUXF6TE9MRWxNNU42aWxmVFVib1JkblhVYktYOFlZelhtYUs0TDV1N09VZVMzUXlkLVdyNk9DdGs4aFJKOUVnV3RHZjA0RTlIcXVKRQ?oc=5",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDh5SWtwb0g2eVhMNk1YaVhxem52Nm5saVZGT3U1ck9zR2hVM2RKX0I0VG9wRHZGVFE1ZDhTX1o1d2ZocUM1UGVraVlGeFRTOFFfX18wTGEydkEtOHpRWThvVEd1US04U2tFemtaRjNyV05hckhsczh6aW9ZYUpNMl9pbjBMbzZUelRhVjJNS1F6YWt4?oc=5",
      "kategoriler": [
       "temettu"
      ],
@@ -860,15 +865,15 @@
      "tarih": "2026-11-18"
     },
     {
-     "baslik": "ASELSAN'dan temettü ödemesi: Hisse başına net 0,36 TL ödeyecek",
-     "kaynak": "Borsa Gundem",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDh5SWtwb0g2eVhMNk1YaVhxem52Nm5saVZGT3U1ck9zR2hVM2RKX0I0VG9wRHZGVFE1ZDhTX1o1d2ZocUM1UGVraVlGeFRTOFFfX18wTGEydkEtOHpRWThvVEd1US04U2tFemtaRjNyV05hckhsczh6aW9ZYUpNMl9pbjBMbzZUelRhVjJNS1F6YWt4?oc=5",
-     "tarih": "2026-11-24"
-    },
-    {
      "baslik": "ASELS Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZuV0lCRzNfRkJ0eXpiN01YalhMaW1yQlFlUjZXWmR4VlNuWl9IbXVIVnVZZUhGMVVOOG8xYVh0Z0tvUXF6TE9MRWxNNU42aWxmVFVib1JkblhVYktYOFlZelhtYUs0TDV1N09VZVMzUXlkLVdyNk9DdGs4aFJKOUVnV3RHZjA0RTlIcXVKRQ?oc=5",
+     "tarih": "2026-11-24"
+    },
+    {
+     "baslik": "ASELSAN'dan temettü ödemesi: Hisse başına net 0,36 TL ödeyecek",
+     "kaynak": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDh5SWtwb0g2eVhMNk1YaVhxem52Nm5saVZGT3U1ck9zR2hVM2RKX0I0VG9wRHZGVFE1ZDhTX1o1d2ZocUM1UGVraVlGeFRTOFFfX18wTGEydkEtOHpRWThvVEd1US04U2tFemtaRjNyV05hckhsczh6aW9ZYUpNMl9pbjBMbzZUelRhVjJNS1F6YWt4?oc=5",
      "tarih": "2026-11-24"
     },
     {
@@ -878,16 +883,16 @@
      "tarih": "2026-11-16"
     },
     {
-     "baslik": "Aselsan’ın hisse fiyatında temettü düzeltmesi yapıldı",
-     "kaynak": "Borsa Gundem",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWTh0UjlfNlZ1LWNRTl8ycFRpNEdHLUVqdFRidkVNaWhPOXRESjhkdl9LbGNpQjk2aGFRcVdmUXZ5a2RhNHI1bEd6aHVneXRZMFZ6NnQ0UmItcUY1M0gzTGlydTZacXFibVJ1WWMzbll4ekdUbU9yY3lxUE5jTlEycG1FSEVMWHBiZE1n?oc=5",
-     "tarih": "2026-11-24"
-    },
-    {
      "baslik": "ASELS Hedef Fiyat Raporu: 16 Kurumdan %46 Prim Beklentisi",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRzE5U2U1RVJhbl9nTHozaWcwdEw3RWZtcDBwbGx4ZVJORk51Zkk4MVlOWFFsT3dXTEpzNFQ5N3FEcVVJV09DRm0xaEFSbkE3SlVoS1NUem0yakI2TEtyZFFBZ3gtaGltem1ISkZRU1pxUm84ZWw5d3J2OXlLUE1ESF85Slg5S19Wamc?oc=5",
      "tarih": "2026-11-15"
+    },
+    {
+     "baslik": "Aselsan’ın hisse fiyatında temettü düzeltmesi yapıldı",
+     "kaynak": "Borsa Gundem",
+     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWTh0UjlfNlZ1LWNRTl8ycFRpNEdHLUVqdFRidkVNaWhPOXRESjhkdl9LbGNpQjk2aGFRcVdmUXZ5a2RhNHI1bEd6aHVneXRZMFZ6NnQ0UmItcUY1M0gzTGlydTZacXFibVJ1WWMzbll4ekdUbU9yY3lxUE5jTlEycG1FSEVMWHBiZE1n?oc=5",
+     "tarih": "2026-11-24"
     }
    ],
    "yz": null
@@ -898,16 +903,6 @@
     "geri_alim"
    ],
    "olaylar": [
-    {
-     "tarih": "2026-11-27",
-     "konu": "GARAN Hisse Geri Alım Açıklaması: Güncel Veriler",
-     "ozet": "",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXdRUXBmX1lsSTk5MUMwNnk3WGNLYld3cHdYSURwOVp6WTFPX0tCS20wT3ZrNFdIUjZwMGtLczZ2eUVCeURtb1cwdC1DUWFpTlFJU05WV1l6ZmpUVW1paFM0MGxoVUpMMDh3MmpuR1NDcHkteDhsOFFNeTdzdHBJa0xJVWo1N0JFVGJ3?oc=5",
-     "kategoriler": [
-      "geri_alim"
-     ],
-     "kaynak": "haber başlığı"
-    },
     {
      "tarih": "2026-11-23",
      "konu": "Garanti BBVA’dan 11 milyar TL’lik pay geri alımı!",
@@ -957,16 +952,16 @@
      "tarih": "2026-11-18"
     },
     {
+     "baslik": "TURKIYE GARANTI - KAP Haberleri - 2026-11-27 tarihli",
+     "kaynak": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FUUxhVkdhYllNd0htM2pRN3B5amFaaGs3RGJzTHc0ZW02UDRUMnhicENwRUlaUG9tTktWaUJoXzJMTmVnYXRwdXdCMHROQXNTVGFZRF9hd3hDeVRBV0dtX3QwUHRsXzl2SG9nZDVlUFEtbTZ4TmNmT2h6Ul9kdw?oc=5",
+     "tarih": "2026-11-27"
+    },
+    {
      "baslik": "GARAN Hisse Geri Alımı: Garanti'den 319 Milyonluk Hamle",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQb2pSR2ZhenNTY3RUcElzS2tUcjdQbjNpRmZMZW1MTF9CRF96WTA0azJUWUIxNGhKYnl2LXFIWnYyLS05UDFwMmVfV3dkb1RPME1jc2VrLXRhaHBodXQyakhwNFkzQTFJMHFELXFFVG1MeG9Zd0dQYndVOW90dnRpb252c0VZSzd0WFZjZHVLamJHUQ?oc=5",
      "tarih": "2026-11-18"
-    },
-    {
-     "baslik": "TURKIYE GARANTI - KAP Haberleri - 2026-11-16 tarihli",
-     "kaynak": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VdFNYdnVBamdmaVN1NVN6TVRuZmJ2VVlEMndrTWNabENRd2ZEcWNxUldjNm9MYUV3dE9Hc2I2Q0IwQXg4ZlozeTZkQjNjVDRrTTFWSi10TnZCdElkdnF3bUV6b0NPelNJRm1jS3ZOMmlJeHJYTzR6d0F5Z2lhdw?oc=5",
-     "tarih": "2026-11-16"
     },
     {
      "baslik": "KAP *** TÜRKİYE GARANTİ BANKASI A.Ş. *** GARAN,TGB *** Payların Geri Alınmasına İlişkin Bildirim",
@@ -975,16 +970,16 @@
      "tarih": "2026-12-08"
     },
     {
-     "baslik": "TURKIYE GARANTI - KAP Haberleri - 2026-11-27 tarihli",
-     "kaynak": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1FUUxhVkdhYllNd0htM2pRN3B5amFaaGs3RGJzTHc0ZW02UDRUMnhicENwRUlaUG9tTktWaUJoXzJMTmVnYXRwdXdCMHROQXNTVGFZRF9hd3hDeVRBV0dtX3QwUHRsXzl2SG9nZDVlUFEtbTZ4TmNmT2h6Ul9kdw?oc=5",
-     "tarih": "2026-11-27"
+     "baslik": "Garanti BBVA yurt dışından uzun vadeli finansman sağladı",
+     "kaynak": "EKOTÜRK",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOS1FoM2NKUGlZZDdzUTBtMXhrNWt1Z2g2ejE5ZlNRQm9La2JqY0dxVlVoWjhLMk9Qa3BNR1BmUTFVaVd6NjUyeWxxLWNNNHBIakNYYkxCcXB6NTZfbXVHdUxWcGZJMFFEOFRZOTZSNVp0dUNKU3ZRSGNBSGdDREQyaXBDcUhTZmxhaGRubHROSQ?oc=5",
+     "tarih": "2026-12-08"
     },
     {
-     "baslik": "GARAN Hisse Geri Alım Açıklaması: Güncel Veriler",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSXdRUXBmX1lsSTk5MUMwNnk3WGNLYld3cHdYSURwOVp6WTFPX0tCS20wT3ZrNFdIUjZwMGtLczZ2eUVCeURtb1cwdC1DUWFpTlFJU05WV1l6ZmpUVW1paFM0MGxoVUpMMDh3MmpuR1NDcHkteDhsOFFNeTdzdHBJa0xJVWo1N0JFVGJ3?oc=5",
-     "tarih": "2026-11-27"
+     "baslik": "TURKIYE GARANTI - KAP Haberleri - 2026-11-16 tarihli",
+     "kaynak": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9VdFNYdnVBamdmaVN1NVN6TVRuZmJ2VVlEMndrTWNabENRd2ZEcWNxUldjNm9MYUV3dE9Hc2I2Q0IwQXg4ZlozeTZkQjNjVDRrTTFWSi10TnZCdElkdnF3bUV6b0NPelNJRm1jS3ZOMmlJeHJYTzR6d0F5Z2lhdw?oc=5",
+     "tarih": "2026-11-16"
     },
     {
      "baslik": "Garanti BBVA’dan 11 milyar TL’lik pay geri alımı!",
@@ -1025,16 +1020,16 @@
      "tarih": "2026-11-18"
     },
     {
-     "baslik": "SISE: Moody’s Kredi Notunu Düşürdü, Görünümü Durağanlaştı",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjRLck5zeDF2NVBBdUFITXVxNGdJU2Vwc2NpUWJpaE4zX3dqNm42OW1sTlRwMncyMG1sSmllc3RfYW1vM2Njc0RNTE5YcEl4ZVgyamVpMEYtT0VBX09RTHhzVFN1aXlmQ0NNZEN4alhlUG1hbkhGbzVpSnVkb2tfVC1yZkc?oc=5",
-     "tarih": "2026-11-19"
-    },
-    {
      "baslik": "Fitch Ratings: Şişecam (SISE) Kredi Notunu Güncelledi",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5VUlRBYVlVZmFnSXFtODhRTU1KOUM1VjBFUldXMTRrVDV2aDBOOGhsOExaTFNOUGlsckFIUG9oa0tvTUUyQWFJVUUwWjZybmdmV3hKdF9wQjZGWDcwTEM5aGhIVHpLQlhKdjBnMUZnbXZWQQ?oc=5",
      "tarih": "2026-12-09"
+    },
+    {
+     "baslik": "SISE: Moody’s Kredi Notunu Düşürdü, Görünümü Durağanlaştı",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVjRLck5zeDF2NVBBdUFITXVxNGdJU2Vwc2NpUWJpaE4zX3dqNm42OW1sTlRwMncyMG1sSmllc3RfYW1vM2Njc0RNTE5YcEl4ZVgyamVpMEYtT0VBX09RTHhzVFN1aXlmQ0NNZEN4alhlUG1hbkhGbzVpSnVkb2tfVC1yZkc?oc=5",
+     "tarih": "2026-11-19"
     },
     {
      "baslik": "Moody’s, Şişecam (SISE) kredi derecelendirme notunu açıkladı",
@@ -1049,10 +1044,10 @@
      "tarih": "2026-12-11"
     },
     {
-     "baslik": "Şişecam (SISE) 2026 3. çeyrek bilanço yorumu",
-     "kaynak": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jNUNiQkpIaEYtQ21qNFZfOEw0bDlPLWtFNjNzYUc1RHZ6OGRrcXJLamxZa1F4TS10QXBIOHBYWUZuU2dROWc5NG83aXZXVF9JUFhxNEtxaUE1LTBfLUsyZS15WTFNbjhubXBrT2Fja1dWdw?oc=5",
-     "tarih": "2026-11-13"
+     "baslik": "Moody's, Şişecam'ın kredi notunu düşürdü: Sebebi belli oldu",
+     "kaynak": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGlJZExoNUNETE01LTVoc01zZHJEWWh0RzJka1FTb19Selh1YWlxM2hTdERtUk1RN3ZLRjRMOVJ0eGptN1FoSUxtVHdBaHRoT2ZreURLWkhjT1A1aHJXemJPSVFKLTU2SFJLcDdBSGc1ZXByQlhlOVRNRDkwYWNhX2pUQlM3Z1c3aHROR1pnN1lEaXdpd3Vn0gGcAUFVX3lxTE9HXzAxUGJvWW1NRnpMNUk2Y28zcC0zbm1MRy1BVS10R3RqYTZOelhUaXYwY092bFlUZWxZb2hfMTUyZHZqQldURjRvMDlfSFdQUm5PQkV1d2pjaGs3SHNicjF6UXAtcjJDekpPVjFPT3lnSDQ2aHZJUjdzbzQ1QTJRTGJoMHFKdjJCTmNrbTR3aEFockQ5T3hGSzBGUg?oc=5",
+     "tarih": "2026-11-19"
     }
    ],
    "yz": null
@@ -1072,7 +1067,7 @@
      "baslik": "EREGL Hisse Yorumları (EREGLI DEMIR CELIK Güncel Yorumlar)",
      "kaynak": "Mynet Finans",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82cURiaXlzNThuVUNhdUl5LXNTOHdUNHVsZ2tEVVJTV2ItRHczY3BLMnI0SkNfNWtQR2JkUFhJRmdxNEpuRVZ5SVJ1aUVlOEIzZ2hXcWo2WW5nQ3BHSXZpMWtrY0NVSzZoV2tsUm9ra3ZaUWFFMkM0ZVp6eVFsRm8?oc=5",
-     "tarih": "2026-12-12"
+     "tarih": "2026-12-07"
     },
     {
      "baslik": "Erdemir Ereğli Demir Çelik (EREGL) 2026 3. çeyrek bilanço yorumu",
@@ -1209,16 +1204,16 @@
    "olaylar": [],
    "haberler": [
     {
-     "baslik": "ENERJISA ENERJI - KAP Haberleri - 2026-11-21 tarihli",
-     "kaynak": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vY25mNkFVRS1rWlRuaFdtenRmOUxMQ0FXTTJ5cl83YnVyRDBCSDNYUDAxeW9TWkt5WnpmUnNNa3ZXSU0tR3JHWjdEQjNQUVRJTjAzNHltaGhjVUhTUVFJMGV3SHViUG93dkFIZUlYZjFPVWNDUUZud0phbk5uQQ?oc=5",
-     "tarih": "2026-11-21"
-    },
-    {
      "baslik": "ENJSA Hisse Yorumları (ENERJISA ENERJI Güncel Yorumlar)",
      "kaynak": "Mynet Finans",
      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBLcFdRUDFaRFAwRlZkUFlqMjJPOVJwb0FxMjNucVQwX2JpZVVMQ040NzZEaWozdE0xTHdfQmJXRzdWX1dZckEwWUZiME1VQm5NaURkdXBEczlOS1JSdlpOU3dvMXI3UkhaWlFISHVNZ1Bmb3ZWM2hoNkJEdw?oc=5",
      "tarih": "2026-12-04"
+    },
+    {
+     "baslik": "ENERJISA ENERJI - KAP Haberleri - 2026-11-21 tarihli",
+     "kaynak": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vY25mNkFVRS1rWlRuaFdtenRmOUxMQ0FXTTJ5cl83YnVyRDBCSDNYUDAxeW9TWkt5WnpmUnNNa3ZXSU0tR3JHWjdEQjNQUVRJTjAzNHltaGhjVUhTUVFJMGV3SHViUG93dkFIZUlYZjFPVWNDUUZud0phbk5uQQ?oc=5",
+     "tarih": "2026-11-21"
     },
     {
      "baslik": "ENJSA Hisse Hedef Fiyat 2027: Gedik Yatırım Güncelledi",
@@ -1234,15 +1229,9 @@
     },
     {
      "baslik": "KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ENJSA *** Pay Bazında Devre Kesici Bildirimi",
-     "kaynak": "GZT",
-     "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVFBqQzJHa3dfODhzcl81N3NTZkJnNEROQ3F2b0xOS0c5RmVrdUNfSm9rdTZaWDRfQTJobmR5NkNzZFdWbHQzd25SUWdOWTFyMXZqS0daNkdxaC1ZeUMwb3p4TDJPRENDYWY3b2FWVHFyaEVpUFJBRFYwTlcxa2NHc3VUWk1HM0dtWFRSSHdfMElSWEh2VEVveUJZVkQtanFvWExIQUc3Q2pON1dCTzNONFNyQ3FwdlJCbjYxSUdGRDZUWVlBaUx3QVRfd1Z2c20tYVFwR25sYzQ?oc=5",
+     "kaynak": "Yeni Şafak",
+     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYnZ0WnRQeFo1SXFwRTg1MHBwQlVta19FNWJpYV9vb1lpLTZVb0FoTFVVLUFvekhLVE0tNHZqQm9KazV6QlFhUjdMY2hmeDlOQjBzWVd4eFVTdm9GWTduZGNqTEZnUFlRU2x6QlFUZHdlWXF3X3lsTF9pVDh3U1ZvYTVydGNjR3NOUlVJNEVlSDg0QXoxRU9kZGhGa2VLSllkZXdjM3Y4LUhUa1E0NlJFNGdDekhVampqanhBVVNYTzJVZTRCNlVsR1lWUnc5VG9abm1IZFdDX3VaNEtxVS1hTg?oc=5",
      "tarih": "2026-12-08"
-    },
-    {
-     "baslik": "Enerjisa (ENJSA) hisseleri 12 ay içinde bu fiyatı görebilir",
-     "kaynak": "Rota Borsa",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2gweS1CcmZOQnN0U1Fqa21IZVk2YmZUQmdoM1ZBTURiaXFmZ2hiZHRDUzJPMUE3dlc4QWRfbGRwRncyNndOTXM4Z3VMWEJ2MFAxeHU4ZlZGOWVMZ184RE9jSXVQM2Q5dFBOSmF5dnB2TnZDaXdlNUc5N0pNNmxXdVV0VmtZWU0?oc=5",
-     "tarih": "2026-11-27"
     },
     {
      "baslik": "ENJSA 2026/3Ç Bilanço Analizi Ve İş Yatırım Yorumu",
@@ -1254,6 +1243,12 @@
      "baslik": "ENJSA, GWIND, AKSEN Hedef Fiyat Güncellemesi",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmJ3TjgzTjlkWmlBMm5FY3l2YzBhVnp4anhkSEYyWlNpaVhJTE9jeTUxRDdtT3EtQ0tVb25abVU3S3VnbmhpY1FIY0xjUUJhYmtOMERDUGliV1BDZTVyTHZwaGQxV1Npb1NpX1NudTJRZEZVRGJmYmVRUGN4RWlFbUkxSzRlQ0E?oc=5",
+     "tarih": "2026-11-27"
+    },
+    {
+     "baslik": "Enerjisa (ENJSA) hisseleri 12 ay içinde bu fiyatı görebilir",
+     "kaynak": "Rota Borsa",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQT2gweS1CcmZOQnN0U1Fqa21IZVk2YmZUQmdoM1ZBTURiaXFmZ2hiZHRDUzJPMUE3dlc4QWRfbGRwRncyNndOTXM4Z3VMWEJ2MFAxeHU4ZlZGOWVMZ184RE9jSXVQM2Q5dFBOSmF5dnB2TnZDaXdlNUc5N0pNNmxXdVV0VmtZWU0?oc=5",
      "tarih": "2026-11-27"
     }
    ],
@@ -1593,6 +1588,12 @@
    "olaylar": [],
    "haberler": [
     {
+     "baslik": "SOK MARKETLER TI - KAP Haberleri - 2026-11-27 tarihli",
+     "kaynak": "Bloomberght",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wMVQ2NXd1WmtDLVhza1F1VlhJUWtQeWtlUE1oUC1yakdjVDNwQ1JSNGVQNFh1ZGdhUUJQQU1EeG9YRXlhSnhRR0tIbGZjNFYteVkzdEYzWFhPYjBvalhLYUxZRUZEZWdaSlJPQjVSWTYxR2FxRkRqb0lRMFBYMEk?oc=5",
+     "tarih": "2026-11-27"
+    },
+    {
      "baslik": "JPMorgan’dan MGROS, BIMAS, ULKER, SOKM’e Hedef Fiyat Güncellemesi",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONEJ6ckRvaG1CTWVaSnoxQVNsM3NydG5IdWptcmxEZnYzRlVhQlBMUldWanZreGthWVNhWWhNZlVQdllrUW9OcmFjOXNkOUdYRGVsbWkyTWg0WDJXZVp6N2hxR01tTndOWDNnT1B1VmxiUkF6cjkta2tPN3VXZ0lRdk5UZWVkMnhTYkI5MktB?oc=5",
@@ -1657,16 +1658,16 @@
    ],
    "haberler": [
     {
-     "baslik": "Emlak Konut'tan 2,1 milyar TL'lik dev satın alma: TOKİ ile protokol imzalandı",
-     "kaynak": "İstanbul Ticaret Gazetesi",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHZmbDU5Q3RWdzlMU3BEaWowcE9mUHgyVnJWWWx6aGJqSmdpbFpmaVVyMXFJNnUzcjdSWTc2cXkwNF9ab3F1cTJuWHZjODNDeERhNUlDbGxfNWFKV3Z6TFJBMmFmUjFWeWlta0pvU1U1ODk0LXhnYVNiLUE0T2VPNXk1dGhYRGMwLUVsU0NVaXIzTUR6T3p1MFVsMDBKbWJ2MU9aVEhkdy0tME9fY0E?oc=5",
-     "tarih": "2026-11-16"
-    },
-    {
      "baslik": "EMLAK KONUT GAYR - KAP Haberleri - 2026-12-02 tarihli",
      "kaynak": "Bloomberght",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05V0RrYi1GYkItWW0xQm5MRldZQkhWOUFoajhNSzVWdDBBYVRFX3I3UDllT3I0cTczQnN1NXZuU0xmem9GYlB2dGxrOURpbVR4Z214ZUhCZUFCckdiaW85c001cWt2UU50SHN6R0o4WE1iQU1SVG5LWWlfcjZFNDQ?oc=5",
      "tarih": "2026-12-02"
+    },
+    {
+     "baslik": "Emlak Konut'tan 2,1 milyar TL'lik dev satın alma: TOKİ ile protokol imzalandı",
+     "kaynak": "İstanbul Ticaret Gazetesi",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMHZmbDU5Q3RWdzlMU3BEaWowcE9mUHgyVnJWWWx6aGJqSmdpbFpmaVVyMXFJNnUzcjdSWTc2cXkwNF9ab3F1cTJuWHZjODNDeERhNUlDbGxfNWFKV3Z6TFJBMmFmUjFWeWlta0pvU1U1ODk0LXhnYVNiLUE0T2VPNXk1dGhYRGMwLUVsU0NVaXIzTUR6T3p1MFVsMDBKbWJ2MU9aVEhkdy0tME9fY0E?oc=5",
+     "tarih": "2026-11-16"
     },
     {
      "baslik": "Emlak Konut (EKGYO) Didim’de 2,1 milyar TL’lik arsa aldı",
@@ -1693,10 +1694,10 @@
      "tarih": "2026-12-11"
     },
     {
-     "baslik": "KAP *** HALK VARLIK KİRALAMA A.Ş. *** EKGYO,HLVKS *** Tertip İhraç Belgesi",
-     "kaynak": "Yeni Şafak",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2dWLWkzWk1MTkRSTzBLQlJBWFVLQjJUSVhDSHF5RFFsRzIzMzNkdXVscTNJdnUyRVBmLXRJSXQwNEEtWEJQR3Q1SXVJdmJ0SmpYUWNJYXNGWTVtbndQbkttaVJXZnFTT2huUGRsUzFhXzhVeXpCOEdEQWEtcU1vd2ppQlZPVW0xSW4tTERqeUgzMm9pb29sSXJmcWtwQ01uUW5xOV9CejhXM25VYWNNcEdSZlIyUQ?oc=5",
-     "tarih": "2026-11-24"
+     "baslik": "Emlak Konut TOKİ'den aldı, üç GYO'ya sattı! Milyarlık...",
+     "kaynak": "Hisse.net",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQXzdCd3FZOGIwTmNKRkpaUkpzVGtoQjZCWXZYUE9QVmtST3lReW5SRWpiSlV3RVFOaXkzTXNudnEwWnZDTzJHcVdLbzQ0YXA5ekxiNjR0ems0bkxHeEZqRzBlUElYV2VCRGJuUXBxSndWdkVmZTJJWGJsemc4em9DZzQ4ZDgwdjdkV214bnBUcnVhanQ1aVVoOFlR0gGfAUFVX3lxTE1TZE5GamFxdi1rX2tmRllrUWJBejFEdEFjeTZNaGVXTndsSHlBbXZIVzhQMTVpODF4WlVXN21uV3BFbmtKeXNwb3gzV21WNGx5eGNaWUFzZG5hR2RzLUNvR1pmeTMtWlM4T3NXVHh3RWFGVkxEdW40djRhdFUwMmZGT1ZrSXNEVDhOZFZna3ZNcldNeEJrSFhaR0xneDFnZw?oc=5",
+     "tarih": "2026-12-03"
     },
     {
      "baslik": "EMLAK KONUT GAYR - KAP Haberleri - 2026-12-02 tarihli",
@@ -1946,6 +1947,12 @@
      "tarih": "2026-12-07"
     },
     {
+     "baslik": "OYAK Çimento'dan 2,43 milyar TL'lik temettü kararı",
+     "kaynak": "hibya.com",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WNHI1NW1nNlU4VlZqcVBnSEpkWVZVcTBUUHh0T1dYc0RjUzNCV0N6UENYN2ZYR2pFNXZRWW5TaDZhRUJwQTNHQi1uUFJic3JoMTdQcE1CZHlTbnVSamFNZ05POFNCQjhyNjdxR1I1SUFMTV94OVB2enV3V3g?oc=5",
+     "tarih": "2026-12-03"
+    },
+    {
      "baslik": "OYAKC Ve SUMAS Temettü Fiyat Düzeltmesi Belli Oldu",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU0VGR3hpRUpySWcwdjVLLVVVZEFNOFp5QWRpcDdveFNOUWFEenRrc3l4YjJ0MzItV2l0VHdjaUtjZWxrZlY2b0xOZTNvdTVSbURzS0ZYZnoyUm5PUk1JODZzLWlHR0F1blpjaVdkdTlaOVNsZVB5cllIZUpIQ1owVWg0eWpiZnFtbHNfUmEyUlg?oc=5",
@@ -1956,12 +1963,6 @@
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPTW5GSFZTSGNnVTh4ZGRXWDBobHZhOF9mejFVV2lhZUVuOUE4QU9XcGZMWDZJNlY4eUxjUjdZZHlPZDh5bkR5aFpidmN0cTBMcTdvUFp0TUpycXQ1ZDFwNmw5UlVTQmIzb3dhTG5zZVFQcmo3UUhsYWZ3Z3VJVGs3emJQTQ?oc=5",
      "tarih": "2026-12-06"
-    },
-    {
-     "baslik": "OYAK Çimento'dan 2,43 milyar TL'lik temettü kararı",
-     "kaynak": "hibya.com",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WNHI1NW1nNlU4VlZqcVBnSEpkWVZVcTBUUHh0T1dYc0RjUzNCV0N6UENYN2ZYR2pFNXZRWW5TaDZhRUJwQTNHQi1uUFJic3JoMTdQcE1CZHlTbnVSamFNZ05POFNCQjhyNjdxR1I1SUFMTV94OVB2enV3V3g?oc=5",
-     "tarih": "2026-12-03"
     }
    ],
    "yz": null
@@ -2040,10 +2041,22 @@
      "tarih": "2026-12-09"
     },
     {
+     "baslik": "Mavi 2026 yılı ilk dokuz aylık finansal sonuçlarını açıkladı",
+     "kaynak": "Ekonomist",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdU1ZdHZtcmFCLUdOcUl4dnRhTWZQbDhsN1dhME43d2VlbVhBc1l0NGNvVGY5ZzlxQ1ZVTXN0RklJanptd3dFQzdyN0pxY0NfLXJRaVNYaERlNnpxODZ5QXliN09DZlNLTVlsTUhWRGVTWWttUUljdmRiRHExYkZTeHh3bEFLZGpoSjlzek43azFqSzEtd2dzZV9QVG9CVUJ0cFNR?oc=5",
+     "tarih": "2026-12-10"
+    },
+    {
      "baslik": "Mavi Giyim (MAVI) 2026/9A Bilançosu: Kâr %39 Düştü",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41Q0ZOeUZ0TnhhdC1jNVg3YW9kWGE4QTQxZHZuSmlJR1ZYdUdqOEU2RVZtUGR5bnFMXzZjYzhBSERPVWF4SHhZTnREM2ZwS0thaWl4U1pPYnFmUnJPM1dVNktPY21xWUlzejBRblFBX0ZoeDZM?oc=5",
      "tarih": "2026-12-09"
+    },
+    {
+     "baslik": "Mavi Giyim 2026 3. Çeyrek Bilanço Analizi / Ziraat Yatırım – (10.12.2026)",
+     "kaynak": "Para & Borsa",
+     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVXVERXNBcUg4UGtJTVlfb2lPMm4xUnFOajZ4eHJuOGRlMUczUlhsSUVhcmU5VTBTcW9lVDRZa3NSTGZXWXNZZXBSbFl0ZlROd0ozQ2lhb2plcEl3bWpMS19FZVl2X3JVMHdlcm13V1hHS1pKRzRBcHBYSnE0ZHh0Q2xnTy0yVWNaQk1RMng2ODVyczIzVGhGT1hEUQ?oc=5",
+     "tarih": "2026-12-10"
     },
     {
      "baslik": "Mavi Giyim (MAVI) 2026 Beklentileri Ve Finansal Sonuçlar",
@@ -2052,10 +2065,10 @@
      "tarih": "2026-12-11"
     },
     {
-     "baslik": "MAVI: 3Ç 2026 Finansal Sonuçları Açıklandı",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uZkw5dWM3UjhQS29VTEZGbGtFMEpCN1Fxc0xGcGF1LWp4MnZOaGhGbDJ5VnpybEE4OHVKcEdfZE5zOXc4MnBMYVU4ZEVscnBDUC1nRVN2ZHc0Q2hMckZQXzY5ZGNGOFdMbjdvQ2Uyazk0X2NN?oc=5",
-     "tarih": "2026-12-09"
+     "baslik": "Mavi Giyim 2026 3. Çeyrek Bilanço Analizi / Gedik Yatırım – (10.12.2026)",
+     "kaynak": "Para & Borsa",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcWJIOU1WSHVlbE5aQnh2aWNHR2NKRlQ1dWs2OWN0aGpudVA1b1FkY1JtbkRVUl9VY1VTb1Zud1pNLTE4c3NESWJvQWtQYmI4ZWFGSExFZVo5REp3SThEMUZHWUxsUU1nMUI0NUVXZ3F6TDdBdnR3Q2ZKV1NyeUwxQU9FNldIT1VrRjFoenNybXJKb3FucUNCbzVR?oc=5",
+     "tarih": "2026-12-10"
     }
    ],
    "yz": null
