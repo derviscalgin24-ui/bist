@@ -1,9 +1,13 @@
-kullanilan: haber_motoru5.py analiz_motoru4.py
+kullanilan: haber_motoru5.py analiz_motoru5.py
   KAP TUPRS: CompanyNotFoundError: Company not found in KAP member list: 'TUPRS'
-  KAP BIMAS: CompanyNotFoundError: Company not found in KAP member list: 'BIMAS'
-  KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
   KAP ASELS: CompanyNotFoundError: Company not found in KAP member list: 'ASELS'
+  KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
+  KAP BIMAS: CompanyNotFoundError: Company not found in KAP member list: 'BIMAS'
 Tamam: 13 hisse, yz: 0
 haber cikis kodu: 0
-Tamam: 57 hisse, 0 veri alinamadi
-analiz cikis kodu: 0
+Traceback (most recent call last):
+  File "/home/runner/work/bist/bist/analiz_motoru5.py", line 577, in <module>
+    main()
+    ^^^^
+NameError: name 'main' is not defined. Did you mean: 'min'?
+analiz cikis kodu: 1
