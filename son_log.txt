@@ -1,4 +1,4 @@
-kullanilan: haber_motoru5.py analiz_motoru8.py
+kullanilan: haber_motoru6.py analiz_motoru9.py
   KAP TUPRS: CompanyNotFoundError: Company not found in KAP member list: 'TUPRS'
   KAP CIMSA: CompanyNotFoundError: Company not found in KAP member list: 'CIMSA'
   KAP art arda hata verdi (sunucu GitHub'dan baglantiyi kapatiyor olabilir): KAP bu calistirmada atlandi, haber basliklari kullaniliyor
