@@ -1,12 +1,25 @@
 {
- "guncelleme": "2026-12-12 15:42 UTC",
+ "guncelleme": "2026-12-12 15:52 UTC",
  "kaynaklar": "KAP erişilemedi, Google News başlıkları (başlıkla tespit edilen olaylar doğrulanmalı)",
  "yz_aktif": false,
  "hisseler": {
   "TUPRS": {
-   "kap_skoru": 0,
-   "kategoriler": [],
-   "olaylar": [],
+   "kap_skoru": 1,
+   "kategoriler": [
+    "temettu"
+   ],
+   "olaylar": [
+    {
+     "tarih": "2026-11-22",
+     "konu": "Tüpraş (TUPRS) 2027 Temettü Tahminleri Ve Verim Beklentisi",
+     "ozet": "",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWx3NlRiSkptUDA3dkllRG04dDhrQ2liX0psV0k2MVhKamdjSUg5ZmRXa1F6U25NSFlULU15Z1dpSV9FZXhDN1l2S2NBamJ5NjVjXzdXVzRXeVRYZS1YT2o0b0dDSmVVTmNvUEg4OUtWYTlMTXo0TnRNNUNNNC1Hcno4RWswSzkxX3lxREJOTUdzeDdW?oc=5",
+     "kategoriler": [
+      "temettu"
+     ],
+     "kaynak": "haber başlığı"
+    }
+   ],
    "haberler": [
     {
      "baslik": "TUPRS Hisse Hedef Fiyatı: 9 Kurumdan Yeni Rapor (2026)",
@@ -45,16 +58,16 @@
      "tarih": "2026-12-10"
     },
     {
-     "baslik": "Tüpraş 3. Çeyrek Bilanço Analizi: TUPRS Beklentileri Aştı",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWdkVVMyYTVEZUpJVmlpaXpjWTFDWkxIbEJwVE5idWE4VlNxZ296QlZjdWZteHl2RlJjYzFHOHNFOVJfV0Uta21ZRWJNR1hJLVZvY0ctSV9uUnF4X0UtaS1SVGNraERzWDh6Ti1NSllKalZWX2FmdE9PV1I0c0Q3UE9RUXdkN1VkelNQZlhR?oc=5",
-     "tarih": "2026-11-18"
-    },
-    {
      "baslik": "TUPRS Hisselerinde Yüklü Kurumsal Alımlar",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXkwMGxsS3lod2c1ZnhiZWxPZFpoRVJyajlXQXVCejZTMUhkczRsUlpVbmJJUmhsME1JYUxwbFJKcDVwbzRwaHR0WERuNkx4UWRWY2RDSnJYNXJUbXlGVFd2c2phVHRfenRNbHppbU1Mb01ZVGhHT3F3X25kSVItcVBaMDZSNXE0YjZN?oc=5",
      "tarih": "2026-11-29"
+    },
+    {
+     "baslik": "Tüpraş (TUPRS) 2027 Temettü Tahminleri Ve Verim Beklentisi",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVWx3NlRiSkptUDA3dkllRG04dDhrQ2liX0psV0k2MVhKamdjSUg5ZmRXa1F6U25NSFlULU15Z1dpSV9FZXhDN1l2S2NBamJ5NjVjXzdXVzRXeVRYZS1YT2o0b0dDSmVVTmNvUEg4OUtWYTlMTXo0TnRNNUNNNC1Hcno4RWswSzkxX3lxREJOTUdzeDdW?oc=5",
+     "tarih": "2026-11-22"
     }
    ],
    "yz": null
@@ -63,38 +76,7 @@
    "kap_skoru": 0,
    "kategoriler": [],
    "olaylar": [],
-   "haberler": [
-    {
-     "baslik": "TAV HAVALIMANLARI - KAP Haberleri - 2026-11-13 tarihli",
-     "kaynak": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWUHFaSEYxSDdYamhUeHAweFF6RVFyWHVwQnRNRGY3RW9HRC10ZVBmNktxVVdEMzdrd3haeUhYNzRDR21vQ19uaUxwQzZHUnk2UXRqb2Y5R3VaOXhQYnplTUFaNk1LdEZpVEpueXRMMkZNRlhpUkIwMzJZTm5SakU?oc=5",
-     "tarih": "2026-11-13"
-    },
-    {
-     "baslik": "TAV HAVALIMANLARI - KAP Haberleri - 2026-11-13 tarihli",
-     "kaynak": "Bloomberght",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5YVHpFamNtRWhubmNuRWo3TUVDaEs3WTlKQkRvb2x1cnFUWmJGeDZwb2pESkZqdjdDZDc5bzhReFp2Q2xrRV9SbTN5VHE2SzFFazdNT2FaNGtJVTdFaGdwSGZkVWxzUkpZMkZZN2lIVHo1bzZUTVZXR2UyYXlYVk0?oc=5",
-     "tarih": "2026-11-13"
-    },
-    {
-     "baslik": "THYAO, PGSUS ve TAVHL için hedef fiyatlar! %51'i aşan...",
-     "kaynak": "Hisse.net",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzNkUnV2dExxUjBGRDI1YXpIZnVLeG14OVFXVERGbVlLRDAzNjZQQ2hqZzZIcGFXQ2RYWXVtY1BOd29WYndTU09uNGJvM3Z0NndSNFAwQUF0OEFxTUpVZnRQZkkybmRXQkk0Y2V6NnFGbGFTaXBEd0dYS1h1M3lyVHAzR2F2RHZoTmtqOVlPenhlSDRVWHBfdlUyMjdyaWIzSGhTM2gzZ9IBrAFBVV95cUxQdVJMWVdOU3dHUG5BSGViY25RSTRySkpEUHBOSU00QTR0ZzliVFEzaDZ6eHVmSTNxOG1EM0RvYXp2OU9tcW9oanN1R25oYUpTbjRWWnlnY2o5U1lrQkxpNUlSVVZib1NtTGh0enZPUHRMMkUyZVJjLXNTSks0U1ZpNmJvaDJMQVhuXzgteU5nYUFTRThDMnl6d3FKQW5qTUtRMk54X1lCZ2RLd2Yx?oc=5",
-     "tarih": "2026-12-09"
-    },
-    {
-     "baslik": "Vakıf Yatırım, THYAO, PGSUS ve TAVHL için hedef fiyat açıkladı",
-     "kaynak": "Borsatek",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbjFiYXByTERfUGkxM2tGM2w2cng5OUtxVE1wVEtKRXF2QmF2TU1TR2tpMnZrQnd6YVlyN3M4R0c2N19mTlB3VzJ4TzBQVndHZWhaMW9sX0g0TWxlWHFkT3hNcFFna1R2dW1yT0h5LVl3SGpYdGdySUtDSXdqaGpYaU13?oc=5",
-     "tarih": "2026-12-10"
-    },
-    {
-     "baslik": "TAV Havalimanları hissesinde kısa vadeli tahmin!",
-     "kaynak": "Borsamatik",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQenZialZBXzAwT3dYSWdJbi01aTZUT19vdDJNUUZfQ0M2WERkVzZzWGtxaHRtMFB1dGhCb3hkTVRIZS1jdzh3VE9iWkhBQUdkY2lDcnJ4cy1Dd0NqZ2tsUUZGMDdfQ2Q4U1pCeWF1NGN2Q3lGa3c4NWVzbzEzT1VqdldZMWpNVEJYMnBKV1lOdlg0M3c1?oc=5",
-     "tarih": "2026-12-03"
-    }
-   ],
+   "haberler": [],
    "yz": null
   },
   "ALARK": {
@@ -168,12 +150,6 @@
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY1h0aVV1cXpPT2RBMXRwMEZXeHJzVXRmeEp3cldaQmY2UnA4V28yd2JYQm44M3lfSnp6RkVZdC1oa3ZvWElDTldGZ1pRS3pwbktFeW9BZnNacUowRUpHRzMxVHZjalRPZ0k0czhRVEtwTldzcG9yQkJtNVBnRE9GbFBraFhSSVVp?oc=5",
      "tarih": "2026-12-10"
-    },
-    {
-     "baslik": "ALARK 2026/3Ç Bilanço Analizi Ve İş Yatırım Yorumu",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSWRWYWZaMzJERHBGSGdud3FhRm5MeUFQWlNSU1ZqOElwUXQ4U1lqUUw1eW1qckVqQ0ViWmd2RVk3V0RpeVRTTHowUDJ1a0ExUWJycUZaTWlQV0RYYTZBQ3RDQUhuT3laeS02V0U1TDB0eExLSWMydUxUNTRYdkFwT2dDOWRsOGhvOWI1SlZIQWtna2hT?oc=5",
-     "tarih": "2026-12-07"
     },
     {
      "baslik": "Alarko Holding (ALARK) bağlı ortaklıkların sermaye artırımına katılma kararı aldı",
@@ -440,6 +416,12 @@
      "kaynak": "Rota Borsa",
      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0lJLUFCclhJY1BoQnhQVjA4aGhySTVCMGJQRHhCb3Roc2VLaVVCSFFjRnZyWlpHUHZyV1ZDZXlzei1GUk9Tb1VaUEYydzVUN2p0azU2NmF2NHpNczlJdGVhUXhMMEZvaHhCRVZWTVdWUE1IYjloUnEtQko2NWpvNHFNaHBuMTgxWFJ4V0tuaFNTVWRIdVFBdndhVTU4THVW?oc=5",
      "tarih": "2026-11-26"
+    },
+    {
+     "baslik": "TUPRS, ASELS, EREGL, ISCTR ve THYAO hisselerinde özel emirle işlem yapıldı",
+     "kaynak": "Rota Borsa",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUjVhVE56VW80RlpJZ3VWdHRudUI4STU4TjV6blI2X2U5Y1lRbzdsMW5HVlB3eFZXRnV3T3EyZ0tDVVVoY29vcFhPN1ZVY2V1VHlSaUctQVRnWThsUDlXYzNBTTQxYlNxY0ppYXpqRm9OZV9LU1FHZVVtZDVfYVBpdTFvODQ5SndlMU5ZaXprSlRXMVZNSlRFaWVn?oc=5",
+     "tarih": "2026-11-19"
     }
    ],
    "yz": null
@@ -718,16 +700,16 @@
      "tarih": "2026-12-08"
     },
     {
-     "baslik": "GUBRF Hisse Geri Alım Açıklaması - Güncel Detaylar",
-     "kaynak": "Finans Hattı",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnFSeTZ0WHE2UWJzcFotM1VOLXU5YU85QkJEeHoyajJIU0E3aFVkNndVZEdXRWltNnlkQmNTQ0s0RDlycEI3Z0NFeEJHRnN6dGZJM0MwT3ZfajJFLVZrcUZsbHpMYWlSZ2Z6M1ZLTG5QdjZQUnp3b0xfMng5eTk3UG5R?oc=5",
-     "tarih": "2026-11-20"
-    },
-    {
      "baslik": "Gübretaş’tan (GUBRF) 5.3 Milyon TL’lik Yeni Pay Geri Alımı",
      "kaynak": "Finans Hattı",
      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTExnRHd5cXFrVlV6aHE3TDBrbEN5VEVZWVM4S3BKbTVBZ052QTdRei1YTWRsSXFWUEY3MTZWUmVPWjhQYURNX1lqLVpxM0hQOHJLbEhzX3RyeFg2anY4OG1IV29LOVR2WWJTTkdhbl9kVDN1YThYYW45eHAtSGpVUnVfX1J6Zw?oc=5",
      "tarih": "2026-12-08"
+    },
+    {
+     "baslik": "GUBRF Hisse Geri Alım Açıklaması - Güncel Detaylar",
+     "kaynak": "Finans Hattı",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMnFSeTZ0WHE2UWJzcFotM1VOLXU5YU85QkJEeHoyajJIU0E3aFVkNndVZEdXRWltNnlkQmNTQ0s0RDlycEI3Z0NFeEJHRnN6dGZJM0MwT3ZfajJFLVZrcUZsbHpMYWlSZ2Z6M1ZLTG5QdjZQUnp3b0xfMng5eTk3UG5R?oc=5",
+     "tarih": "2026-11-20"
     },
     {
      "baslik": "Gübretaş’tan (GUBRF) geri alım açıklaması",
