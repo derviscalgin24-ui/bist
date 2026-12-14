@@ -1,0 +1,36 @@
+name: Hizli Fiyat
+on:
+  schedule:
+    - cron: "*/15 7-15 * * 1-5"   # borsa acikken ~15 dakikada bir (07:00-15:59 UTC = 10:00-18:59 Turkiye)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hizli-fiyat
+  cancel-in-progress: true
+jobs:
+  fiyat:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yfinance pandas
+      - name: Fiyatlari cek
+        run: python hizli_fiyat.py
+      - name: Kaydet
+        run: |
+          [ -f fiyat_hizli.json ] || { echo "dosya yok"; exit 0; }
+          git config user.name "fiyat-bot"
+          git config user.email "bot@users.noreply.github.com"
+          cp fiyat_hizli.json /tmp/
+          for i in 1 2 3 4; do
+            git fetch origin main && git reset --hard origin/main
+            cp /tmp/fiyat_hizli.json .
+            git add fiyat_hizli.json
+            git commit -m "hizli fiyat" || { echo "degisiklik yok"; break; }
+            git push origin HEAD:main && break
+            sleep 4
+          done
