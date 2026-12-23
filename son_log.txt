@@ -13,11 +13,11 @@ $TERA.IS: possibly delisted; no price data found  (period=5d)
 
 1 Failed download:
 ['TERA.IS']: possibly delisted; no price data found  (period=5d)
-$UMPAS.IS: possibly delisted; no price data found  (period=5d)
 $TRHOL.IS: possibly delisted; no price data found  (period=5d)
+$UMPAS.IS: possibly delisted; no price data found  (period=5d)
 
 2 Failed downloads:
-['UMPAS.IS', 'TRHOL.IS']: possibly delisted; no price data found  (period=5d)
+['TRHOL.IS', 'UMPAS.IS']: possibly delisted; no price data found  (period=5d)
 $DMLKTG.IS: No data found, symbol may be delisted
 $DMLKTG.IS: No data found, symbol may be delisted
 $DMLKTG.IS: No data found, symbol may be delisted
@@ -31,626 +31,626 @@ HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","desc
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 evren: 629 hisse, kaynak: mynet {'mynet': 633, 'fiyat.json': 577, 'bist.json': 577, 'hisseler.txt': 57}
-USDTRY: 51.48929977416992
+USDTRY: 51.48830032348633
 yfinance surum: 1.9.0
 gun ici veri alinan hisse: 625
 BEKLENEN SON GUN: 2026-12-23 | TATIL algilandi: False | gun ici tamamlanan: 0
 SON BAR DAGILIMI: {'2026-12-22': 4, '2026-12-23': 607}
-SINYAL MOTORU: Donchian 55/20 [('SuperTrend+EMA50', -0.29), ('EMA20/50+ADX', -0.38), ('MACD+EMA100', -0.25), ('Donchian 55/20', -0.27)]
+SINYAL MOTORU: Donchian 55/20 [('SuperTrend+EMA50', -0.3), ('EMA20/50+ADX', -0.38), ('MACD+EMA100', -0.25), ('Donchian 55/20', -0.27)]
 VERI TANISI: 27/611 hisse 'Veri yetersiz'; Yahoo info alinamayan: 3; onbellekten: 0
 analiz.json: yazildi | hisse: 611
 Tamam: 611 hisse, 18 veri alinamadi
 EK-HATA OZETI: hata yok
 TESHIS sembol|sinif|K/D/Z/R|kapsam|FK|PDDD|FDFAV|ROE|BO|CIRO|KAR|tuzaklar|veri_notu
-TESHIS TUPRS|Çok güçlü aday|90/100/76/73|1.00|5.34|1.29|2.73|0.24|9.77|0.66|3.35|belirsiz_deger|
-TESHIS DOHOL|Çok güçlü aday|84/100/63/69|1.00|6.06|0.46|0.98|0.08|38.68|0.06|10.89||
-TESHIS AKSGY|Güçlü aday|82/100/44/64|1.00|4.77|0.32|5.48|0.07|2.93|-0.00|0.34|dusen_trend,kar_sisme|
-TESHIS TATGD|Güçlü aday|70/100/51/49|1.00|5.81|0.39|5.39|0.07|44.21|-0.14|0.48||
-TESHIS ORGE|Güçlü aday|85/96/41/54|1.00|7.33|1.20|2.77|0.16|1.97|0.45|0.14|dusen_trend,belirsiz_deger|
-TESHIS NTGAZ|Güçlü aday|86/100/40/52|0.96|5.84|0.87|2.78|0.15|6.81|-0.02|-|dusen_trend|
-TESHIS TBORG|Güçlü aday|81/100/20/59|1.00|5.59|1.08|2.68|0.19|28.21|0.04|0.32|dusen_trend,belirsiz_deger|
-TESHIS PCILT|Kademeli alım bölgesi|77/68/60/39|1.00|6.44|1.33|3.61|0.21|1.30|-0.01|-0.01|spekulatif|
-TESHIS CLEBI|Kademeli alım bölgesi|80/50/75/50|1.00|8.50|3.36|6.64|0.40|113.53|0.36|0.12|belirsiz_deger|
-TESHIS ANSGR|Kademeli alım bölgesi|67/100/57/68|0.86|2.72|0.86|-|0.32|0.36|0.20|0.11|veri|
-TESHIS ISMEN|Kademeli alım bölgesi|59/82/56/58|0.86|3.37|0.98|-|0.29|90.74|0.20|0.04|veri|
-TESHIS THYAO|Takip et|71/100/66/76|0.90|3.47|0.39|-|0.11|88.78|0.19|-0.07|veri|
-TESHIS PLTUR|Takip et|82/100/44/43|0.96|5.19|0.30|3.48|0.06|27.38|0.46|-|spekulatif|
-TESHIS DOCO|Takip et|79/-/76/63|0.91|-|-|-|-|37.05|0.12|0.33|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
-TESHIS LKMNH|Takip et|80/88/30/49|1.00|1.97|0.47|7.18|0.24|55.80|0.05|19.01|dusen_trend,belirsiz_deger|
-TESHIS INDES|Takip et|72/100/38/49|1.00|5.68|0.62|1.17|0.11|73.31|0.37|0.45|dusen_trend,belirsiz_deger|
-TESHIS ULKER|Takip et|65/100/32/59|0.96|7.59|0.38|5.92|0.05|118.25|-0.12|-|dusen_trend|
-TESHIS ALBRK|Takip et|79/100/50/64|0.86|1.80|0.52|-|0.29|-|0.71|0.21|dusen_trend|
-TESHIS KIMMR|Takip et|75/93/26/37|1.00|3.16|0.41|10.85|0.13|43.45|-0.01|0.68|belirsiz_deger|
-TESHIS SRVGY|Takip et|80/100/33/52|0.96|1.69|0.14|7.87|0.09|2.41|-0.60|-|dusen_trend,kar_sisme,asiri_iskonto|
-TESHIS GOLTS|Takip et|70/100/28/58|1.00|5.43|0.29|11.80|0.05|19.57|0.20|0.09|dusen_trend,belirsiz_deger,veri|
-TESHIS ENTRA|Takip et|66/-/54/51|1.00|-|0.42|13.94|-0.03|26.95|0.34|5.19||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS VAKFN|Takip et|82/100/21/48|0.86|2.40|0.52|-|0.22|380.85|0.94|0.68||
-TESHIS TRGYO|Takip et|86/27/45/78|1.00|7.82|0.48|4.96|0.06|7.89|0.34|0.23|kar_sisme|
-TESHIS GARAN|Takip et|65/23/82/67|0.86|4.82|1.14|-|0.24|-|0.22|0.09||
-TESHIS TAVHL|Takip et|68/-/52/66|0.91|-|-|-|-|131.18|0.21|0.53|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
-TESHIS OZYSR|Takip et|58/-/72/52|0.94|51.97|1.78|28.10|-0.03|87.88|0.23|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir)
-TESHIS TSKB|Takip et|55/100/50/60|0.86|2.11|0.47|-|0.22|-|-0.02|-0.05|dusen_trend|
-TESHIS BIMAS|Takip et|77/0/64/80|1.00|14.46|2.10|13.81|0.14|30.84|0.05|0.53||
-TESHIS MACKO|Takip et|83/56/32/38|1.00|6.80|3.07|4.83|0.45|23.34|-0.14|0.20|belirsiz_deger|
-TESHIS VAKBN|Takip et|67/100/38/49|0.86|3.26|0.70|-|0.21|-|0.35|0.18|dusen_trend|
-TESHIS LOGO|Takip et|73/86/28/68|0.90|4.57|2.25|-|0.49|0.33|-0.01|0.00|belirsiz_deger,veri|
-TESHIS MPARK|Takip et|73/0/72/74|1.00|12.50|1.91|7.74|0.15|60.95|0.07|0.06||
-TESHIS VAKFA|Takip et|68/100/20/43|0.86|2.85|0.75|6.03|0.26|511.07|0.20|0.41||
-TESHIS YUNSA|Takip et|72/57/28/46|1.00|9.10|0.51|4.80|0.06|12.58|0.18|-0.65|veri|
-TESHIS CCOLA|Takip et|75/23/42/63|1.00|10.03|2.02|6.46|0.20|45.10|0.01|-0.16||
-TESHIS DEVA|Takip et|56/-/53/52|0.94|-|0.40|4.83|-0.01|16.70|0.06|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TUPRS|Çok güçlü aday|90/100/78/73|1.00|5.34|1.29|2.73|0.24|9.77|0.66|3.35|belirsiz_deger|
+TESHIS DOHOL|Çok güçlü aday|84/100/65/69|1.00|5.96|0.45|0.98|0.08|38.68|0.06|10.89||
+TESHIS AKSGY|Güçlü aday|82/100/50/65|1.00|4.80|0.32|5.48|0.07|2.93|-0.00|0.34|dusen_trend,kar_sisme|
+TESHIS TATGD|Güçlü aday|70/100/52/50|1.00|5.91|0.39|5.39|0.07|44.21|-0.14|0.48||
+TESHIS ORGE|Güçlü aday|86/95/41/55|1.00|7.28|1.19|2.77|0.16|1.97|0.45|0.14|dusen_trend,belirsiz_deger|
+TESHIS THYAO|Güçlü aday|71/100/76/76|0.90|3.48|0.39|-|0.11|88.78|0.19|-0.07|veri|
+TESHIS NTGAZ|Güçlü aday|86/100/39/52|0.96|5.80|0.86|2.78|0.15|6.81|-0.02|-|dusen_trend|
+TESHIS TBORG|Güçlü aday|81/100/22/59|1.00|5.58|1.07|2.68|0.19|28.21|0.04|0.32|dusen_trend,belirsiz_deger|
+TESHIS PCILT|Kademeli alım bölgesi|77/62/68/39|1.00|6.58|1.36|3.61|0.21|1.30|-0.01|-0.01|spekulatif|
+TESHIS CLEBI|Kademeli alım bölgesi|80/51/62/50|1.00|8.33|3.29|6.64|0.40|113.53|0.36|0.12|belirsiz_deger|
+TESHIS ISMEN|Kademeli alım bölgesi|59/84/58/59|0.86|3.32|0.97|-|0.29|90.74|0.20|0.04|veri|
+TESHIS PLTUR|Takip et|82/100/44/43|0.96|5.17|0.30|3.48|0.06|27.38|0.46|-|spekulatif|
+TESHIS LKMNH|Takip et|80/88/30/49|1.00|1.98|0.47|7.18|0.24|55.80|0.05|19.01|dusen_trend,belirsiz_deger|
+TESHIS INDES|Takip et|72/100/38/49|1.00|5.72|0.63|1.17|0.11|73.31|0.37|0.45|dusen_trend,belirsiz_deger|
+TESHIS ULKER|Takip et|65/100/34/59|0.96|7.56|0.38|5.92|0.05|118.25|-0.12|-|dusen_trend|
+TESHIS DOCO|Takip et|79/-/66/63|0.91|-|-|-|-|37.05|0.12|0.33|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS KIMMR|Takip et|75/95/25/37|1.00|3.15|0.41|10.85|0.13|43.45|-0.01|0.68|belirsiz_deger|
+TESHIS ENTRA|Takip et|66/-/60/51|1.00|-|0.42|13.94|-0.03|26.95|0.34|5.19||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SRVGY|Takip et|80/100/35/52|0.96|1.67|0.14|7.87|0.09|2.41|-0.60|-|dusen_trend,kar_sisme,asiri_iskonto|
+TESHIS ALBRK|Takip et|79/100/41/64|0.86|1.79|0.52|-|0.29|-|0.71|0.21|dusen_trend|
+TESHIS ANSGR|Takip et|67/100/49/68|0.86|2.71|0.86|-|0.32|0.36|0.20|0.11|veri|
+TESHIS GOLTS|Takip et|70/100/20/58|1.00|5.37|0.29|11.80|0.05|19.57|0.20|0.09|dusen_trend,belirsiz_deger,veri|
+TESHIS TRGYO|Takip et|86/28/44/78|1.00|7.68|0.47|4.96|0.06|7.89|0.34|0.23|kar_sisme|
+TESHIS ISFIN|Takip et|77/100/41/45|0.86|2.03|0.58|-|0.29|707.45|0.60|0.13|dusen_trend|
+TESHIS DEVA|Takip et|56/-/68/53|0.94|-|0.41|4.83|-0.01|16.70|0.06|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS GARAN|Takip et|65/24/83/67|0.86|4.76|1.13|-|0.24|-|0.22|0.09||
+TESHIS VAKFN|Takip et|82/100/12/48|0.86|2.34|0.51|-|0.22|380.85|0.94|0.68||
+TESHIS OZYSR|Takip et|58/-/72/52|0.94|52.90|1.81|28.10|-0.03|87.88|0.23|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir)
+TESHIS BIMAS|Takip et|77/0/66/80|1.00|14.32|2.08|13.81|0.14|30.84|0.05|0.53||
+TESHIS TSKB|Takip et|55/100/50/59|0.86|2.11|0.47|-|0.22|-|-0.02|-0.05|dusen_trend|
+TESHIS MACKO|Takip et|83/57/32/39|1.00|6.74|3.04|4.83|0.45|23.34|-0.14|0.20|belirsiz_deger|
+TESHIS VAKBN|Takip et|67/100/40/49|0.86|3.22|0.69|-|0.21|-|0.35|0.18|dusen_trend|
+TESHIS LOGO|Takip et|73/85/27/68|0.90|4.55|2.24|-|0.49|0.33|-0.01|0.00|belirsiz_deger,veri|
+TESHIS MPARK|Takip et|73/0/72/74|1.00|12.49|1.91|7.74|0.15|60.95|0.07|0.06||
+TESHIS VAKFA|Takip et|68/100/20/43|0.86|2.71|0.71|6.03|0.26|511.07|0.20|0.41||
+TESHIS TAVHL|Takip et|68/-/42/66|0.91|-|-|-|-|131.18|0.21|0.53|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS CCOLA|Takip et|75/22/43/63|1.00|10.03|2.02|6.46|0.20|45.10|0.01|-0.16||
 TESHIS BERA|Takip et|72/-/33/49|0.94|-|0.17|3.55|-0.00|2.51|0.16|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AKGRT|Takip et|62/100/28/53|0.86|2.64|0.66|-|0.25|2.37|0.51|0.06|veri|
-TESHIS ENERY|Takip et|76/0/76/58|1.00|24.58|2.12|21.29|0.09|3.39|0.30|0.26|asiri_pahali|
-TESHIS ISDMR|Takip et|84/0/62/57|1.00|10.59|0.88|9.48|0.08|22.45|0.16|1.03||
-TESHIS ASELS|Takip et|83/0/63/58|1.00|37.53|4.88|29.93|0.13|25.59|0.35|0.82|asiri_pahali|
-TESHIS CIMSA|Takip et|70/13/55/65|1.00|8.34|0.92|8.35|0.11|64.61|0.02|0.08||
-TESHIS EREGL|Takip et|81/0/56/67|1.00|22.33|0.61|10.39|0.03|46.86|0.35|2.39||
-TESHIS KNFRT|Takip et|68/-/58/36|0.94|-|1.36|11.01|-0.05|10.76|0.48|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TEZOL|Takip et|64/-/54/43|0.94|-|0.13|9.23|-0.04|3.28|-0.19|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS OYAKC|Takip et|71/2/45/72|1.00|12.37|0.99|5.48|0.08|2.18|-0.11|-0.32||
-TESHIS KRGYO|Takip et|63/-/71/33|0.88|-|1.19|27.47|-0.01|-|0.20|0.59|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DOAS|Takip et|58/71/21/66|0.96|8.46|0.29|9.86|0.03|42.75|-0.35|-|dusen_trend,veri|
-TESHIS TUKAS|Takip et|64/-/25/60|0.94|-|0.38|7.82|-0.06|37.24|0.01|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS EGPRO|Takip et|81/29/26/46|1.00|10.51|1.52|6.98|0.14|7.76|-0.01|0.90||
-TESHIS HUNER|Takip et|59/-/47/54|0.94|-|0.72|17.00|-0.02|69.52|0.20|-|dava|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BORSK|Takip et|58/-/48/42|0.94|-|0.53|6.70|-0.04|10.84|-0.15|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AHGAZ|Takip et|75/0/71/66|1.00|22.50|1.94|6.01|0.09|8.02|0.32|-0.17|asiri_pahali,belirsiz_deger|
-TESHIS KUTPO|Takip et|62/-/38/47|0.94|-|0.36|5.85|-0.01|2.13|-0.32|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MERKO|Takip et|64/-/70/37|0.87|-|0.38|34.07|-0.03|15.46|0.55|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AYGAZ|Takip et|78/0/56/67|1.00|6.17|0.56|12.18|0.09|3.82|0.14|2.27|veri|
-TESHIS FLAP|Takip et|56/-/70/39|0.94|-|1.10|-|-0.16|9.25|0.17|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS TMSN|Takip et|55/-/49/49|0.94|-|0.32|-|-0.34|50.77|1.10|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS GWIND|Takip et|64/27/44/55|1.00|4.22|0.48|10.37|0.11|16.59|-0.29|-0.17|kar_sisme|
-TESHIS ALCTL|Takip et|62/-/23/40|1.00|-|0.65|2.25|-0.02|3.01|0.12|4.36||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BNTAS|Takip et|88/12/55/49|0.96|19.36|0.60|0.75|0.17|2.32|-0.02|-|belirsiz_deger,veri|
-TESHIS AGESA|Takip et|81/0/65/59|0.86|4.61|2.46|1.06|0.53|1.90|0.39|0.73|belirsiz_deger|
-TESHIS ADGYO|Takip et|61/-/25/46|0.94|-|1.24|47.20|-0.06|0.70|0.07|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS EBEBK|Takip et|76/0/54/62|1.00|14.50|1.60|5.16|0.11|71.98|0.18|1.17|belirsiz_deger|
-TESHIS OFSYM|Takip et|73/0/51/38|1.00|14.31|0.99|4.92|0.07|75.20|0.04|0.25||
-TESHIS TURSG|Takip et|65/100/31/47|0.79|2.13|0.85|-|0.40|0.23|-0.05|-|dusen_trend,belirsiz_deger,veri|
-TESHIS ENJSA|Takip et|64/0/72/74|1.00|20.34|1.13|4.84|0.06|81.02|-0.04|2.95|asiri_pahali,belirsiz_deger|
-TESHIS METRO|Takip et|69/-/54/31|0.84|-|0.77|32.31|-0.04|-|-|11.59|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ENKAI|Takip et|71/0/40/78|0.90|13.85|1.00|-|0.07|1.80|-0.14|-0.76|veri|
-TESHIS ANHYT|Takip et|77/0/63/56|0.86|4.51|2.27|0.93|0.50|2.39|0.33|0.49|belirsiz_deger|
-TESHIS KFEIN|Takip et|67/71/38/44|0.86|-|0.62|6.43|0.00|1.26|-0.11|-|spekulatif,veri|
-TESHIS FMIZP|Takip et|92/0/22/46|1.00|15.35|3.26|12.67|0.21|1.41|0.38|0.82||
-TESHIS JANTS|Takip et|80/0/56/46|0.96|11.66|0.77|10.63|0.07|23.42|0.05|-|spekulatif|
-TESHIS MOPAS|Takip et|69/38/28/45|1.00|11.63|0.56|1.57|0.05|28.33|-0.07|-0.37|belirsiz_deger,spekulatif|
-TESHIS BRSAN|Takip et|80/0/63/48|1.00|26.52|2.03|12.28|0.08|34.70|0.38|1.26|asiri_pahali,spekulatif|
-TESHIS FONET|Takip et|83/0/32/42|1.00|9.79|1.35|9.34|0.14|2.53|0.20|0.11|spekulatif|
-TESHIS SOHOE|Takip et|59/-/63/41|0.85|-|-|3.66|-0.00|70.93|0.25|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD
-TESHIS FROTO|Takip et|63/0/38/60|1.00|7.13|1.09|9.09|0.15|109.36|-0.05|-0.23||
-TESHIS MHRGY|Takip et|83/0/60/41|0.96|11.78|0.42|16.59|0.04|0.00|0.26|-|kar_sisme|
-TESHIS IHEVA|Takip et|58/-/31/42|0.94|-|0.22|5.97|-0.04|29.06|-0.13|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DZGYO|Takip et|84/0/65/50|0.86|20.31|0.41|-|0.02|0.34|1.35|-|kar_sisme,veri|
-TESHIS BAKAB|Takip et|70/-/20/35|0.94|-|0.47|4.25|-0.00|28.22|0.07|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TEZOL|Takip et|64/-/59/44|0.94|-|0.13|9.23|-0.04|3.28|-0.19|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ENERY|Takip et|76/0/77/58|1.00|24.75|2.13|21.29|0.09|3.39|0.30|0.26|asiri_pahali|
+TESHIS YUNSA|Takip et|72/44/41/46|1.00|9.21|0.52|4.80|0.06|12.58|0.18|-0.65|veri|
+TESHIS ISDMR|Takip et|84/0/63/57|1.00|10.53|0.88|9.48|0.08|22.45|0.16|1.03||
+TESHIS ASELS|Takip et|83/0/63/58|1.00|37.61|4.89|29.93|0.13|25.59|0.35|0.82|asiri_pahali|
+TESHIS EREGL|Takip et|81/0/57/67|1.00|22.29|0.61|10.39|0.03|46.86|0.35|2.39||
+TESHIS OYAKC|Takip et|71/4/44/72|1.00|11.99|0.96|5.48|0.08|2.18|-0.11|-0.32||
+TESHIS AKGRT|Takip et|62/100/21/54|0.86|2.61|0.65|-|0.25|2.37|0.51|0.06|veri|
+TESHIS KNFRT|Takip et|68/-/55/36|0.94|-|1.44|11.01|-0.05|10.76|0.48|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KRGYO|Takip et|63/-/71/33|0.88|-|1.20|27.47|-0.01|-|0.20|0.59|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS EGPRO|Takip et|81/23/38/47|1.00|10.65|1.54|6.98|0.14|7.76|-0.01|0.90||
+TESHIS ADGYO|Takip et|62/-/41/46|0.94|-|1.31|47.20|-0.06|0.70|0.07|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TUKAS|Takip et|64/-/24/60|0.94|-|0.37|7.82|-0.06|37.24|0.01|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BORSK|Takip et|58/-/48/43|0.94|-|0.53|6.70|-0.04|10.84|-0.15|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS AHGAZ|Takip et|75/0/72/66|1.00|22.59|1.95|6.01|0.09|8.02|0.32|-0.17|asiri_pahali,belirsiz_deger|
+TESHIS CIMSA|Takip et|70/13/45/65|1.00|8.07|0.89|8.35|0.11|64.61|0.02|0.08||
+TESHIS HUNER|Takip et|59/-/45/54|0.94|-|0.71|17.00|-0.02|69.52|0.20|-|dava|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MERKO|Takip et|64/-/70/38|0.87|-|0.39|34.07|-0.03|15.46|0.55|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS AYGAZ|Takip et|78/0/58/67|1.00|6.22|0.56|12.18|0.09|3.82|0.14|2.27|veri|
+TESHIS TURSG|Takip et|65/100/32/47|0.79|2.11|0.84|-|0.40|35.28|-0.05|-|dusen_trend,veri|
+TESHIS GWIND|Takip et|64/29/43/55|1.00|4.20|0.48|10.37|0.11|16.59|-0.29|-0.17|kar_sisme|
+TESHIS ALCTL|Takip et|62/-/24/40|1.00|-|0.65|2.25|-0.02|3.01|0.12|4.36||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BNTAS|Takip et|88/14/55/49|0.96|19.24|0.60|0.75|0.17|2.32|-0.02|-|belirsiz_deger,veri|
+TESHIS AGESA|Takip et|81/0/67/59|0.86|4.62|2.46|1.06|0.53|1.90|0.39|0.73|belirsiz_deger|
+TESHIS ENKAI|Takip et|71/0/50/78|0.90|13.99|1.01|-|0.07|1.80|-0.14|-0.76|veri|
+TESHIS METRO|Takip et|69/-/60/32|0.84|-|0.80|32.31|-0.04|-|-|11.59|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS FLAP|Takip et|56/-/61/39|0.94|-|1.01|-|-0.16|9.25|0.17|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KFEIN|Takip et|67/75/38/44|0.86|-|0.60|6.43|0.00|1.26|-0.11|-|spekulatif,veri|
+TESHIS BRSAN|Takip et|80/0/72/48|1.00|26.12|2.00|12.28|0.08|34.70|0.38|1.26|asiri_pahali,spekulatif|
+TESHIS KUTPO|Takip et|62/-/20/48|0.94|-|0.36|5.85|-0.01|2.13|-0.32|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS FMIZP|Takip et|92/0/23/46|1.00|15.23|3.24|12.67|0.21|1.41|0.38|0.82||
+TESHIS OFSYM|Takip et|73/0/44/38|1.00|14.24|0.98|4.92|0.07|75.20|0.04|0.25||
+TESHIS EBEBK|Takip et|76/0/44/62|1.00|14.44|1.59|5.16|0.11|71.98|0.18|1.17|belirsiz_deger|
+TESHIS ANHYT|Takip et|77/4/53/57|0.86|4.39|2.21|0.93|0.50|2.39|0.33|0.49|belirsiz_deger|
+TESHIS ENJSA|Takip et|64/0/62/74|1.00|20.17|1.12|4.84|0.06|81.02|-0.04|2.95|asiri_pahali,belirsiz_deger|
+TESHIS MHRGY|Takip et|83/0/64/41|0.96|12.66|0.45|16.59|0.04|0.00|0.26|-|kar_sisme|
+TESHIS SOHOE|Takip et|59/-/66/41|0.85|-|-|3.66|-0.00|70.93|0.25|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD
+TESHIS FONET|Takip et|83/0/33/43|1.00|9.90|1.37|9.34|0.14|2.53|0.20|0.11|spekulatif|
+TESHIS DZGYO|Takip et|84/0/67/50|0.86|20.36|0.41|-|0.02|0.34|1.35|-|kar_sisme,veri|
+TESHIS IHEVA|Takip et|58/-/30/42|0.94|-|0.21|5.97|-0.04|29.06|-0.13|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS FROTO|Takip et|63/0/29/60|1.00|7.12|1.09|9.09|0.15|109.36|-0.05|-0.23||
 TESHIS IHLAS|Takip et|60/-/20/45|0.94|-|0.67|-|-1.20|28.38|0.28|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ALTNY|Takip et|78/0/46/53|1.00|37.47|1.82|21.03|0.05|50.70|0.92|7.11|asiri_pahali,spekulatif|
-TESHIS BTCIM|Takip et|57/-/20/47|0.94|-|0.35|17.21|-0.02|16.55|-0.04|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS NUHCM|Takip et|73/0/36/50|1.00|32.37|0.90|5.47|0.03|3.04|-0.02|0.75|belirsiz_deger|
-TESHIS AKSA|Takip et|62/0/24/69|1.00|9.76|0.96|10.67|0.10|75.05|0.11|-0.88||
-TESHIS BASGZ|Takip et|72/0/61/60|0.96|19.04|0.60|2.93|0.08|6.04|0.04|-|belirsiz_deger,veri|
+TESHIS BASGZ|Takip et|72/0/65/60|0.96|15.87|0.61|2.93|0.08|6.04|0.04|-|belirsiz_deger,veri|
+TESHIS ALTNY|Takip et|78/0/46/53|1.00|37.33|1.82|21.03|0.05|50.70|0.92|7.11|asiri_pahali,spekulatif|
+TESHIS NUHCM|Takip et|73/0/36/50|1.00|32.35|0.90|5.47|0.03|3.04|-0.02|0.75|belirsiz_deger|
+TESHIS BTCIM|Takip et|57/-/20/47|0.94|-|0.36|17.21|-0.02|16.55|-0.04|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS AKSA|Takip et|62/0/24/69|1.00|9.62|0.94|10.67|0.10|75.05|0.11|-0.88||
+TESHIS AKSEN|Takip et|64/0/41/48|1.00|18.71|1.01|12.45|0.05|96.14|0.16|0.28||
 TESHIS IZENR|Takip et|62/-/20/38|0.94|-|0.38|51.36|-0.03|5.52|-0.26|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ARTMS|Takip et|74/0/52/36|1.00|20.79|0.70|15.53|0.03|25.45|0.32|-0.51|spekulatif|
-TESHIS AKSEN|Takip et|64/0/39/48|1.00|18.90|1.02|12.45|0.05|96.14|0.16|0.28||
-TESHIS KONYA|Takip et|77/0/38/51|1.00|45.01|2.17|11.65|0.06|7.83|0.07|-0.23|asiri_pahali,veri|
-TESHIS TARKM|Takip et|66/0/53/44|0.96|71.59|1.65|19.04|0.02|36.09|0.08|-|asiri_pahali|
-TESHIS SAYAS|Takip et|88/0/24/39|1.00|13.76|1.70|4.71|0.12|17.61|0.34|0.55|belirsiz_deger,spekulatif|
-TESHIS BRISA|Takip et|66/0/27/54|1.00|34.45|0.67|3.45|0.02|58.85|-0.02|0.41|belirsiz_deger|
-TESHIS BFREN|Takip et|79/0/22/53|1.00|50.44|11.83|45.94|0.23|4.83|-0.04|-0.27|asiri_pahali,belirsiz_deger|
-TESHIS SAFKR|Takip et|80/0/22/38|1.00|18.60|1.53|5.85|0.08|3.02|0.83|-0.41|spekulatif|
-TESHIS KRPLS|Takip et|74/0/66/40|0.86|-|1.86|5.49|0.01|18.50|-0.05|-|belirsiz_deger,spekulatif,veri|
-TESHIS AVPGY|Takip et|62/0/28/60|0.92|11.40|0.37|20.27|0.03|-|-0.60|-0.46||
-TESHIS EGEEN|Takip et|80/0/20/51|1.00|30.17|1.20|20.23|0.01|16.25|0.49|17.87|asiri_pahali,spekulatif,veri|
-TESHIS OZGYO|Takip et|72/12/21/36|0.96|25.05|0.19|9.26|0.01|0.08|0.20|-|kar_sisme,belirsiz_deger|
-TESHIS YGGYO|Takip et|72/0/22/44|0.92|6.64|1.20|13.01|0.18|-|-0.11|-0.69|kar_sisme|
-TESHIS TSGYO|Takip et|70/0/39/47|0.96|26.47|0.33|44.20|0.01|2.08|0.05|-|kar_sisme,asiri_pahali,belirsiz_deger|
-TESHIS GLCVY|Takip et|56/0/28/35|0.86|18.21|0.96|2.76|0.31|165.05|0.21|-0.57|veri|
-TESHIS ACSEL|Takip et|70/0/22/41|0.96|42.17|1.08|6.33|0.03|16.22|-0.07|-|belirsiz_deger,spekulatif|
-TESHIS MRSHL|Takip et|64/0/28/37|0.86|-|8.21|14.47|0.05|81.69|0.22|-|asiri_pahali,belirsiz_deger,spekulatif,veri|
+TESHIS JANTS|Takip et|80/0/46/47|0.96|11.27|0.75|10.63|0.07|23.42|0.05|-|spekulatif|
+TESHIS BAKAB|Takip et|70/-/12/35|0.94|-|0.45|4.25|-0.00|28.22|0.07|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ARTMS|Takip et|74/0/62/36|1.00|21.70|0.73|15.53|0.03|25.45|0.32|-0.51|asiri_pahali,spekulatif|
+TESHIS KONYA|Takip et|77/0/38/52|1.00|46.44|2.17|11.65|0.06|7.83|0.07|-0.23|asiri_pahali,veri|
+TESHIS SAFKR|Takip et|80/0/33/38|1.00|18.77|1.55|5.85|0.08|3.02|0.83|-0.41|spekulatif|
+TESHIS TARKM|Takip et|66/0/54/44|0.96|71.07|1.64|19.04|0.02|36.09|0.08|-|asiri_pahali|
+TESHIS SAYAS|Takip et|88/0/25/40|1.00|13.61|1.68|4.71|0.12|17.61|0.34|0.55|belirsiz_deger,spekulatif|
+TESHIS BRISA|Takip et|66/0/26/54|1.00|34.05|0.66|3.45|0.02|58.85|-0.02|0.41|belirsiz_deger|
+TESHIS BFREN|Takip et|79/0/21/54|1.00|49.45|11.60|45.94|0.23|4.83|-0.04|-0.27|asiri_pahali,belirsiz_deger|
+TESHIS KRPLS|Takip et|74/0/68/40|0.86|-|1.88|5.49|0.01|18.50|-0.05|-|belirsiz_deger,spekulatif,veri|
+TESHIS AVPGY|Takip et|62/0/27/60|0.92|11.29|0.37|20.27|0.03|-|-0.60|-0.46||
+TESHIS EGEEN|Takip et|80/0/20/51|1.00|29.70|1.18|20.23|0.01|16.25|0.49|17.87|asiri_pahali,spekulatif,veri|
+TESHIS OZGYO|Takip et|72/12/20/37|0.96|25.05|0.19|9.26|0.01|0.08|0.20|-|kar_sisme,belirsiz_deger|
+TESHIS YGGYO|Takip et|72/0/24/43|0.92|6.47|1.17|13.01|0.18|-|-0.11|-0.69|kar_sisme|
+TESHIS TSGYO|Takip et|70/0/36/47|0.96|25.27|0.32|44.20|0.01|2.08|0.05|-|kar_sisme,asiri_pahali,belirsiz_deger|
+TESHIS ACSEL|Takip et|70/0/24/41|0.96|42.51|1.09|6.33|0.03|16.22|-0.07|-|belirsiz_deger,spekulatif|
+TESHIS GLCVY|Takip et|56/0/28/35|0.86|18.17|0.96|2.76|0.31|165.05|0.21|-0.57|veri|
+TESHIS MRSHL|Takip et|64/0/20/38|0.86|-|8.19|14.47|0.05|81.69|0.22|-|asiri_pahali,belirsiz_deger,spekulatif,veri|
 TESHIS SAHOL|Bekle|54/99/53/71|0.86|6.57|0.35|-|0.05|-|-0.14|3.84|dusen_bicak|
-TESHIS TTRAK|Bekle|53/-/70/64|0.94|-|1.73|21.69|-0.06|65.86|-0.20|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS CWENE|Bekle|49/86/40/45|1.00|7.88|0.64|8.10|0.08|41.03|-0.13|-0.99|nakit_kalitesi,deger_tuzagi,manipulasyon|
-TESHIS ISCTR|Bekle|50/66/77/61|0.86|4.72|0.66|-|0.14|-|0.26|-0.27||
-TESHIS DAPGM|Bekle|52/100/20/40|0.96|43.94|0.30|1.63|0.01|14.10|-0.67|-|nakit_kalitesi,deger_tuzagi,belirsiz_deger,manipulasyon|
-TESHIS HRKET|Bekle|48/-/65/41|1.00|-|1.41|11.58|-0.16|88.96|0.27|-0.22|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS PGSUS|Bekle|54/-/55/52|1.00|-|0.64|23.16|-0.01|214.68|0.38|0.04|borc_uyari|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS RTALB|Bekle|49/-/62/45|0.94|-|0.53|75.05|-0.09|0.68|0.27|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KLYPV|Bekle|54/-/53/57|0.94|-|1.09|30.36|-0.07|92.01|0.75|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BANVT|Bekle|37/-/74/56|0.94|-|0.98|-|-0.24|30.94|-0.06|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ATAKP|Bekle|54/-/41/45|1.00|-|0.59|11.49|-0.06|3.45|0.08|0.66|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS YYLGD|Bekle|49/100/31/44|0.86|2.52|0.32|11.67|0.13|91.15|-0.30|-|nakit_kalitesi|
-TESHIS ATAGY|Bekle|52/-/65/41|0.94|-|0.36|-|-0.04|0.74|0.02|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BAHKM|Bekle|51/-/62/45|0.94|-|7.03|-|-0.19|6.84|-0.42|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS POLHO|Bekle|44/-/60/50|0.94|-|1.05|42.36|-0.18|3.75|-0.25|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AKBNK|Bekle|54/41/54/60|0.86|4.72|0.92|-|0.20|-|0.20|-0.18|dusen_bicak|
-TESHIS RUZYE|Bekle|50/-/56/41|0.94|-|0.86|-|-0.12|1.73|-0.82|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS HKTM|Bekle|51/-/55/38|0.94|-|1.24|-|-0.19|30.26|0.07|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BLUME|Bekle|45/-/40/48|1.00|-|8.91|72.74|-0.14|9.28|0.78|-0.94|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS HATSN|Bekle|45/-/55/42|0.94|-|0.74|-|-0.15|12.23|-0.48|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS OBAMS|Bekle|45/-/38/48|0.94|-|0.65|13.98|-0.13|0.20|-0.06|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TKFEN|Bekle|51/-/34/45|0.94|-|1.62|19.69|-0.07|44.09|-0.20|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS HURGZ|Bekle|44/-/63/33|0.94|-|1.29|-|-0.69|1.84|-0.17|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MAGEN|Bekle|48/-/39/42|0.94|-|0.37|29.23|-0.10|73.07|0.01|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TTRAK|Bekle|53/-/70/64|0.94|-|1.74|21.69|-0.06|65.86|-0.20|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS CWENE|Bekle|49/86/41/45|1.00|7.85|0.64|8.10|0.08|41.03|-0.13|-0.99|nakit_kalitesi,deger_tuzagi,manipulasyon|
+TESHIS ISCTR|Bekle|50/64/80/60|0.86|4.76|0.67|-|0.14|-|0.26|-0.27||
+TESHIS DAPGM|Bekle|52/100/20/41|0.96|44.15|0.30|1.63|0.01|14.10|-0.67|-|nakit_kalitesi,deger_tuzagi,belirsiz_deger,manipulasyon|
+TESHIS PGSUS|Bekle|54/-/56/52|1.00|-|0.64|23.16|-0.01|214.68|0.38|0.04|borc_uyari|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS RTALB|Bekle|50/-/62/45|0.94|-|0.55|75.05|-0.09|0.68|0.27|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ATAGY|Bekle|53/-/70/41|0.94|-|0.35|-|-0.04|0.74|0.02|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KLYPV|Bekle|54/-/53/57|0.94|-|1.10|30.36|-0.07|92.01|0.75|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ATAKP|Bekle|54/-/40/46|1.00|-|0.59|11.49|-0.06|3.45|0.08|0.66|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS YYLGD|Bekle|49/100/30/44|0.86|2.50|0.32|11.67|0.13|91.15|-0.30|-|nakit_kalitesi|
+TESHIS BAHKM|Bekle|51/-/66/45|0.94|-|7.32|-|-0.19|6.84|-0.42|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS POLHO|Bekle|44/-/70/49|0.94|-|1.17|42.36|-0.18|3.75|-0.25|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HRKET|Bekle|48/-/50/41|1.00|-|1.30|11.58|-0.16|88.96|0.27|-0.22|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BANVT|Bekle|37/-/65/56|0.94|-|0.93|-|-0.24|30.94|-0.06|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AKBNK|Bekle|54/41/54/60|0.86|4.68|0.91|-|0.20|-|0.20|-0.18|dusen_bicak|
+TESHIS DURDO|Bekle|50/-/52/39|0.94|-|1.18|13.58|-0.12|62.49|-0.15|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS RUZYE|Bekle|50/-/57/41|0.94|-|0.83|-|-0.12|1.73|-0.82|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BLUME|Bekle|45/-/44/48|1.00|-|9.10|72.74|-0.14|9.28|0.78|-0.94|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BRLSM|Bekle|54/-/49/30|0.94|-|1.12|16.81|-0.31|112.87|0.38|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TMSN|Bekle|55/-/38/49|0.94|-|0.32|-|-0.34|50.77|0.62|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS PENGD|Bekle|43/-/60/42|1.00|-|0.19|-|-0.03|24.78|-0.28|-0.88|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS HATSN|Bekle|45/-/55/42|0.94|-|0.75|-|-0.15|12.23|-0.48|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS OBAMS|Bekle|45/-/38/48|0.94|-|0.64|13.98|-0.13|0.20|-0.06|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MAGEN|Bekle|48/-/40/42|0.94|-|0.39|29.23|-0.10|73.07|0.01|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SASA|Bekle|42/-/53/46|0.94|-|0.30|15.74|-0.11|66.49|0.34|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MIATK|Bekle|41/-/44/45|0.94|-|2.22|25.93|-0.06|22.50|-0.36|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS SOKE|Bekle|52/-/38/38|0.94|-|0.49|6.74|-0.04|15.26|0.21|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS PENGD|Bekle|43/-/55/42|1.00|-|0.18|-|-0.03|24.78|-0.28|-0.88|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS TKFEN|Bekle|51/-/32/45|0.94|-|1.57|19.69|-0.07|44.09|-0.20|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ECILC|Bekle|52/-/33/52|0.94|-|0.39|-|-0.04|6.59|-0.18|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS DYOBY|Bekle|51/-/38/38|0.94|-|0.24|10.12|-0.07|66.41|-0.21|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ALCAR|Bekle|44/-/53/42|0.94|-|3.90|-|-0.44|113.13|-0.23|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BEYAZ|Bekle|45/-/55/38|0.94|-|0.90|5.86|-0.19|40.21|-0.34|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SASA|Bekle|42/-/51/46|0.94|-|0.30|15.74|-0.11|66.49|0.34|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MIATK|Bekle|41/-/42/45|0.94|-|2.19|25.93|-0.06|22.50|-0.36|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS VERUS|Bekle|52/-/38/35|1.00|-|5.44|-|-0.18|1.45|-0.08|-0.76|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SDTTR|Bekle|51/-/52/43|0.94|-|2.16|-|-0.10|30.12|-0.49|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS NATEN|Bekle|45/-/38/43|0.94|-|0.23|75.78|-0.13|55.33|-0.02|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KONKA|Bekle|50/-/32/40|0.94|-|0.25|9.29|-0.06|0.70|0.17|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ONRYT|Bekle|46/-/38/39|0.94|-|0.53|12.55|-0.03|12.91|-0.21|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BSOKE|Bekle|51/-/30/45|0.94|-|0.54|15.64|-0.01|25.62|0.35|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SDTTR|Bekle|51/-/53/43|0.94|-|2.15|-|-0.10|30.12|-0.49|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS VERUS|Bekle|52/-/36/35|1.00|-|5.37|-|-0.18|1.45|-0.08|-0.76|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ALCAR|Bekle|44/-/51/42|0.94|-|3.98|-|-0.44|113.13|-0.23|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS HURGZ|Bekle|44/-/57/35|0.94|-|1.18|-|-0.69|1.84|-0.17|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BIENY|Bekle|50/-/42/41|0.94|-|0.31|5.08|-0.06|52.67|-0.16|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS ALGYO|Bekle|52/-/30/39|1.00|-|0.23|64.13|-0.09|40.43|0.04|-0.62|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BIENY|Bekle|50/-/40/41|0.94|-|0.31|5.08|-0.06|52.67|-0.16|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DURDO|Bekle|50/-/34/39|0.94|-|1.10|13.58|-0.12|62.49|-0.15|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS YKBNK|Bekle|46/24/54/57|0.86|5.32|0.91|-|0.17|-|0.11|-0.29|dusen_bicak,veri|
-TESHIS NTHOL|Bekle|43/-/20/59|0.94|-|0.13|4.77|-0.01|12.23|-0.11|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS PNSUT|Bekle|48/-/41/41|0.94|-|0.21|14.74|-0.05|55.72|-0.11|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS LXGYO|Bekle|47/-/82/33|0.80|-|0.87|-|-0.01|15.07|-0.63|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ODAS|Bekle|44/-/33/53|0.94|-|0.27|-|-0.09|4.32|-0.09|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ECILC|Bekle|52/-/23/52|0.94|-|0.38|-|-0.04|6.59|-0.18|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EKSUN|Bekle|53/-/28/36|0.94|-|0.73|10.78|-0.04|85.18|-0.12|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BSOKE|Bekle|51/-/20/45|0.94|-|0.54|15.64|-0.01|25.62|0.35|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HKTM|Bekle|52/-/42/39|0.94|-|1.23|-|-0.19|30.26|0.07|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS YKBNK|Bekle|46/25/56/57|0.86|5.28|0.91|-|0.17|-|0.11|-0.29|dusen_bicak,veri|
+TESHIS LXGYO|Bekle|47/-/86/34|0.80|-|0.87|-|-0.01|15.07|-0.63|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KONKA|Bekle|51/-/31/40|0.94|-|0.24|9.29|-0.06|0.70|0.17|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BIGCH|Bekle|53/-/43/34|0.94|-|0.59|2.52|-0.03|68.68|-0.15|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ODAS|Bekle|44/-/34/53|0.94|-|0.27|-|-0.09|4.32|-0.09|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BEYAZ|Bekle|45/-/48/38|0.94|-|0.89|5.86|-0.19|40.21|-0.34|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS EKSUN|Bekle|53/-/29/36|0.94|-|0.73|10.78|-0.04|85.18|-0.12|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS NTHOL|Bekle|43/-/20/58|0.94|-|0.13|4.77|-0.01|12.23|-0.11|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS PNSUT|Bekle|48/-/40/41|0.94|-|0.21|14.74|-0.05|55.72|-0.11|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KARTN|Bekle|45/-/39/45|0.94|-|1.44|-|-0.18|8.21|-0.06|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MNDTR|Bekle|53/-/31/43|0.94|6.78|0.32|-|-0.22|17.56|0.01|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
 TESHIS HDFGS|Bekle|54/100/20/31|0.72|8.28|0.28|1.50|0.03|0.06|-|-|deger_tuzagi,manipulasyon|Kalite verisi eksik (kapsam %52)
-TESHIS MNDTR|Bekle|53/-/30/43|0.94|7.35|0.32|-|-0.22|17.56|0.01|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS TSPOR|Bekle|46/-/21/60|0.94|-|0.37|-|-0.02|1.51|0.32|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CELHA|Bekle|36/-/42/41|0.94|-|2.54|67.21|-0.14|16.67|-0.06|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ALKA|Bekle|51/-/38/36|1.00|-|1.18|24.88|-0.06|31.83|0.01|-0.39|likidite,bedelli,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KAPLM|Bekle|55/-/30/40|0.94|-|0.63|-|-0.10|1.12|-0.31|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS CELHA|Bekle|36/-/43/41|0.94|-|2.59|67.21|-0.14|16.67|-0.06|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS NATEN|Bekle|45/-/30/43|0.94|-|0.23|75.78|-0.13|55.33|-0.02|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ONRYT|Bekle|46/-/31/39|0.94|-|0.53|12.55|-0.03|12.91|-0.21|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TSPOR|Bekle|46/-/20/60|0.94|-|0.36|-|-0.02|1.51|0.32|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ALKA|Bekle|51/-/38/36|1.00|-|1.17|24.88|-0.06|31.83|0.01|-0.39|likidite,bedelli,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS CANTE|Bekle|44/-/30/53|0.94|-|0.23|-|-0.07|1.85|-0.09|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KOTON|Bekle|38/100/30/34|0.86|5.85|0.99|4.96|-0.28|179.74|-0.09|-|likidite,dusen_bicak,borc_uyari,deger_tuzagi,veri|
 TESHIS SKTAS|Bekle|54/-/38/32|0.94|-|0.19|-|-0.05|33.88|0.03|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SNICA|Bekle|54/-/31/38|0.94|-|0.21|3.48|-0.13|18.45|-0.32|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KARTN|Bekle|45/-/35/45|0.94|-|1.44|-|-0.18|8.21|-0.06|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KAPLM|Bekle|55/-/28/39|0.94|-|0.65|-|-0.10|1.12|-0.31|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS PAPIL|Bekle|46/-/38/40|0.94|-|2.90|-|-0.33|42.08|-0.85|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SILVR|Bekle|53/-/24/34|0.94|-|0.21|10.62|-0.14|14.04|0.06|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SNICA|Bekle|54/-/30/39|0.94|-|0.21|3.48|-0.13|18.45|-0.32|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SILVR|Bekle|53/-/25/34|0.94|-|0.20|10.62|-0.14|14.04|0.06|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS ZOREN|Bekle|34/-/38/45|0.94|-|0.09|47.77|-0.27|98.74|-0.40|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS NUGYO|Bekle|37/-/58/40|0.94|-|0.27|-|-0.15|0.01|-0.35|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS KOCMT|Bekle|51/-/20/39|0.94|-|0.33|15.93|-0.11|32.47|-0.07|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BIGCH|Bekle|53/-/32/34|0.94|-|0.58|2.52|-0.03|68.68|-0.15|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ECZYT|Bekle|55/-/41/45|0.88|-|0.40|-|-0.03|0.00|-|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS BURCE|Bekle|46/-/38/38|0.94|-|0.73|-|-0.21|7.92|-0.47|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS RAYSG|Bekle|50/41/49/31|0.86|4.20|1.22|-|0.29|0.20|0.06|-0.28|dusen_bicak,veri|
-TESHIS BOBET|Bekle|45/-/23/41|0.94|-|0.71|20.45|-0.16|95.59|-0.01|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BJKAS|Bekle|45/-/40/35|0.94|-|0.98|-|-0.54|83.81|0.31|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EKOS|Bekle|39/-/56/36|0.94|-|0.75|-|-0.14|30.92|-0.26|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS QUAGR|Bekle|37/-/32/43|0.94|-|0.31|8.14|-0.13|60.38|-0.24|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS IHAAS|Bekle|46/-/38/35|0.94|-|4.43|-|-0.29|15.07|0.14|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EGSER|Bekle|46/-/30/32|0.94|-|0.54|6.41|-0.25|111.12|0.20|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DMSAS|Bekle|49/-/20/38|0.94|-|0.58|20.71|-0.08|59.55|-0.04|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DURKN|Bekle|39/-/40/31|0.94|-|0.21|10.76|-0.07|60.08|-0.42|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS RAYSG|Bekle|50/40/50/31|0.86|4.20|1.22|-|0.29|0.20|0.06|-0.28|dusen_bicak,veri|
+TESHIS BJKAS|Bekle|45/-/40/35|0.94|-|0.97|-|-0.54|83.81|0.31|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BOBET|Bekle|45/-/23/41|0.94|-|0.72|20.45|-0.16|95.59|-0.01|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DMSAS|Bekle|49/-/22/38|0.94|-|0.56|20.71|-0.08|59.55|-0.04|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS IHAAS|Bekle|46/-/38/35|0.94|-|4.50|-|-0.29|15.07|0.14|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS EGSER|Bekle|46/-/30/32|0.94|-|0.53|6.41|-0.25|111.12|0.20|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS EKOS|Bekle|39/-/55/36|0.94|-|0.73|-|-0.14|30.92|-0.26|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS DURKN|Bekle|39/-/40/31|0.94|-|0.22|10.76|-0.07|60.08|-0.42|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TATEN|Bekle|48/-/30/30|1.00|-|0.60|7.85|-0.05|85.27|0.03|-0.41|manipulasyon,dava|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DITAS|Bekle|45/-/40/33|0.94|-|0.62|-|-0.30|29.86|-0.20|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS GZNMI|Bekle|47/-/30/40|0.94|-|0.71|-|-0.27|56.48|-0.17|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS TATEN|Bekle|48/-/30/30|1.00|-|0.61|7.85|-0.05|85.27|0.03|-0.41|manipulasyon,dava|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DITAS|Bekle|45/-/40/33|0.94|-|0.61|-|-0.30|29.86|-0.20|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MAKTK|Bekle|45/-/30/43|0.94|-|0.43|22.84|-0.06|8.56|-0.11|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BALSU|Bekle|50/0/69/37|0.96|22.72|1.37|6.71|0.06|120.48|-0.03|-|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS PAPIL|Bekle|46/-/31/40|0.94|-|2.86|-|-0.33|42.08|-0.85|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS KLMSN|Bekle|53/-/20/30|0.94|-|0.24|11.03|-0.08|95.42|0.11|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS AYCES|Bekle|51/-/20/31|1.00|-|1.26|-|-0.03|2.16|-0.06|-0.32|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KAYSE|Bekle|42/-/26/48|0.94|-|0.12|-|-0.12|40.29|0.17|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS YONGA|Bekle|46/-/38/31|0.94|-|0.63|-|-0.14|66.00|-0.09|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS OZATD|Bekle|35/-/30/45|1.00|-|1.24|-|-0.12|41.71|-0.37|-0.74|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS YONGA|Bekle|46/-/38/31|0.94|-|0.61|-|-0.14|66.00|-0.09|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS OZATD|Bekle|35/-/30/45|1.00|-|1.31|-|-0.12|41.71|-0.37|-0.74|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS NUGYO|Bekle|37/-/48/41|0.94|-|0.26|-|-0.15|0.01|-0.35|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS QUAGR|Bekle|37/-/25/43|0.94|-|0.31|8.14|-0.13|60.38|-0.24|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS SEGYO|Bekle|49/-/38/36|0.94|-|0.23|-|-0.21|4.52|1.71|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BALSU|Bekle|50/0/63/37|0.96|20.92|1.26|6.71|0.06|120.48|-0.03|-|nakit_kalitesi,manipulasyon,veri|
+TESHIS ISYAT|Bekle|34/-/60/35|0.84|-|1.06|-|-0.01|0.41|-0.68|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ALKLC|Bekle|32/-/38/36|0.94|-|0.94|10.09|-0.22|128.42|0.36|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ECZYT|Bekle|55/-/31/45|0.88|-|0.40|-|-0.03|0.00|-|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BINHO|Bekle|40/-/38/44|0.88|-|0.24|-|-0.30|0.97|-|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CMBTN|Bekle|40/-/38/36|0.94|-|6.15|-|-1.56|144.09|-0.01|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS PATEK|Bekle|37/-/30/45|0.94|-|1.74|-|-0.78|10.55|-0.06|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS HOROZ|Bekle|49/-/30/31|0.94|-|0.55|6.58|-0.10|122.91|0.14|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MZHLD|Bekle|52/-/20/35|0.94|-|5.13|35.09|-0.00|5.61|0.25|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS CMBTN|Bekle|40/-/38/36|0.94|-|6.22|-|-1.56|144.09|-0.01|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KAYSE|Bekle|37/-/28/48|0.94|-|0.12|-|-0.12|32.02|-0.00|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS PATEK|Bekle|37/-/30/45|0.94|-|1.68|-|-0.78|10.55|-0.06|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS TEKTU|Bekle|42/-/28/32|1.00|-|0.13|-|-0.14|0.03|0.28|-0.69|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MOBTL|Bekle|50/0/56/42|1.00|12.67|0.97|10.82|0.08|24.43|-0.13|-0.52|nakit_kalitesi,spekulatif|
-TESHIS BETAE|Bekle|53/0/54/42|0.94|41.90|2.77|13.13|0.07|74.99|-0.07|-0.41|nakit_kalitesi,asiri_pahali,manipulasyon|
-TESHIS AGROT|Bekle|41/-/38/39|0.94|-|0.27|-|-0.06|3.69|-0.38|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SODSN|Bekle|43/-/30/33|0.94|-|3.15|-|-0.24|0.15|-0.02|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MZHLD|Bekle|52/-/20/35|0.94|-|4.94|35.09|-0.00|5.61|0.25|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MAKTK|Bekle|45/-/22/42|0.94|-|0.41|22.84|-0.06|8.56|-0.11|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ESEN|Bekle|44/-/23/42|0.94|-|0.18|35.61|-0.14|56.28|-0.02|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS BETAE|Bekle|53/0/55/42|0.94|42.00|2.77|13.13|0.07|74.99|-0.07|-0.41|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS HEKTS|Bekle|36/-/40/46|0.94|-|0.81|-|-0.28|78.59|-0.25|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS SODSN|Bekle|43/-/30/33|0.94|-|3.13|-|-0.24|0.15|-0.02|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS VERTU|Bekle|53/-/32/32|0.84|-|0.24|-|-0.07|-|40.83|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ISYAT|Bekle|34/-/52/35|0.84|-|1.04|-|-0.01|0.41|-0.68|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BINBN|Bekle|43/-/20/42|0.94|-|1.68|-|-0.38|6.44|0.12|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ESEN|Bekle|44/-/20/42|0.94|-|0.18|35.61|-0.14|56.28|-0.02|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GOODY|Bekle|42/-/30/34|0.94|-|1.98|2.42|-2.26|138.84|0.06|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GIPTA|Bekle|32/-/30/38|1.00|-|0.69|-|-0.12|2.77|-0.68|-0.94|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EFOR|Bekle|52/0/56/44|0.96|120.75|5.26|17.64|0.04|53.62|-0.02|-|nakit_kalitesi,asiri_pahali,belirsiz_deger,manipulasyon|
+TESHIS BINBN|Bekle|43/-/20/42|0.94|-|1.69|-|-0.38|6.44|0.12|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS GOODY|Bekle|42/-/30/34|0.94|-|1.99|2.42|-2.26|138.84|0.06|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS GIPTA|Bekle|32/-/30/38|1.00|-|0.70|-|-0.12|2.77|-0.68|-0.94|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS LRSHO|Bekle|44/-/20/39|0.94|-|0.13|-|-0.14|7.78|-0.03|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS EFOR|Bekle|52/0/54/44|0.96|120.05|5.23|17.64|0.04|53.62|-0.02|-|nakit_kalitesi,asiri_pahali,belirsiz_deger,manipulasyon|
+TESHIS BINHO|Bekle|40/-/28/44|0.88|-|0.24|-|-0.30|0.97|-|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS DARDL|Bekle|42/-/20/40|0.94|-|0.25|12.60|-0.27|92.07|0.03|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS EPLAS|Bekle|52/-/20/37|0.94|-|0.19|6.84|-0.00|5.90|0.25|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS IHYAY|Bekle|39/-/30/34|0.94|-|0.74|-|-0.77|9.02|-0.10|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KOTON|Bekle|38/-/38/34|0.94|-|1.00|4.96|-0.28|179.74|-0.09|-|likidite,dusen_bicak,borc_uyari,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ASUZU|Bekle|33/-/20/48|0.94|-|0.56|-|-0.12|112.44|0.01|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS HEKTS|Bekle|36/-/40/46|0.94|-|0.81|-|-0.28|78.59|-0.25|-|spekulatif,bedelli,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KGYO|Bekle|31/-/25/38|0.94|-|3.09|-|-0.52|113.56|1.92|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CEMAS|Bekle|37/-/30/35|0.94|-|0.30|-|-0.27|16.61|-0.24|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MOGAN|Bekle|48/0/29/39|0.86|11.02|0.20|11.22|-0.09|35.70|-0.14|-|manipulasyon|
-TESHIS KUYAS|Bekle|30/-/20/42|0.94|23.84|1.48|-|-1.19|69.92|-0.32|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS ZEDUR|Bekle|33/-/21/35|0.94|18.23|0.20|-|-0.05|20.27|-0.08|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS AKHAN|Bekle|52/0/26/36|1.00|38.81|1.15|14.43|0.03|77.60|0.67|-0.90|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS IHYAY|Bekle|39/-/30/34|0.94|-|0.75|-|-0.77|9.02|-0.10|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS HOROZ|Bekle|49/-/20/31|0.94|-|0.54|6.58|-0.10|122.91|0.14|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ASUZU|Bekle|33/-/20/48|0.94|-|0.57|-|-0.12|112.44|0.01|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AGROT|Bekle|41/-/30/39|0.94|-|0.26|-|-0.06|3.69|-0.38|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS DESPC|Bekle|35/-/27/30|1.00|-|0.87|41.33|-0.26|2.07|-0.83|0.34|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KGYO|Bekle|31/-/30/38|0.94|-|3.28|-|-0.52|113.56|1.92|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MOBTL|Bekle|50/0/35/42|1.00|12.73|0.98|10.82|0.08|24.43|-0.13|-0.52|nakit_kalitesi,spekulatif|
+TESHIS MOGAN|Bekle|48/0/30/39|0.86|11.00|0.20|11.22|-0.09|35.70|-0.14|-|manipulasyon|
+TESHIS KUYAS|Bekle|30/-/20/42|0.94|23.47|1.45|-|-1.19|69.92|-0.32|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
+TESHIS ZEDUR|Bekle|33/-/23/35|0.94|17.41|0.19|-|-0.05|20.27|-0.08|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
+TESHIS BVSAN|Bekle|49/0/61/38|1.00|102.57|0.72|7.98|0.01|41.94|-0.26|1.03|nakit_kalitesi,belirsiz_deger,spekulatif,veri|
 TESHIS IZMDC|Bekle|44/-/22/30|0.94|-|0.45|-|-0.17|104.70|-0.12|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KLSER|Bekle|33/-/40/35|0.94|-|1.13|-|-0.35|152.89|-0.12|-|borc_uyari,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MAKIM|Bekle|50/0/20/42|1.00|22.84|0.83|5.81|0.04|35.80|-0.11|-0.98|nakit_kalitesi,spekulatif|
-TESHIS BVSAN|Bekle|49/0/56/37|1.00|112.88|0.79|7.98|0.01|41.94|-0.26|1.03|nakit_kalitesi,belirsiz_deger,spekulatif,veri|
-TESHIS OYLUM|Bekle|43/0/53/37|0.86|36.81|0.39|6.00|-0.06|11.39|-0.29|-|likidite,belirsiz_deger,veri|
+TESHIS AKHAN|Bekle|52/0/25/36|1.00|38.41|1.14|14.43|0.03|77.60|0.67|-0.90|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS KLSER|Bekle|33/-/40/35|0.94|-|1.14|-|-0.35|152.89|-0.12|-|borc_uyari,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MAKIM|Bekle|50/0/20/42|1.00|22.66|0.83|5.81|0.04|35.80|-0.11|-0.98|nakit_kalitesi,spekulatif|
+TESHIS OYLUM|Bekle|43/0/41/37|0.86|35.56|0.37|6.00|-0.06|11.39|-0.29|-|likidite,belirsiz_deger,veri|
+TESHIS CEMAS|Bekle|37/-/20/35|0.94|-|0.30|-|-0.27|16.61|-0.24|-|dusen_bicak,spekulatif,bedelli,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS TKNSA|Bekle|45/-/20/31|0.73|-|-|-|-|-|-0.04|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
-TESHIS RGYAS|Tuzak şüphesi|80/100/41/86|1.00|3.03|0.28|6.67|0.09|19.25|0.13|-0.54|kar_sisme,deger_tuzagi|
-TESHIS ALARK|Tuzak şüphesi|73/88/82/67|1.00|7.24|0.45|19.06|0.06|39.41|7.33|-0.38|deger_tuzagi,belirsiz_deger|
-TESHIS ATATP|Tuzak şüphesi|86/100/57/44|1.00|1.31|0.42|5.64|0.32|0.59|0.05|0.05|kar_sisme,asiri_iskonto,manipulasyon,veri|
-TESHIS PAGYO|Tuzak şüphesi|83/100/49/40|1.00|4.89|0.44|4.10|0.09|0.00|0.04|0.10|dusen_bicak,kar_sisme|
-TESHIS PNLSN|Tuzak şüphesi|67/100/67/42|1.00|6.95|0.59|4.66|0.09|14.40|0.30|0.39|nakit_kalitesi,spekulatif|
-TESHIS TTKOM|Tuzak şüphesi|64/95/53/64|1.00|5.49|0.49|2.56|0.09|53.55|0.12|-0.42|dusen_trend,deger_tuzagi|
-TESHIS EGEGY|Tuzak şüphesi|86/100/34/42|1.00|2.90|1.28|2.50|0.44|32.51|0.49|1.24|belirsiz_deger,manipulasyon|
-TESHIS GSDHO|Tuzak şüphesi|75/100/38/50|1.00|13.23|0.23|1.78|0.02|44.15|-0.03|3.30|deger_tuzagi,belirsiz_deger,veri|
-TESHIS GOKNR|Tuzak şüphesi|70/100/61/47|0.96|10.46|0.32|3.09|0.03|31.64|-0.10|-|deger_tuzagi|
-TESHIS GRSEL|Tuzak şüphesi|79/84/46/57|1.00|7.06|1.42|5.17|0.20|4.35|0.07|-0.35|deger_tuzagi,veri|
-TESHIS PETUN|Tuzak şüphesi|69/100/40/53|1.00|9.57|0.22|5.73|0.02|38.12|0.02|0.15|deger_tuzagi|
-TESHIS KRDMD|Tuzak şüphesi|76/100/34/60|0.96|9.78|0.34|4.66|0.04|4.34|0.01|-|deger_tuzagi,veri|
-TESHIS GSRAY|Tuzak şüphesi|66/93/41/62|1.00|15.89|0.49|4.67|0.03|28.74|-0.07|0.88|dusen_trend,deger_tuzagi|
-TESHIS LMKDC|Tuzak şüphesi|73/100/24/55|1.00|6.09|1.04|3.25|0.17|0.52|-0.14|-0.36|deger_tuzagi|
-TESHIS KRSTL|Tuzak şüphesi|68/100/38/49|1.00|2.96|0.44|2.59|0.15|4.96|-0.10|-0.86|dusen_trend,deger_tuzagi|
-TESHIS TCKRC|Tuzak şüphesi|92/70/47/49|1.00|7.35|2.17|5.88|0.29|15.12|2.33|2.58|belirsiz_deger,manipulasyon|
-TESHIS KZBGY|Tuzak şüphesi|84/100/38/41|0.96|8.79|0.16|4.14|0.02|19.60|8.94|-|deger_tuzagi,belirsiz_deger,veri|
+TESHIS RGYAS|Tuzak şüphesi|80/100/42/86|1.00|3.03|0.28|6.67|0.09|19.25|0.13|-0.54|kar_sisme,deger_tuzagi|
+TESHIS ALARK|Tuzak şüphesi|73/88/72/67|1.00|7.12|0.44|19.06|0.06|39.41|7.33|-0.38|deger_tuzagi,belirsiz_deger|
+TESHIS ATATP|Tuzak şüphesi|86/100/47/45|1.00|1.25|0.40|5.64|0.32|0.59|0.05|0.05|kar_sisme,asiri_iskonto,manipulasyon,veri|
+TESHIS EGEGY|Tuzak şüphesi|86/100/47/43|1.00|2.94|1.29|2.50|0.44|32.51|0.49|1.24|belirsiz_deger,manipulasyon|
+TESHIS TTKOM|Tuzak şüphesi|64/93/54/64|1.00|5.50|0.49|2.56|0.09|53.55|0.12|-0.42|dusen_trend,deger_tuzagi|
+TESHIS GOKNR|Tuzak şüphesi|70/100/64/47|0.96|11.14|0.34|3.09|0.03|31.64|-0.10|-|deger_tuzagi|
+TESHIS PAGYO|Tuzak şüphesi|83/100/38/40|1.00|4.77|0.43|4.10|0.09|0.00|0.04|0.10|dusen_bicak,kar_sisme|
+TESHIS PNLSN|Tuzak şüphesi|68/100/56/43|1.00|6.04|0.51|4.66|0.09|14.40|0.30|0.39|nakit_kalitesi,spekulatif|
+TESHIS GRSEL|Tuzak şüphesi|79/83/48/58|1.00|7.21|1.45|5.17|0.20|4.35|0.07|-0.35|deger_tuzagi,veri|
+TESHIS PETUN|Tuzak şüphesi|69/100/40/53|1.00|9.53|0.22|5.73|0.02|38.12|0.02|0.15|deger_tuzagi|
+TESHIS LMKDC|Tuzak şüphesi|73/100/30/55|1.00|5.93|1.02|3.25|0.17|0.52|-0.14|-0.36|deger_tuzagi|
+TESHIS GSRAY|Tuzak şüphesi|66/96/39/62|1.00|15.65|0.48|4.67|0.03|28.74|-0.07|0.88|dusen_trend,deger_tuzagi|
+TESHIS KRDMD|Tuzak şüphesi|76/100/34/60|0.96|9.80|0.34|4.66|0.04|4.34|0.01|-|deger_tuzagi,veri|
+TESHIS GSDHO|Tuzak şüphesi|75/100/27/50|1.00|13.13|0.23|1.78|0.02|44.15|-0.03|3.30|deger_tuzagi,belirsiz_deger,veri|
+TESHIS KRSTL|Tuzak şüphesi|68/100/40/49|1.00|2.75|0.41|2.59|0.15|4.96|-0.10|-0.86|dusen_trend,deger_tuzagi|
+TESHIS TCKRC|Tuzak şüphesi|92/69/49/49|1.00|7.49|2.21|5.88|0.29|15.12|2.33|2.58|belirsiz_deger,manipulasyon|
+TESHIS KZBGY|Tuzak şüphesi|84/100/38/42|0.96|8.70|0.15|4.14|0.02|19.60|8.94|-|deger_tuzagi,belirsiz_deger,veri|
 TESHIS FORTE|Tuzak şüphesi|76/100/34/40|1.00|4.78|1.42|4.46|0.30|74.53|2.67|-0.86|deger_tuzagi,spekulatif|
-TESHIS AFYON|Tuzak şüphesi|76/89/30/57|1.00|29.59|0.45|2.11|0.01|3.35|0.01|0.68|deger_tuzagi,belirsiz_deger|
-TESHIS AKFGY|Tuzak şüphesi|72/100/20/55|1.00|3.95|0.17|3.80|0.04|15.98|-0.10|-0.03|dusen_trend,kar_sisme,deger_tuzagi|
-TESHIS AYDEM|Tuzak şüphesi|59/100/40/54|1.00|5.45|0.21|7.11|0.04|49.75|-0.04|-0.61|nakit_kalitesi,deger_tuzagi,spekulatif|
-TESHIS AGHOL|Tuzak şüphesi|61/94/38/60|1.00|16.23|0.38|7.43|0.02|45.00|0.02|-0.46|dusen_trend,deger_tuzagi|
-TESHIS KRDMB|Tuzak şüphesi|76/100/38/44|0.96|10.94|0.38|4.87|0.04|4.34|0.01|-|dusen_bicak,deger_tuzagi,manipulasyon,veri|
-TESHIS SNGYO|Tuzak şüphesi|82/100/22/52|0.96|8.03|0.12|4.76|0.01|13.27|5.50|-|deger_tuzagi,asiri_iskonto|
-TESHIS DESA|Tuzak şüphesi|77/100/20/42|1.00|5.88|0.57|2.98|0.10|9.03|0.10|-0.33|dusen_bicak,deger_tuzagi|
-TESHIS YATAS|Tuzak şüphesi|69/100/38/48|0.96|5.55|0.18|4.71|0.03|50.85|0.46|-|dusen_trend,deger_tuzagi,asiri_iskonto|
-TESHIS ECOGR|Tuzak şüphesi|77/90/31/37|1.00|7.11|0.34|7.26|0.05|51.81|1.80|121.82|dusen_bicak,deger_tuzagi,spekulatif|
-TESHIS PENTA|Tuzak şüphesi|75/93/20/46|1.00|17.32|0.62|3.39|0.04|34.05|0.31|3.67|deger_tuzagi,belirsiz_deger|
-TESHIS GSDDE|Tuzak şüphesi|83/100/28/33|0.96|2.41|0.36|1.12|0.15|39.25|-0.33|-|dusen_bicak,kar_sisme,manipulasyon|
-TESHIS KRDMA|Tuzak şüphesi|76/100/21/48|0.96|7.68|0.27|3.45|0.04|4.34|0.01|-|dusen_trend,deger_tuzagi,spekulatif,veri|
-TESHIS YIGIT|Tuzak şüphesi|69/100/30/46|0.96|99.21|0.41|3.77|0.00|9.24|-0.06|-|deger_tuzagi,belirsiz_deger|
-TESHIS AYEN|Tuzak şüphesi|59/100/49/36|0.96|29.94|0.29|7.38|0.01|33.87|-0.60|-|deger_tuzagi,belirsiz_deger,spekulatif,veri|
-TESHIS KRVGD|Tuzak şüphesi|70/100/22/45|0.96|4.72|0.35|5.60|0.07|69.21|-0.30|-|dusen_bicak|
-TESHIS KTLEV|Tuzak şüphesi|97/100/37/31|0.86|2.41|2.10|-|0.87|1.44|0.87|10.46|belirsiz_deger,manipulasyon|
-TESHIS AKFYE|Tuzak şüphesi|65/85/38/44|1.00|7.10|0.24|10.11|0.03|17.43|-0.03|-0.30|dusen_bicak,kar_sisme,deger_tuzagi,spekulatif|
-TESHIS KCHOL|Tuzak şüphesi|70/56/53/64|1.00|7.22|0.53|7.81|0.07|120.02|0.15|2.52|dusen_bicak|
-TESHIS LINK|Tuzak şüphesi|76/100/20/37|0.96|6.82|0.87|3.40|0.13|4.36|-0.76|-|dusen_bicak,spekulatif|
-TESHIS SISE|Tuzak şüphesi|71/95/53/64|0.86|10.16|0.33|23.68|0.03|60.37|-0.05|-|dusen_trend,deger_tuzagi|
-TESHIS BESLR|Tuzak şüphesi|64/100/23/48|0.96|4.09|0.25|2.51|0.06|51.89|0.37|-|dusen_trend,nakit_kalitesi|
-TESHIS A1YEN|Tuzak şüphesi|60/100/20/40|1.00|5.28|0.17|3.06|0.03|11.02|-0.05|0.20|nakit_kalitesi,deger_tuzagi,spekulatif|
-TESHIS EDIP|Tuzak şüphesi|70/100/20/40|0.96|2.90|0.14|6.81|0.05|13.55|-0.10|-|dusen_bicak,kar_sisme,deger_tuzagi,veri|
-TESHIS TEHOL|Tuzak şüphesi|76/100/38/45|0.90|1.20|0.35|-|0.29|13.06|87.47|-0.83|dusen_trend,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
-TESHIS AAGYO|Tuzak şüphesi|73/100/78/48|0.79|-|0.30|3.65|0.00|0.03|-0.25|-|kar_sisme,deger_tuzagi,veri|
-TESHIS IHLGM|Tuzak şüphesi|71/100/56/45|0.86|1.20|0.45|-|0.38|10.01|-0.05|-|nakit_kalitesi,kar_sisme,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
-TESHIS YEOTK|Tuzak şüphesi|70/76/33/39|1.00|8.27|2.86|4.69|0.34|104.63|0.18|-0.22|deger_tuzagi,belirsiz_deger,manipulasyon|
-TESHIS SMART|Tuzak şüphesi|70/-/58/41|1.00|-|1.10|-|-0.07|19.10|1.47|19.33|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ISFIN|Tuzak şüphesi|77/100/38/44|0.86|2.06|0.59|-|0.29|707.45|0.60|0.13|dusen_bicak|
-TESHIS SKBNK|Tuzak şüphesi|73/100/54/31|0.86|2.73|0.45|-|0.17|-|0.66|1.01|dusen_bicak,manipulasyon|
-TESHIS VKGYO|Tuzak şüphesi|86/41/40/56|1.00|7.42|0.19|11.04|0.03|4.55|5.78|21.78|dusen_bicak|
-TESHIS BUCIM|Tuzak şüphesi|69/-/40/57|1.00|-|0.21|8.01|-0.00|31.31|0.04|0.88|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BRKSN|Tuzak şüphesi|66/79/23/43|1.00|36.58|0.47|2.41|0.01|2.17|-0.08|-0.61|likidite,dusen_bicak,deger_tuzagi,belirsiz_deger|
-TESHIS CATES|Tuzak şüphesi|90/100/28/39|0.86|2.90|0.24|-|0.08|1.12|0.32|-|manipulasyon,veri|
-TESHIS MAVI|Tuzak şüphesi|85/47/34/66|0.96|9.60|1.29|2.18|0.13|40.98|0.23|-|dusen_bicak,belirsiz_deger|
-TESHIS ISGYO|Tuzak şüphesi|71/-/52/52|0.94|-|0.25|22.99|-0.03|2.29|2.89|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS EKGYO|Tuzak şüphesi|64/-/38/62|1.00|-|0.35|4.59|-0.01|71.09|-0.06|0.51|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TUREX|Tuzak şüphesi|62/100/40/45|0.90|1.52|0.45|-|0.03|5.98|-0.02|-0.87|dusen_bicak,deger_tuzagi,asiri_iskonto,belirsiz_deger,spekulatif,veri|
-TESHIS TCELL|Tuzak şüphesi|73/32/44/74|1.00|7.46|0.53|6.46|0.07|67.88|0.06|-0.03|dusen_bicak|
-TESHIS ZERGY|Tuzak şüphesi|70/99/33/39|0.90|2.98|1.87|28.31|0.12|43.28|7.54|-0.29|dusen_bicak,deger_tuzagi,belirsiz_deger,manipulasyon,veri|
-TESHIS HLGYO|Tuzak şüphesi|70/100/30/55|0.86|-|0.16|11.55|0.18|29.73|0.65|-|dusen_trend,nakit_kalitesi,kar_sisme,belirsiz_deger,veri|
-TESHIS SKYLP|Tuzak şüphesi|72/-/52/32|1.00|-|1.57|16.39|-0.08|26.58|2.58|2.10|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GLYHO|Tuzak şüphesi|62/65/76/40|0.90|5.12|1.78|11.34|0.35|326.36|0.55|-0.05|borc,belirsiz_deger|
-TESHIS GARFA|Tuzak şüphesi|86/100/20/32|0.86|2.38|0.91|-|0.38|670.47|0.51|0.54|dusen_bicak|
-TESHIS ANGEN|Tuzak şüphesi|58/-/70/46|0.94|-|0.93|74.40|-0.09|36.16|0.04|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ARASE|Tuzak şüphesi|74/54/30/46|1.00|26.77|0.42|1.63|0.09|11.56|0.08|-0.66|dusen_bicak,belirsiz_deger,veri|
-TESHIS ULUUN|Tuzak şüphesi|66/100/38/46|0.86|9.11|0.23|-|0.03|58.59|-0.08|-|dusen_trend,deger_tuzagi,veri|
-TESHIS ARSAN|Tuzak şüphesi|87/91/25/40|0.86|9.43|0.37|41.95|0.04|1.18|2.17|-|kar_sisme,deger_tuzagi,spekulatif,veri|
-TESHIS OZKGY|Tuzak şüphesi|59/-/41/58|1.00|-|0.18|-|-0.01|11.14|0.53|0.46|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS PINSU|Tuzak şüphesi|64/60/38/44|1.00|100.29|0.50|6.35|0.01|21.82|0.03|-0.09|dusen_bicak,belirsiz_deger,veri|
+TESHIS DESA|Tuzak şüphesi|77/100/30/42|1.00|5.92|0.57|2.98|0.10|9.03|0.10|-0.33|dusen_bicak,deger_tuzagi|
+TESHIS AFYON|Tuzak şüphesi|76/91/29/57|1.00|29.25|0.44|2.11|0.01|3.35|0.01|0.68|deger_tuzagi,belirsiz_deger|
+TESHIS AKFGY|Tuzak şüphesi|72/100/20/55|1.00|3.86|0.16|3.80|0.04|15.98|-0.10|-0.03|dusen_trend,kar_sisme,deger_tuzagi|
+TESHIS AGHOL|Tuzak şüphesi|61/95/38/60|1.00|16.10|0.38|7.43|0.02|45.00|0.02|-0.46|dusen_trend,deger_tuzagi|
+TESHIS AYDEM|Tuzak şüphesi|59/100/40/54|1.00|5.49|0.21|7.11|0.04|49.75|-0.04|-0.61|nakit_kalitesi,deger_tuzagi,spekulatif|
+TESHIS SNGYO|Tuzak şüphesi|82/100/23/52|0.96|7.91|0.12|4.76|0.01|13.27|5.50|-|deger_tuzagi,asiri_iskonto|
+TESHIS KRDMB|Tuzak şüphesi|76/100/30/45|0.96|10.75|0.38|4.87|0.04|4.34|0.01|-|dusen_bicak,deger_tuzagi,manipulasyon,veri|
+TESHIS PENTA|Tuzak şüphesi|75/96/20/46|1.00|17.16|0.61|3.39|0.04|34.05|0.31|3.67|deger_tuzagi,belirsiz_deger|
+TESHIS ECOGR|Tuzak şüphesi|77/90/32/38|1.00|7.12|0.34|7.26|0.05|51.81|1.80|121.82|dusen_bicak,deger_tuzagi,spekulatif|
+TESHIS KRDMA|Tuzak şüphesi|76/100/22/48|0.96|7.64|0.27|3.45|0.04|4.34|0.01|-|dusen_trend,deger_tuzagi,spekulatif,veri|
+TESHIS GSDDE|Tuzak şüphesi|83/100/28/33|0.96|2.42|0.36|1.12|0.15|39.25|-0.33|-|dusen_bicak,kar_sisme,manipulasyon|
+TESHIS YIGIT|Tuzak şüphesi|69/100/30/46|0.96|98.78|0.41|3.77|0.00|9.24|-0.06|-|deger_tuzagi,belirsiz_deger|
+TESHIS YATAS|Tuzak şüphesi|62/100/38/47|0.96|5.62|0.18|5.54|0.03|69.73|0.02|-|dusen_trend,deger_tuzagi,asiri_iskonto|
+TESHIS BESLR|Tuzak şüphesi|59/100/26/48|1.00|4.16|0.25|2.66|0.06|55.67|0.06|0.09|dusen_trend,nakit_kalitesi|
+TESHIS AYEN|Tuzak şüphesi|59/100/49/36|0.96|29.77|0.28|7.38|0.01|33.87|-0.60|-|deger_tuzagi,belirsiz_deger,spekulatif,veri|
+TESHIS KRVGD|Tuzak şüphesi|70/100/24/45|0.96|4.72|0.35|5.60|0.07|69.21|-0.30|-|dusen_bicak,veri|
+TESHIS KTLEV|Tuzak şüphesi|97/97/41/31|0.86|2.54|2.22|-|0.87|1.44|0.87|10.46|belirsiz_deger,manipulasyon|
+TESHIS AKFYE|Tuzak şüphesi|65/84/38/44|1.00|7.10|0.24|10.11|0.03|17.43|-0.03|-0.30|dusen_bicak,kar_sisme,deger_tuzagi,spekulatif|
+TESHIS LINK|Tuzak şüphesi|76/100/20/37|0.96|6.56|0.84|3.40|0.13|4.36|-0.76|-|dusen_bicak,spekulatif|
+TESHIS SISE|Tuzak şüphesi|71/93/53/64|0.86|10.14|0.33|23.68|0.03|60.37|-0.05|-|dusen_trend,deger_tuzagi|
+TESHIS KCHOL|Tuzak şüphesi|70/52/54/64|1.00|7.27|0.54|7.81|0.07|120.02|0.15|2.52|dusen_bicak|
+TESHIS A1YEN|Tuzak şüphesi|60/100/20/41|1.00|5.33|0.17|3.06|0.03|11.02|-0.05|0.20|nakit_kalitesi,deger_tuzagi,spekulatif|
+TESHIS EDIP|Tuzak şüphesi|70/100/20/40|0.96|2.85|0.14|6.81|0.05|13.55|-0.10|-|dusen_bicak,kar_sisme,deger_tuzagi,veri|
+TESHIS TEHOL|Tuzak şüphesi|76/100/38/45|0.90|1.37|0.40|-|0.29|13.06|87.47|-0.83|dusen_trend,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
+TESHIS IHLGM|Tuzak şüphesi|71/100/57/45|0.86|1.22|0.46|-|0.38|10.01|-0.05|-|nakit_kalitesi,kar_sisme,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
+TESHIS CATES|Tuzak şüphesi|90/100/38/39|0.86|2.92|0.24|-|0.08|1.12|0.32|-|manipulasyon,veri|
+TESHIS LIDFA|Tuzak şüphesi|70/100/61/31|0.86|2.07|0.69|18.21|0.33|400.92|0.55|-0.05|dusen_bicak|
+TESHIS SKBNK|Tuzak şüphesi|73/100/55/31|0.86|2.73|0.45|-|0.17|-|0.66|1.01|dusen_bicak,manipulasyon|
+TESHIS YEOTK|Tuzak şüphesi|70/74/34/39|1.00|8.26|2.85|4.69|0.34|104.63|0.18|-0.22|belirsiz_deger,manipulasyon|
+TESHIS SMART|Tuzak şüphesi|70/-/56/41|1.00|-|1.11|-|-0.07|19.10|1.47|19.33|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AAGYO|Tuzak şüphesi|73/100/67/48|0.79|-|0.32|3.65|0.00|0.03|-0.25|-|kar_sisme,deger_tuzagi,veri|
+TESHIS BUCIM|Tuzak şüphesi|69/-/40/58|1.00|-|0.20|8.01|-0.00|31.31|0.04|0.88|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS VKGYO|Tuzak şüphesi|86/39/40/56|1.00|7.36|0.19|11.04|0.03|4.55|5.78|21.78|dusen_bicak|
+TESHIS ZERGY|Tuzak şüphesi|70/96/44/39|0.90|3.00|1.88|28.31|0.12|43.28|7.54|-0.29|dusen_bicak,deger_tuzagi,belirsiz_deger,manipulasyon,veri|
+TESHIS BRKSN|Tuzak şüphesi|66/78/23/43|1.00|36.18|0.47|2.41|0.01|2.17|-0.08|-0.61|likidite,dusen_bicak,deger_tuzagi,belirsiz_deger|
+TESHIS GARFA|Tuzak şüphesi|86/100/28/32|0.86|2.42|0.93|-|0.38|670.47|0.51|0.54|dusen_bicak|
+TESHIS TUREX|Tuzak şüphesi|62/100/40/45|0.90|1.50|0.45|-|0.03|5.98|-0.02|-0.87|dusen_trend,deger_tuzagi,asiri_iskonto,belirsiz_deger,spekulatif,veri|
+TESHIS SKYLP|Tuzak şüphesi|72/-/53/32|1.00|-|1.54|16.39|-0.08|26.58|2.58|2.10|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ISGYO|Tuzak şüphesi|71/-/48/53|0.94|-|0.25|22.99|-0.03|2.29|2.89|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS TCELL|Tuzak şüphesi|73/32/44/74|1.00|7.44|0.53|6.46|0.07|67.88|0.06|-0.03|dusen_bicak|
+TESHIS GLYHO|Tuzak şüphesi|62/60/78/41|0.90|5.16|1.79|11.34|0.35|326.36|0.55|-0.05|borc,belirsiz_deger|
+TESHIS ZGYO|Tuzak şüphesi|68/100/30/41|0.90|-|0.49|1.00|0.66|3.34|0.02|0.79|kar_sisme,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
+TESHIS EKGYO|Tuzak şüphesi|64/-/32/62|1.00|-|0.34|4.59|-0.01|71.09|-0.06|0.51|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS PINSU|Tuzak şüphesi|64/61/38/44|1.00|100.46|0.50|6.35|0.01|21.82|0.03|-0.09|dusen_bicak,belirsiz_deger,veri|
+TESHIS ULUUN|Tuzak şüphesi|66/100/38/46|0.86|9.02|0.23|-|0.03|58.59|-0.08|-|dusen_trend,deger_tuzagi,veri|
 TESHIS SOKM|Tuzak şüphesi|62/-/30/64|1.00|-|0.47|29.78|-0.04|44.09|0.01|1.89|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS EGGUB|Tuzak şüphesi|71/47/38/50|1.00|9.66|0.68|3.22|0.07|11.27|-0.12|-0.80|dusen_bicak,spekulatif,veri|
-TESHIS CEMTS|Tuzak şüphesi|71/-/25/53|1.00|-|0.30|5.45|-0.02|18.76|0.00|14.14|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TRENJ|Tuzak şüphesi|79/35/40/51|1.00|10.73|1.12|4.53|0.10|0.66|0.19|-0.49|dusen_bicak,belirsiz_deger|
-TESHIS ZGYO|Tuzak şüphesi|68/100/20/41|0.90|-|0.47|1.00|0.66|3.34|0.02|0.79|kar_sisme,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
-TESHIS KLKIM|Tuzak şüphesi|75/36/44/51|1.00|10.70|1.00|3.56|0.09|6.86|0.02|-0.14|dusen_bicak,veri|
-TESHIS SUNTK|Tuzak şüphesi|70/56/38/34|1.00|9.15|0.57|4.06|0.06|26.48|-0.07|-0.26|dusen_bicak,manipulasyon|
-TESHIS GUBRF|Tuzak şüphesi|79/34/38/52|1.00|10.57|2.05|7.41|0.19|28.79|0.18|0.01|dusen_bicak,spekulatif|
-TESHIS LILAK|Tuzak şüphesi|63/50/39/51|1.00|14.19|0.53|3.81|0.04|11.26|-0.10|-0.83|dusen_bicak|
-TESHIS SEGMN|Tuzak şüphesi|68/53/38/41|1.00|40.33|0.43|6.20|0.01|0.75|-0.01|-0.10|belirsiz_deger,manipulasyon|
-TESHIS TRCAS|Tuzak şüphesi|65/100/54/42|0.77|2.97|0.42|-|0.14|-|-|3.05|dusen_bicak,nakit_kalitesi,veri|
-TESHIS KOPOL|Tuzak şüphesi|70/73/20/37|0.96|5.78|0.49|8.97|0.09|44.97|0.55|-|dusen_bicak,nakit_kalitesi|
-TESHIS ISSEN|Tuzak şüphesi|56/100/48/36|0.86|5.75|0.24|14.66|0.04|63.43|-0.05|-|likidite,dusen_bicak,nakit_kalitesi,deger_tuzagi,veri|
-TESHIS MERCN|Tuzak şüphesi|58/60/46/34|1.00|8.34|0.53|9.05|0.06|66.15|0.08|0.56|nakit_kalitesi,spekulatif|
-TESHIS MNDRS|Tuzak şüphesi|69/100/20/45|0.86|28.44|0.11|-|0.00|25.08|-0.05|-|dusen_trend,deger_tuzagi,belirsiz_deger,veri|
+TESHIS CEMTS|Tuzak şüphesi|71/-/27/53|1.00|-|0.29|5.45|-0.02|18.76|0.00|14.14|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HLGYO|Tuzak şüphesi|70/100/20/55|0.86|-|0.16|11.55|0.18|29.73|0.65|-|dusen_trend,nakit_kalitesi,kar_sisme,belirsiz_deger,veri|
+TESHIS ASGYO|Tuzak şüphesi|65/-/41/60|0.94|-|0.17|-|0.22|0.00|-0.59|-|dusen_bicak,nakit_kalitesi,kar_sisme,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS LILAK|Tuzak şüphesi|63/54/39/51|1.00|14.05|0.52|3.81|0.04|11.26|-0.10|-0.83|dusen_bicak|
+TESHIS ARASE|Tuzak şüphesi|75/51/30/47|1.00|29.19|0.43|1.63|0.09|11.56|0.08|-0.66|dusen_bicak,belirsiz_deger,veri|
+TESHIS ARSAN|Tuzak şüphesi|87/85/27/40|0.86|9.62|0.37|41.95|0.04|1.18|2.17|-|kar_sisme,deger_tuzagi,spekulatif,veri|
+TESHIS KLKIM|Tuzak şüphesi|75/36/44/51|1.00|10.41|0.97|3.56|0.09|6.86|0.02|-0.14|dusen_bicak,veri|
+TESHIS GUBRF|Tuzak şüphesi|79/35/38/52|1.00|10.40|2.02|7.41|0.19|28.79|0.18|0.01|dusen_bicak,spekulatif|
+TESHIS MRGYO|Tuzak şüphesi|70/100/30/40|0.86|1.12|0.14|31.84|0.12|8.54|0.22|-|dusen_bicak,nakit_kalitesi,kar_sisme,asiri_iskonto,manipulasyon,veri|
+TESHIS ANGEN|Tuzak şüphesi|58/-/62/46|0.94|-|0.96|74.40|-0.09|36.16|0.04|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KOPOL|Tuzak şüphesi|70/75/20/37|0.96|5.71|0.49|8.97|0.09|44.97|0.55|-|dusen_bicak,nakit_kalitesi|
+TESHIS MERCN|Tuzak şüphesi|58/67/38/34|1.00|8.02|0.51|9.05|0.06|66.15|0.08|0.56|nakit_kalitesi,spekulatif|
+TESHIS TRCAS|Tuzak şüphesi|65/100/56/43|0.77|2.96|0.42|-|0.14|-|-|3.05|dusen_bicak,nakit_kalitesi,veri|
+TESHIS EGGUB|Tuzak şüphesi|71/48/28/50|1.00|9.44|0.66|3.22|0.07|11.27|-0.12|-0.80|dusen_bicak,spekulatif,veri|
+TESHIS ISSEN|Tuzak şüphesi|56/100/48/37|0.86|5.75|0.24|14.66|0.04|63.43|-0.05|-|likidite,dusen_bicak,nakit_kalitesi,deger_tuzagi,veri|
+TESHIS ENDAE|Tuzak şüphesi|72/-/40/46|0.94|-|0.17|10.01|-0.03|0.96|0.24|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS IZFAS|Tuzak şüphesi|69/-/44/45|0.94|-|3.22|-|-0.05|24.41|0.06|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MARBL|Tuzak şüphesi|75/44/38/38|1.00|58.17|0.57|6.43|0.01|42.47|0.20|3.64|likidite,belirsiz_deger|
+TESHIS MNDRS|Tuzak şüphesi|69/100/20/45|0.86|28.01|0.11|-|0.00|25.08|-0.05|-|dusen_trend,deger_tuzagi,belirsiz_deger,veri|
 TESHIS GENKM|Tuzak şüphesi|72/100/39/31|0.81|-|0.42|3.60|0.00|2.61|0.09|-|deger_tuzagi,manipulasyon,veri|
-TESHIS YBTAS|Tuzak şüphesi|74/47/51/36|0.96|9.93|1.32|7.10|0.05|0.09|0.05|-|likidite,dusen_bicak,spekulatif,veri|
-TESHIS ATATR|Tuzak şüphesi|62/100/20/39|0.90|3.19|0.42|-|0.13|10.29|-0.21|-0.62|kar_sisme,deger_tuzagi,manipulasyon,veri|
-TESHIS IZFAS|Tuzak şüphesi|68/-/43/45|0.94|-|3.36|-|-0.05|24.41|0.06|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS RALYH|Tuzak şüphesi|71/100/30/31|0.86|-|0.15|8.69|0.31|37.29|-0.68|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
-TESHIS EUREN|Tuzak şüphesi|60/-/38/46|1.00|-|0.33|8.34|-0.02|14.60|-0.04|-0.89|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MRGYO|Tuzak şüphesi|70/100/20/39|0.86|1.10|0.13|31.84|0.12|8.54|0.22|-|dusen_bicak,nakit_kalitesi,kar_sisme,asiri_iskonto,manipulasyon,veri|
-TESHIS AEFES|Tuzak şüphesi|67/36/31/64|1.00|9.47|0.58|6.78|0.06|36.43|-0.01|-0.36|dusen_bicak|
-TESHIS VAKKO|Tuzak şüphesi|76/-/20/40|1.00|-|0.57|6.95|-0.00|21.07|-0.05|445.18|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MARBL|Tuzak şüphesi|75/47/28/38|1.00|57.60|0.57|6.43|0.01|42.47|0.20|3.64|likidite,belirsiz_deger|
+TESHIS YBTAS|Tuzak şüphesi|74/48/51/36|0.96|9.78|1.30|7.10|0.05|0.09|0.05|-|likidite,dusen_bicak,spekulatif,veri|
+TESHIS MAVI|Tuzak şüphesi|85/28/36/66|0.96|9.64|1.29|2.18|0.13|40.98|0.23|-|dusen_bicak,belirsiz_deger|
+TESHIS PETKM|Tuzak şüphesi|56/-/51/54|0.94|-|0.47|-|-0.09|74.77|0.11|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS RALYH|Tuzak şüphesi|71/100/30/31|0.86|-|0.14|8.69|0.31|37.29|-0.68|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
+TESHIS ARFYE|Tuzak şüphesi|68/-/70/36|0.87|-|1.07|58.46|-0.03|13.25|0.53|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ATATR|Tuzak şüphesi|62/100/20/39|0.90|3.18|0.42|-|0.13|10.29|-0.21|-0.62|kar_sisme,deger_tuzagi,manipulasyon,veri|
+TESHIS EGEPO|Tuzak şüphesi|69/-/53/34|0.94|-|0.88|8.79|-0.05|2.48|0.23|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS IHGZT|Tuzak şüphesi|60/100/28/46|0.86|3.02|0.12|-|0.04|6.16|-0.14|-|nakit_kalitesi,deger_tuzagi,asiri_iskonto,veri|
+TESHIS TRENJ|Tuzak şüphesi|79/35/28/51|1.00|10.49|1.10|4.53|0.10|0.66|0.19|-0.49|dusen_bicak,belirsiz_deger|
+TESHIS EUREN|Tuzak şüphesi|60/-/38/46|1.00|-|0.32|8.34|-0.02|14.60|-0.04|-0.89|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS AEFES|Tuzak şüphesi|67/35/32/64|1.00|9.44|0.58|6.78|0.06|36.43|-0.01|-0.36|dusen_bicak|
+TESHIS BIGEN|Tuzak şüphesi|56/-/49/40|1.00|-|4.09|29.34|-0.00|90.31|-0.24|1.76|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS VAKKO|Tuzak şüphesi|76/-/20/40|1.00|-|0.56|6.95|-0.00|21.07|-0.05|445.18|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DOAS|Tuzak şüphesi|58/55/23/66|0.96|8.44|0.29|9.86|0.03|42.75|-0.35|-|dusen_bicak,veri|
 TESHIS KATMR|Tuzak şüphesi|55/100/20/56|0.86|6.48|0.20|15.96|0.03|22.98|-0.68|-|nakit_kalitesi,deger_tuzagi|
-TESHIS BMSTL|Tuzak şüphesi|65/-/32/43|1.00|-|5.73|49.80|-0.03|34.58|0.45|0.17|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS PSGYO|Tuzak şüphesi|74/100/12/40|0.86|2.65|0.17|-|0.07|49.39|4.35|-|nakit_kalitesi,kar_sisme,manipulasyon,veri|
+TESHIS PSGYO|Tuzak şüphesi|74/100/12/40|0.86|2.60|0.17|-|0.07|49.39|4.35|-|nakit_kalitesi,kar_sisme,manipulasyon,veri|
+TESHIS BMSTL|Tuzak şüphesi|66/-/32/43|1.00|-|5.65|49.80|-0.03|34.58|0.45|0.17|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS BOSSA|Tuzak şüphesi|67/-/41/45|0.94|-|0.44|20.49|-0.01|18.66|-0.06|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS INFO|Tuzak şüphesi|76/100/35/31|0.79|1.43|0.38|-|0.27|103.46|1.27|-|asiri_iskonto,manipulasyon|
-TESHIS BLCYT|Tuzak şüphesi|71/94/28/32|0.86|18.95|0.24|-|0.01|0.01|-0.23|-|deger_tuzagi,belirsiz_deger,manipulasyon,veri|
-TESHIS EGEPO|Tuzak şüphesi|69/-/49/34|0.94|-|0.85|8.79|-0.05|2.48|0.23|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BIGEN|Tuzak şüphesi|56/-/45/40|1.00|-|4.24|29.34|-0.00|90.31|-0.24|1.76|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AGYO|Tuzak şüphesi|65/-/44/40|0.94|-|0.21|12.95|-0.03|0.00|-0.08|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ENDAE|Tuzak şüphesi|72/-/30/45|0.94|-|0.16|10.01|-0.03|0.96|0.24|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MERIT|Tuzak şüphesi|57/100/40/34|0.82|6.67|0.14|-|0.02|-|-0.15|-0.94|dusen_bicak,kar_sisme,deger_tuzagi|
-TESHIS PEKGY|Tuzak şüphesi|55/100/38/30|0.86|2.95|0.42|-|0.14|116.67|-0.93|-|dusen_bicak,nakit_kalitesi,manipulasyon,veri|
-TESHIS ASGYO|Tuzak şüphesi|65/-/22/60|0.94|-|0.17|-|0.22|0.00|-0.59|-|dusen_bicak,nakit_kalitesi,kar_sisme,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS PETKM|Tuzak şüphesi|56/-/39/54|0.94|-|0.47|-|-0.09|74.77|0.11|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS IHGZT|Tuzak şüphesi|60/100/12/46|0.86|3.02|0.12|-|0.04|6.16|-0.14|-|nakit_kalitesi,deger_tuzagi,asiri_iskonto,veri|
-TESHIS MEDTR|Tuzak şüphesi|61/76/19/48|0.90|-|0.54|4.47|0.00|0.69|-0.05|-0.73|likidite,deger_tuzagi,veri|
-TESHIS GEDZA|Tuzak şüphesi|60/60/20/33|1.00|29.95|0.53|2.13|0.02|0.21|0.02|0.31|likidite,dusen_bicak,nakit_kalitesi,belirsiz_deger,veri|
-TESHIS NETCD|Tuzak şüphesi|92/0/48/45|1.00|11.96|4.07|8.62|0.31|0.99|0.26|0.88|kar_sisme,belirsiz_deger,manipulasyon,veri|
-TESHIS VRGYO|Tuzak şüphesi|69/-/30/43|0.94|-|0.11|35.40|-0.17|33.91|0.63|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ALKIM|Tuzak şüphesi|58/-/42/43|0.94|-|0.62|10.86|-0.09|14.81|-0.02|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ARDYZ|Tuzak şüphesi|82/0/60/45|1.00|19.22|2.44|4.84|0.13|27.34|0.45|1.44|belirsiz_deger,manipulasyon|
-TESHIS EDATA|Tuzak şüphesi|60/-/30/39|1.00|-|1.31|-|-0.09|1.72|0.32|66.39|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS LYDHO|Tuzak şüphesi|64/-/31/45|0.94|-|0.60|4.56|-0.21|0.01|0.15|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ODINE|Tuzak şüphesi|57/-/40/45|0.94|-|2.07|-|-0.05|5.51|-0.54|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS AKFIS|Tuzak şüphesi|83/0/47/55|1.00|32.03|1.33|3.38|0.04|52.02|0.14|50.35|belirsiz_deger,manipulasyon,veri|
-TESHIS AKMGY|Tuzak şüphesi|79/23/34/38|1.00|7.97|0.54|8.71|0.07|0.02|-0.08|0.10|likidite,kar_sisme|
-TESHIS FRMPL|Tuzak şüphesi|74/29/38/32|1.00|11.83|0.62|3.83|0.05|15.27|-0.09|0.66|manipulasyon|
-TESHIS IEYHO|Tuzak şüphesi|56/-/39/45|0.94|-|1.86|-|-0.47|0.01|-0.97|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS FRIGO|Tuzak şüphesi|60/-/40/38|0.94|-|1.15|-|-0.08|31.79|0.16|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS FADE|Tuzak şüphesi|70/38/34/41|0.96|9.37|0.28|7.91|0.03|6.17|-0.22|-|dusen_bicak|
-TESHIS FZLGY|Tuzak şüphesi|56/-/38/45|0.94|-|1.34|-|-0.20|26.12|56.52|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS LUKSK|Tuzak şüphesi|74/-/28/32|0.94|-|0.61|22.76|-0.04|3.72|0.14|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TABGD|Tuzak şüphesi|70/0/50/65|1.00|17.34|1.49|7.13|0.09|29.63|0.05|-0.49|dusen_bicak|
-TESHIS ERBOS|Tuzak şüphesi|58/-/22/44|1.00|-|0.36|4.96|-0.02|31.49|-0.13|-0.54|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS REEDR|Tuzak şüphesi|63/-/30/41|0.94|-|0.23|2.39|-0.10|6.27|-0.65|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS FORMT|Tuzak şüphesi|60/-/30/44|0.94|-|0.30|13.23|-0.03|7.54|0.10|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MGROS|Tuzak şüphesi|68/0/43/70|1.00|13.07|0.71|5.77|0.05|38.85|0.03|0.33|dusen_bicak|
-TESHIS ARFYE|Tuzak şüphesi|68/-/42/35|0.87|-|1.00|58.46|-0.03|13.25|0.53|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS INFO|Tuzak şüphesi|75/100/35/31|0.79|1.42|0.38|-|0.27|114.95|1.34|-|asiri_iskonto,manipulasyon|
+TESHIS SEGMN|Tuzak şüphesi|68/55/20/41|1.00|38.84|0.41|6.20|0.01|0.75|-0.01|-0.10|belirsiz_deger,manipulasyon|
+TESHIS BLCYT|Tuzak şüphesi|71/91/28/33|0.86|19.26|0.24|-|0.01|0.01|-0.23|-|deger_tuzagi,belirsiz_deger,manipulasyon,veri|
+TESHIS OZKGY|Tuzak şüphesi|59/-/23/58|1.00|-|0.18|-|-0.01|11.14|0.53|0.46|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS LYDHO|Tuzak şüphesi|65/-/41/45|0.94|-|0.65|4.56|-0.21|0.01|0.15|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS PEKGY|Tuzak şüphesi|55/100/38/31|0.86|2.91|0.41|-|0.14|116.67|-0.93|-|dusen_bicak,nakit_kalitesi,manipulasyon,veri|
+TESHIS MEDTR|Tuzak şüphesi|61/77/22/48|0.90|-|0.53|4.47|0.00|0.69|-0.05|-0.73|likidite,deger_tuzagi,veri|
+TESHIS AGYO|Tuzak şüphesi|65/-/43/40|0.94|-|0.21|12.95|-0.03|0.00|-0.08|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MOPAS|Tuzak şüphesi|69/41/28/45|1.00|11.57|0.55|1.57|0.05|28.33|-0.07|-0.37|dusen_bicak,belirsiz_deger,spekulatif|
+TESHIS SUNTK|Tuzak şüphesi|70/45/30/34|1.00|8.90|0.56|4.06|0.06|26.48|-0.07|-0.26|dusen_bicak,manipulasyon|
+TESHIS FRIGO|Tuzak şüphesi|60/-/46/39|0.94|-|1.23|-|-0.08|31.79|0.16|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS VRGYO|Tuzak şüphesi|69/-/30/43|0.94|-|0.10|35.40|-0.17|33.91|0.63|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS GEDZA|Tuzak şüphesi|60/58/20/33|1.00|30.17|0.54|2.13|0.02|0.21|0.02|0.31|likidite,dusen_bicak,nakit_kalitesi,belirsiz_deger,veri|
+TESHIS EDATA|Tuzak şüphesi|60/-/31/39|1.00|-|1.33|-|-0.09|1.72|0.32|66.39|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS FRMPL|Tuzak şüphesi|74/32/38/32|1.00|11.65|0.61|3.83|0.05|15.27|-0.09|0.66|manipulasyon|
+TESHIS ODINE|Tuzak şüphesi|57/-/40/45|0.94|-|2.01|-|-0.05|5.51|-0.54|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS IEYHO|Tuzak şüphesi|56/-/40/45|0.94|-|1.99|-|-0.47|0.01|-0.97|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS TABGD|Tuzak şüphesi|70/0/52/66|1.00|17.59|1.51|7.13|0.09|29.63|0.05|-0.49|dusen_bicak|
+TESHIS FADE|Tuzak şüphesi|70/38/35/41|0.96|9.33|0.28|7.91|0.03|6.17|-0.22|-|dusen_bicak|
+TESHIS KTSKR|Tuzak şüphesi|74/-/31/30|0.94|-|0.27|-|-0.02|1.42|15.12|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AKMGY|Tuzak şüphesi|79/20/34/38|1.00|7.95|0.54|8.71|0.07|0.02|-0.08|0.10|likidite,kar_sisme|
+TESHIS FZLGY|Tuzak şüphesi|56/-/38/45|0.94|-|1.33|-|-0.20|26.12|56.52|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ZRGYO|Tuzak şüphesi|73/0/51/61|1.00|11.79|0.74|37.03|0.06|12.89|0.52|-0.14|dusen_bicak,kar_sisme,belirsiz_deger|
+TESHIS MERIT|Tuzak şüphesi|57/100/20/34|0.82|6.48|0.14|-|0.02|-|-0.15|-0.94|dusen_bicak,kar_sisme,deger_tuzagi|
+TESHIS REEDR|Tuzak şüphesi|63/-/31/41|0.94|-|0.22|2.39|-0.10|6.27|-0.65|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ARDYZ|Tuzak şüphesi|82/0/49/45|1.00|18.83|2.39|4.84|0.13|27.34|0.45|1.44|belirsiz_deger,manipulasyon|
+TESHIS FORMT|Tuzak şüphesi|60/-/30/44|0.94|-|0.31|13.23|-0.03|7.54|0.10|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MGROS|Tuzak şüphesi|68/0/44/70|1.00|13.01|0.71|5.77|0.05|38.85|0.03|0.33|dusen_bicak|
+TESHIS HTTBT|Tuzak şüphesi|83/0/35/54|1.00|15.87|1.80|12.60|0.11|7.91|0.29|0.11|dusen_bicak|
+TESHIS AKFIS|Tuzak şüphesi|83/0/34/55|1.00|30.45|1.26|3.38|0.04|52.02|0.14|50.35|belirsiz_deger,manipulasyon,veri|
+TESHIS DMRGD|Tuzak şüphesi|72/0/61/45|1.00|77.12|5.71|72.81|0.07|3.18|0.11|-0.93|asiri_pahali,manipulasyon|
+TESHIS PARSN|Tuzak şüphesi|56/-/29/47|0.94|-|0.21|-|-0.06|40.51|0.32|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS DERHL|Tuzak şüphesi|55/-/40/38|0.94|-|0.33|7.65|-0.01|72.32|0.16|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS HTTBT|Tuzak şüphesi|83/0/33/54|1.00|15.83|1.79|12.60|0.11|7.91|0.29|0.11|dusen_bicak|
-TESHIS AHSGY|Tuzak şüphesi|57/43/28/34|1.00|1.49|0.42|23.06|0.28|0.00|-0.67|-0.93|nakit_kalitesi,kar_sisme,belirsiz_deger,manipulasyon|
-TESHIS EMKEL|Tuzak şüphesi|62/-/30/38|0.94|-|0.69|3.79|-0.24|48.28|0.57|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ZRGYO|Tuzak şüphesi|72/0/41/60|1.00|11.72|0.74|37.03|0.06|12.89|0.52|-0.14|dusen_bicak,kar_sisme,belirsiz_deger|
-TESHIS DMRGD|Tuzak şüphesi|72/0/57/45|1.00|71.78|5.31|72.81|0.07|3.18|0.11|-0.93|asiri_pahali,manipulasyon|
-TESHIS KLRHO|Tuzak şüphesi|72/39/12/45|0.96|13.84|0.58|3.06|0.04|8.90|0.69|-|nakit_kalitesi,manipulasyon|
-TESHIS RYGYO|Tuzak şüphesi|64/0/56/56|1.00|2.93|0.85|29.70|0.29|15.45|-0.16|2.59|nakit_kalitesi,kar_sisme,belirsiz_deger,veri|
-TESHIS AKYHO|Tuzak şüphesi|73/-/20/32|0.94|-|0.49|15.23|-0.06|0.43|4.54|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GESAN|Tuzak şüphesi|57/33/28/45|1.00|10.34|0.63|5.74|0.06|32.59|0.15|-1.00|dusen_bicak,nakit_kalitesi,manipulasyon|
-TESHIS YKSLN|Tuzak şüphesi|72/-/20/33|0.94|-|0.66|4.13|-0.06|54.55|0.25|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS PARSN|Tuzak şüphesi|56/-/25/47|0.94|-|0.21|-|-0.06|40.51|0.32|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KCAER|Tuzak şüphesi|74/0/39/52|1.00|20.27|1.12|6.83|0.06|55.39|-0.01|5.30|dusen_bicak|
-TESHIS KRONT|Tuzak şüphesi|80/0/60/40|0.96|21.70|3.42|21.41|0.16|9.45|0.26|-|asiri_pahali,manipulasyon|
-TESHIS GEREL|Tuzak şüphesi|58/21/40/43|1.00|10.90|1.63|7.54|0.15|57.14|0.12|-0.99|nakit_kalitesi,manipulasyon,veri|
-TESHIS VSNMD|Tuzak şüphesi|61/-/30/33|0.94|-|0.70|45.63|-0.05|2.56|-0.08|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ADESE|Tuzak şüphesi|60/-/20/44|0.94|-|0.13|51.55|-0.01|2.47|-0.26|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ADESE|Tuzak şüphesi|60/-/28/44|0.94|-|0.13|51.55|-0.01|2.47|-0.26|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ALKIM|Tuzak şüphesi|58/-/30/43|0.94|-|0.60|10.86|-0.09|14.81|-0.02|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS NETCD|Tuzak şüphesi|92/0/28/45|1.00|12.25|3.99|8.62|0.31|0.99|0.26|0.88|kar_sisme,belirsiz_deger,manipulasyon,veri|
+TESHIS LUKSK|Tuzak şüphesi|74/-/20/33|0.94|-|0.60|22.76|-0.04|3.72|0.14|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS AKYHO|Tuzak şüphesi|73/-/20/32|0.94|-|0.48|15.23|-0.06|0.43|4.54|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS YKSLN|Tuzak şüphesi|72/-/20/33|0.94|-|0.64|4.13|-0.06|54.55|0.25|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS RYGYO|Tuzak şüphesi|64/0/54/56|1.00|2.86|0.83|29.70|0.29|15.45|-0.16|2.59|nakit_kalitesi,kar_sisme,belirsiz_deger,veri|
+TESHIS ESCAR|Tuzak şüphesi|61/-/30/35|0.94|-|0.62|-|-0.23|36.32|0.07|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KLRHO|Tuzak şüphesi|72/37/12/45|0.96|13.80|0.58|3.06|0.04|8.90|0.69|-|nakit_kalitesi,belirsiz_deger,manipulasyon|
+TESHIS ERBOS|Tuzak şüphesi|58/-/12/44|1.00|-|0.35|4.96|-0.02|31.49|-0.13|-0.54|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KRONT|Tuzak şüphesi|80/0/60/40|0.96|21.69|3.42|21.41|0.16|9.45|0.26|-|asiri_pahali,manipulasyon|
+TESHIS RYSAS|Tuzak şüphesi|61/0/64/47|1.00|13.55|1.67|12.54|0.12|44.62|-0.06|0.11|nakit_kalitesi,spekulatif|
+TESHIS GRTHO|Tuzak şüphesi|77/14/38/44|0.96|3.80|0.62|14.56|0.16|8.42|-0.18|-|belirsiz_deger,manipulasyon,veri|
+TESHIS AHSGY|Tuzak şüphesi|57/36/28/34|1.00|1.53|0.43|23.06|0.28|0.00|-0.67|-0.93|nakit_kalitesi,kar_sisme,belirsiz_deger,manipulasyon,veri|
 TESHIS BAGFS|Tuzak şüphesi|59/-/30/35|0.94|-|0.20|20.99|-0.02|76.52|0.43|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MCARD|Tuzak şüphesi|77/0/53/45|0.95|13.95|2.90|7.22|0.21|17.86|0.43|-0.67|manipulasyon|
-TESHIS CEMZY|Tuzak şüphesi|59/-/22/42|0.94|-|3.45|25.32|-0.14|11.65|-0.16|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KBORU|Tuzak şüphesi|68/28/20/36|1.00|11.08|0.89|6.79|0.08|90.09|0.93|11.06|nakit_kalitesi,manipulasyon|
-TESHIS DOFER|Tuzak şüphesi|65/-/20/36|0.94|-|0.50|5.86|-0.02|18.83|0.20|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KLGYO|Tuzak şüphesi|58/-/22/44|0.94|-|0.14|19.98|-0.02|4.82|2.88|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MCARD|Tuzak şüphesi|77/0/50/45|0.95|13.66|2.83|7.22|0.21|17.86|0.43|-0.67|manipulasyon|
+TESHIS TRALT|Tuzak şüphesi|82/0/29/47|1.00|20.43|1.93|8.99|0.10|0.71|0.18|-0.30|dusen_bicak|
+TESHIS EMKEL|Tuzak şüphesi|62/-/21/38|0.94|-|0.64|3.79|-0.24|48.28|0.57|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS GENTS|Tuzak şüphesi|64/-/20/37|0.94|-|0.43|5.11|-0.01|17.66|-0.17|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KLGYO|Tuzak şüphesi|58/-/20/43|0.94|-|0.14|19.98|-0.02|4.82|2.88|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GRTHO|Tuzak şüphesi|77/11/38/43|0.96|3.81|0.63|14.56|0.16|8.42|-0.18|-|belirsiz_deger,manipulasyon,veri|
-TESHIS BRYAT|Tuzak şüphesi|64/45/42/48|0.77|7.25|0.95|-|0.13|-|-|-0.52|nakit_kalitesi,kar_sisme|
-TESHIS TRMET|Tuzak şüphesi|76/0/30/50|1.00|18.32|1.27|5.08|0.07|0.78|0.19|-0.61|dusen_bicak,veri|
-TESHIS POLTK|Tuzak şüphesi|64/-/20/33|0.94|-|-|-|-0.19|32.58|0.22|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
-TESHIS TOASO|Tuzak şüphesi|58/0/50/55|1.00|9.20|2.00|20.80|0.22|95.69|-0.26|1.76|nakit_kalitesi,asiri_pahali,belirsiz_deger|
-TESHIS VBTYZ|Tuzak şüphesi|87/0/48/32|0.96|12.67|1.78|3.55|0.14|61.81|0.90|-|dusen_bicak,belirsiz_deger,spekulatif,veri|
-TESHIS ESCAR|Tuzak şüphesi|61/-/20/35|0.94|-|0.59|-|-0.23|36.32|0.07|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CMENT|Tuzak şüphesi|64/0/55/39|1.00|30.34|1.16|16.47|0.04|1.50|-0.06|-0.72|likidite,asiri_pahali|
-TESHIS ONCSM|Tuzak şüphesi|85/0/20/42|1.00|24.32|3.62|6.79|0.15|26.22|0.51|0.28|asiri_pahali,belirsiz_deger,manipulasyon|
-TESHIS CVKMD|Tuzak şüphesi|78/0/43/45|0.96|23.64|2.55|15.74|0.11|30.32|1.88|-|dusen_bicak,asiri_pahali,spekulatif|
-TESHIS TGSAS|Tuzak şüphesi|78/0/30/43|1.00|21.01|3.21|8.15|0.15|3.44|-0.02|18.18|kar_sisme,belirsiz_deger,manipulasyon,veri|
-TESHIS ORZAX|Tuzak şüphesi|81/0/62/42|0.90|33.02|4.42|7.69|0.13|64.53|0.22|0.12|asiri_pahali,belirsiz_deger,manipulasyon,veri|
-TESHIS HALKB|Tuzak şüphesi|61/0/65/37|0.86|8.15|1.09|-|0.13|-|0.68|0.09|dusen_bicak,spekulatif|
-TESHIS RYSAS|Tuzak şüphesi|61/0/47/47|1.00|13.34|1.64|12.54|0.12|44.62|-0.06|0.11|nakit_kalitesi,spekulatif|
-TESHIS TNZTP|Tuzak şüphesi|59/23/20/44|1.00|15.77|0.66|6.13|0.04|16.98|-0.10|-0.51|dusen_bicak,nakit_kalitesi|
-TESHIS BASCM|Tuzak şüphesi|76/3/28/39|1.00|14.44|0.69|5.56|0.02|7.88|0.32|14.86|likidite,dusen_bicak,veri|
-TESHIS ELITE|Tuzak şüphesi|74/0/32/42|1.00|19.50|0.76|3.72|0.04|10.19|-0.07|1.15|likidite,belirsiz_deger|
-TESHIS GLRMK|Tuzak şüphesi|60/0/45/48|1.00|12.81|1.24|8.83|0.10|69.03|0.23|-0.68|nakit_kalitesi,spekulatif|
-TESHIS EKDMR|Tuzak şüphesi|62/13/50/38|0.94|11.84|0.33|9.63|0.03|25.26|0.28|1.25|nakit_kalitesi,spekulatif|
-TESHIS SELEC|Tuzak şüphesi|60/0/60/45|0.96|24.99|1.66|6.43|0.07|14.79|0.10|-|nakit_kalitesi,asiri_pahali,manipulasyon|
-TESHIS EUPWR|Tuzak şüphesi|66/0/38/45|1.00|23.91|1.31|8.00|0.06|24.00|-0.12|-0.54|dusen_bicak,manipulasyon|
-TESHIS AKCNS|Tuzak şüphesi|72/0/20/52|1.00|29.01|0.88|9.00|0.03|14.19|0.04|0.46|dusen_bicak,spekulatif|
-TESHIS DNISI|Tuzak şüphesi|86/0/30/39|0.96|23.16|0.93|19.39|0.04|6.79|0.22|-|likidite,dusen_bicak,asiri_pahali|
-TESHIS PASEU|Tuzak şüphesi|68/0/30/45|0.90|13.38|3.35|-|0.25|43.44|0.19|-0.48|nakit_kalitesi,kar_sisme,belirsiz_deger,manipulasyon,veri|
-TESHIS INTEM|Tuzak şüphesi|80/0/26/30|1.00|20.21|2.06|6.12|0.10|8.05|0.21|4.02|belirsiz_deger,manipulasyon|
-TESHIS ASTOR|Tuzak şüphesi|83/0/22/45|0.96|28.26|2.94|9.64|0.10|19.52|0.33|-|asiri_pahali,manipulasyon|
-TESHIS PAHOL|Tuzak şüphesi|65/-/20/38|0.82|-|0.26|2.67|-0.01|-|0.63|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS KARSN|Tuzak şüphesi|60/22/20/39|0.96|18.31|0.63|6.29|0.03|93.84|-0.18|-|dusen_bicak,manipulasyon|
-TESHIS DOFRB|Tuzak şüphesi|63/0/30/44|1.00|25.14|3.01|22.27|0.12|45.85|-0.01|-0.45|nakit_kalitesi,asiri_pahali,manipulasyon|
-TESHIS GENIL|Tuzak şüphesi|62/0/30/45|1.00|16.29|1.34|7.04|0.08|40.58|-0.18|-0.57|manipulasyon|
-TESHIS ISKPL|Tuzak şüphesi|70/0/20/40|1.00|6.75|0.94|10.61|0.09|64.27|0.38|-0.25|manipulasyon,veri|
-TESHIS UCAYM|Tuzak şüphesi|60/0/40/34|1.00|30.95|0.87|3.17|0.03|12.02|0.19|-0.61|nakit_kalitesi,belirsiz_deger,manipulasyon|
-TESHIS ALFAS|Tuzak şüphesi|77/0/21/43|0.96|20.70|0.98|14.69|0.05|49.13|0.58|-|dusen_bicak,spekulatif|
-TESHIS KORDS|Tuzak şüphesi|68/0/38/36|0.86|56.63|0.37|10.80|0.01|75.60|0.23|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
-TESHIS SARKY|Tuzak şüphesi|62/0/35/33|1.00|35.58|1.33|13.11|0.01|96.74|0.26|-0.20|asiri_pahali,manipulasyon,veri|
-TESHIS ARMGD|Tuzak şüphesi|58/0/50/37|0.96|4.54|1.20|10.49|0.27|121.95|-0.26|-|dusen_bicak,nakit_kalitesi,belirsiz_deger,manipulasyon|
+TESHIS GESAN|Tuzak şüphesi|57/32/20/45|1.00|10.21|0.62|5.74|0.06|32.59|0.15|-1.00|dusen_bicak,nakit_kalitesi,manipulasyon|
+TESHIS CEMZY|Tuzak şüphesi|59/-/20/42|0.94|-|3.36|25.32|-0.14|11.65|-0.16|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KBORU|Tuzak şüphesi|68/26/20/36|1.00|10.91|0.87|6.79|0.08|90.09|0.93|11.06|nakit_kalitesi,manipulasyon|
+TESHIS BASCM|Tuzak şüphesi|76/9/28/39|1.00|13.97|0.67|5.56|0.02|7.88|0.32|14.86|likidite,dusen_bicak,veri|
+TESHIS BRYAT|Tuzak şüphesi|64/45/42/48|0.77|7.13|0.94|-|0.13|-|-|-0.52|nakit_kalitesi,kar_sisme|
+TESHIS POLTK|Tuzak şüphesi|64/-/20/34|0.94|-|-|-|-0.19|32.58|0.22|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS TRMET|Tuzak şüphesi|76/0/29/50|1.00|17.98|1.25|5.08|0.07|0.78|0.19|-0.61|dusen_bicak,veri|
+TESHIS TOASO|Tuzak şüphesi|58/0/50/55|1.00|9.21|2.00|20.80|0.22|95.69|-0.26|1.76|nakit_kalitesi,asiri_pahali,belirsiz_deger|
+TESHIS CVKMD|Tuzak şüphesi|78/0/45/45|0.96|23.46|2.53|15.74|0.11|30.32|1.88|-|dusen_bicak,asiri_pahali,spekulatif|
+TESHIS KCAER|Tuzak şüphesi|74/0/28/53|1.00|20.04|1.10|6.83|0.06|55.39|-0.01|5.30|dusen_bicak|
+TESHIS GEREL|Tuzak şüphesi|58/20/30/43|1.00|10.78|1.61|7.54|0.15|57.14|0.12|-0.99|nakit_kalitesi,manipulasyon,veri|
+TESHIS ORZAX|Tuzak şüphesi|81/0/63/42|0.90|32.81|4.39|7.69|0.13|64.53|0.22|0.12|asiri_pahali,belirsiz_deger,manipulasyon,veri|
+TESHIS ONCSM|Tuzak şüphesi|85/0/20/42|1.00|24.61|3.66|6.79|0.15|26.22|0.51|0.28|asiri_pahali,belirsiz_deger,manipulasyon|
+TESHIS TGSAS|Tuzak şüphesi|78/0/30/43|1.00|21.84|3.34|8.15|0.15|3.44|-0.02|18.18|kar_sisme,belirsiz_deger,manipulasyon,veri|
+TESHIS TNZTP|Tuzak şüphesi|59/12/38/44|1.00|16.50|0.69|6.13|0.04|16.98|-0.10|-0.51|dusen_bicak,nakit_kalitesi|
+TESHIS DOFER|Tuzak şüphesi|65/-/12/36|0.94|-|0.50|5.86|-0.02|18.83|0.20|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS VSNMD|Tuzak şüphesi|61/-/20/33|0.94|-|0.69|45.63|-0.05|2.56|-0.08|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HALKB|Tuzak şüphesi|61/0/65/37|0.86|8.09|1.09|-|0.13|-|0.68|0.09|dusen_bicak,spekulatif|
+TESHIS ELITE|Tuzak şüphesi|74/0/33/42|1.00|19.54|0.77|3.72|0.04|10.19|-0.07|1.15|likidite|
+TESHIS GLRMK|Tuzak şüphesi|60/0/45/48|1.00|12.77|1.23|8.83|0.10|69.03|0.23|-0.68|nakit_kalitesi,spekulatif|
+TESHIS EUPWR|Tuzak şüphesi|66/0/38/45|1.00|22.86|1.25|8.00|0.06|24.00|-0.12|-0.54|dusen_bicak,manipulasyon|
+TESHIS VBTYZ|Tuzak şüphesi|87/0/38/32|0.96|12.41|1.74|3.55|0.14|61.81|0.90|-|dusen_bicak,belirsiz_deger,spekulatif,veri|
+TESHIS SELEC|Tuzak şüphesi|60/0/60/45|0.96|24.68|1.64|6.43|0.07|14.79|0.10|-|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS ASTOR|Tuzak şüphesi|83/0/30/45|0.96|29.55|3.07|9.64|0.10|19.52|0.33|-|asiri_pahali,manipulasyon|
+TESHIS AKCNS|Tuzak şüphesi|72/0/20/53|1.00|29.04|0.88|9.00|0.03|14.19|0.04|0.46|dusen_bicak,spekulatif|
+TESHIS DNISI|Tuzak şüphesi|86/0/30/39|0.96|22.93|0.92|19.39|0.04|6.79|0.22|-|likidite,dusen_bicak,asiri_pahali|
+TESHIS EKDMR|Tuzak şüphesi|62/10/50/38|0.94|11.71|0.33|9.63|0.03|25.26|0.28|1.25|nakit_kalitesi,spekulatif|
+TESHIS PASEU|Tuzak şüphesi|68/0/30/45|0.90|12.92|3.23|-|0.25|43.44|0.19|-0.48|nakit_kalitesi,kar_sisme,belirsiz_deger,manipulasyon,veri|
+TESHIS CMENT|Tuzak şüphesi|64/0/38/39|1.00|29.52|1.12|16.47|0.04|1.50|-0.06|-0.72|likidite,asiri_pahali|
+TESHIS INTEM|Tuzak şüphesi|80/0/19/30|1.00|20.03|2.04|6.12|0.10|8.05|0.21|4.02|belirsiz_deger,manipulasyon|
+TESHIS PAHOL|Tuzak şüphesi|65/-/20/38|0.82|-|0.25|2.67|-0.01|-|0.63|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KARSN|Tuzak şüphesi|60/21/20/40|0.96|18.16|0.62|6.29|0.03|93.84|-0.18|-|dusen_bicak,manipulasyon|
+TESHIS DOFRB|Tuzak şüphesi|63/0/30/44|1.00|24.88|2.98|22.27|0.12|45.85|-0.01|-0.45|nakit_kalitesi,asiri_pahali,manipulasyon|
+TESHIS GENIL|Tuzak şüphesi|62/0/30/45|1.00|15.62|1.29|7.04|0.08|40.58|-0.18|-0.57|manipulasyon|
+TESHIS ISKPL|Tuzak şüphesi|70/0/20/41|1.00|6.87|0.96|10.61|0.09|64.27|0.38|-0.25|manipulasyon,veri|
+TESHIS UCAYM|Tuzak şüphesi|60/0/41/35|1.00|30.91|0.86|3.17|0.03|12.02|0.19|-0.61|nakit_kalitesi,belirsiz_deger,manipulasyon|
+TESHIS ALFAS|Tuzak şüphesi|77/0/22/43|0.96|20.85|0.98|14.69|0.05|49.13|0.58|-|dusen_bicak,spekulatif|
+TESHIS SARKY|Tuzak şüphesi|62/0/36/33|1.00|36.43|1.32|13.11|0.01|96.74|0.26|-0.20|asiri_pahali,manipulasyon,veri|
+TESHIS KORDS|Tuzak şüphesi|68/0/38/37|0.86|56.36|0.37|10.80|0.01|75.60|0.23|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
+TESHIS ARMGD|Tuzak şüphesi|58/0/50/37|0.96|4.61|1.22|10.49|0.27|121.95|-0.26|-|dusen_bicak,nakit_kalitesi,belirsiz_deger,manipulasyon|
 TESHIS CGCAM|Tuzak şüphesi|65/0/30/43|0.86|-|0.51|22.05|0.00|7.16|-0.16|-|manipulasyon,veri|
-TESHIS CEOEM|Tuzak şüphesi|62/0/40/36|0.86|-|1.16|39.72|0.00|0.13|-0.62|-|dusen_bicak,spekulatif,veri|
-TESHIS PSDTC|Tuzak şüphesi|61/0/31/33|1.00|23.37|1.55|2.46|0.07|51.49|-0.24|-0.85|manipulasyon,veri|
-TESHIS SVGYO|Tuzak şüphesi|58/0/38/42|0.86|49.73|0.61|-|0.01|0.03|-0.23|-|nakit_kalitesi,kar_sisme,belirsiz_deger,manipulasyon,veri|
-TESHIS DGATE|Tuzak şüphesi|60/0/30/34|1.00|15.50|1.86|1.29|0.12|10.98|-0.12|178.43|dusen_bicak,nakit_kalitesi,belirsiz_deger,manipulasyon,veri|
-TESHIS UFUK|Tuzak şüphesi|60/0/40/45|0.82|31.12|0.90|-|0.03|0.00|-|-|dusen_bicak,nakit_kalitesi,asiri_pahali,manipulasyon,veri|
-TESHIS TRALT|Tuzak şüphesi|80/0/38/34|0.86|20.89|1.98|9.03|0.10|-|0.67|-0.04|dusen_bicak|
-TESHIS BIGTK|Tuzak şüphesi|58/0/30/41|0.96|15.71|0.83|8.38|0.05|4.53|-0.37|-|manipulasyon,veri|
-TESHIS EMPAE|Tuzak şüphesi|88/0/38/42|0.75|44.00|2.70|10.47|-|6.66|0.49|-|asiri_pahali,manipulasyon|Kalite verisi eksik (kapsam %49)
-TESHIS DSTKF|Tuzak şüphesi|70/0/38/31|0.79|6.52|2.15|5.12|0.33|209.81|0.01|-|dusen_bicak,manipulasyon,veri|
-TESHIS YAPRK|Tuzak şüphesi|64/0/27/32|0.86|57.90|1.85|-|0.03|9.71|-0.13|-|nakit_kalitesi,asiri_pahali,manipulasyon,veri|
-TESHIS MEYSU|Tuzak şüphesi|60/0/20/36|0.96|11.56|1.19|10.79|0.06|22.39|-0.12|-|manipulasyon|
-TESHIS TURGG|Tuzak şüphesi|63/0/23/34|0.82|17.27|0.98|-|0.06|0.03|-|-|nakit_kalitesi,spekulatif,veri|
-TESHIS LIDFA|Uzak dur|70/100/54/30|0.86|2.02|0.67|18.21|0.33|400.92|0.55|-0.05|dusen_bicak|
-TESHIS ISBIR|Uzak dur|74/98/48/28|0.96|91.76|0.14|7.93|0.14|48.87|-0.15|-|likidite,dusen_bicak,belirsiz_deger,spekulatif,veri|
-TESHIS TRILC|Uzak dur|53/100/38/16|0.96|6.71|0.31|2.00|0.05|80.60|-0.56|-|likidite,dusen_bicak,deger_tuzagi,belirsiz_deger,manipulasyon|
-TESHIS KERVN|Uzak dur|67/100/32/20|0.96|1.43|0.59|1.85|0.83|19.59|-|-0.92|likidite,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
-TESHIS MSGYO|Uzak dur|54/100/35/14|0.87|83.48|0.30|5.05|0.00|-|-0.25|-|deger_tuzagi,belirsiz_deger,manipulasyon|
+TESHIS SVGYO|Tuzak şüphesi|58/0/38/42|0.86|51.10|0.63|-|0.01|0.03|-0.23|-|nakit_kalitesi,kar_sisme,asiri_pahali,belirsiz_deger,manipulasyon,veri|
+TESHIS DGATE|Tuzak şüphesi|60/0/30/34|1.00|15.40|1.85|1.29|0.12|10.98|-0.12|178.43|dusen_bicak,nakit_kalitesi,belirsiz_deger,manipulasyon,veri|
+TESHIS CEOEM|Tuzak şüphesi|62/0/33/36|0.86|-|1.18|39.72|0.00|0.13|-0.62|-|dusen_bicak,spekulatif,veri|
+TESHIS UFUK|Tuzak şüphesi|60/0/40/45|0.82|31.79|0.92|-|0.03|0.00|-|-|dusen_bicak,nakit_kalitesi,asiri_pahali,manipulasyon,veri|
+TESHIS PSDTC|Tuzak şüphesi|61/0/22/34|1.00|21.65|1.44|2.46|0.07|51.49|-0.24|-0.85|manipulasyon|
+TESHIS BIGTK|Tuzak şüphesi|58/0/30/41|0.96|16.25|0.85|8.38|0.05|4.53|-0.37|-|manipulasyon,veri|
+TESHIS EMPAE|Tuzak şüphesi|88/0/38/42|0.75|46.70|2.69|10.47|-|6.66|0.49|-|asiri_pahali,manipulasyon|Kalite verisi eksik (kapsam %49)
+TESHIS YAPRK|Tuzak şüphesi|64/0/29/32|0.86|56.91|1.82|-|0.03|9.71|-0.13|-|nakit_kalitesi,asiri_pahali,manipulasyon,veri|
+TESHIS DSTKF|Tuzak şüphesi|70/0/38/31|0.79|6.94|2.29|5.12|0.33|209.81|0.01|-|dusen_bicak,manipulasyon,veri|
+TESHIS MEYSU|Tuzak şüphesi|60/0/20/36|0.96|12.37|1.22|10.79|0.06|22.39|-0.12|-|manipulasyon|
+TESHIS TURGG|Tuzak şüphesi|63/0/22/34|0.82|16.93|0.96|-|0.06|0.03|-|-|nakit_kalitesi,spekulatif,veri|
+TESHIS ISBIR|Uzak dur|74/98/48/28|0.96|113.33|0.14|7.93|0.14|48.87|-0.15|-|likidite,dusen_bicak,belirsiz_deger,spekulatif,veri|
+TESHIS TRILC|Uzak dur|53/100/38/16|0.96|6.82|0.32|2.00|0.05|80.60|-0.56|-|likidite,dusen_bicak,deger_tuzagi,belirsiz_deger,manipulasyon|
+TESHIS KERVN|Uzak dur|67/100/32/20|0.96|1.41|0.59|1.85|0.83|19.59|-|-0.92|likidite,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
 TESHIS ESCOM|Uzak dur|67/100/38/21|0.87|1.26|0.43|0.69|0.34|-|497.13|-|dusen_bicak,nakit_kalitesi,kar_sisme,asiri_iskonto,belirsiz_deger,manipulasyon|
-TESHIS BRLSM|Uzak dur|54/-/51/30|0.94|-|1.16|16.81|-0.31|112.87|0.38|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MEPET|Uzak dur|60/-/41/20|1.00|-|0.32|2.26|-0.03|0.24|0.53|-0.01|likidite,dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ICBCT|Uzak dur|91/77/30/23|0.79|3.30|1.19|-|0.36|-|2.26|-|dusen_bicak,spekulatif|
+TESHIS MSGYO|Uzak dur|54/100/25/14|0.87|82.85|0.30|5.05|0.00|-|-0.25|-|deger_tuzagi,belirsiz_deger,manipulasyon|
+TESHIS MEPET|Uzak dur|60/-/42/21|1.00|-|0.32|2.26|-0.03|0.24|0.53|-0.01|likidite,dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ICBCT|Uzak dur|91/75/30/23|0.79|3.33|1.20|-|0.36|-|2.26|-|dusen_bicak,spekulatif|
 TESHIS TERA|Uzak dur|84/-/30/0|0.87|-|0.08|-|0.67|24.36|0.57|0.90|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Risk ver
-TESHIS ALVES|Uzak dur|59/100/38/1|0.87|5.21|0.17|2.35|0.03|-|0.36|-|likidite,dusen_bicak,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
-TESHIS HATEK|Uzak dur|37/100/20/18|0.96|2.76|0.19|7.06|0.07|98.60|-0.32|-|likidite,dusen_bicak,nakit_kalitesi,asiri_iskonto,spekulatif|
-TESHIS DGGYO|Uzak dur|55/-/45/26|1.00|-|0.40|11.37|-0.01|23.77|0.04|-0.62|likidite,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS TDGYO|Uzak dur|71/-/55/21|0.88|-|0.39|-|0.47|0.01|-|-|likidite,nakit_kalitesi,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KTSKR|Uzak dur|74/-/38/30|0.94|-|0.27|-|-0.02|1.42|15.12|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CONSE|Uzak dur|58/70/28/18|0.90|7.29|0.41|17.75|0.06|261.56|9.51|0.82|likidite,borc|
-TESHIS DERIM|Uzak dur|74/66/21/15|0.92|8.71|0.93|1.54|0.20|-|-0.10|4.03|likidite,dusen_bicak,belirsiz_deger,veri|
-TESHIS SMRTG|Uzak dur|46/57/38/26|0.96|13.54|0.76|6.31|0.06|170.82|0.18|-|nakit_kalitesi,borc_uyari,manipulasyon|
-TESHIS ATEKS|Uzak dur|66/-/48/20|0.94|-|0.16|-|0.23|10.44|-0.50|-|likidite,dusen_bicak,nakit_kalitesi,kar_sisme,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ETILR|Uzak dur|35/-/72/24|0.94|-|3.02|12.27|-0.18|198.33|-0.56|-|borc_uyari,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS OSMEN|Uzak dur|31/100/38/20|0.86|4.51|0.43|-|0.10|69.28|-0.45|-0.74|dusen_bicak,deger_tuzagi,spekulatif|
-TESHIS BYDNR|Uzak dur|53/-/23/24|1.00|-|0.51|8.29|-0.02|69.23|0.04|-0.25|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ENPRA|Uzak dur|83/-/44/8|0.77|-|-|-|0.38|-|0.44|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
-TESHIS BRKVY|Uzak dur|50/46/38/21|0.86|4.53|0.93|2.67|0.20|89.17|0.12|-0.24|manipulasyon|
-TESHIS OYYAT|Uzak dur|36/100/20/21|0.86|2.33|0.38|-|0.16|31.13|-0.24|-0.55|deger_tuzagi,spekulatif|
-TESHIS MEKAG|Uzak dur|50/-/30/28|0.94|-|0.57|9.73|-0.04|5.19|-0.03|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DGGYO|Uzak dur|55/-/46/26|1.00|-|0.40|11.37|-0.01|23.77|0.04|-0.62|likidite,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HATEK|Uzak dur|37/100/20/18|0.96|2.80|0.19|7.06|0.07|98.60|-0.32|-|likidite,dusen_bicak,nakit_kalitesi,asiri_iskonto,spekulatif|
+TESHIS ALVES|Uzak dur|59/100/31/1|0.87|4.72|0.15|2.38|0.03|-|0.36|-|likidite,dusen_bicak,deger_tuzagi,asiri_iskonto,belirsiz_deger,manipulasyon,veri|
+TESHIS SMRTG|Uzak dur|46/58/39/26|0.96|13.54|0.76|6.31|0.06|170.82|0.18|-|nakit_kalitesi,borc_uyari,manipulasyon|
+TESHIS CONSE|Uzak dur|58/72/20/18|0.90|7.17|0.41|17.75|0.06|261.56|9.51|0.82|likidite,borc|
+TESHIS TDGYO|Uzak dur|71/-/45/21|0.88|-|0.40|-|0.47|0.01|-|-|likidite,nakit_kalitesi,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ETILR|Uzak dur|35/-/73/24|0.94|-|2.98|12.27|-0.18|198.33|-0.56|-|borc_uyari,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS OSMEN|Uzak dur|31/100/38/20|0.86|4.48|0.43|-|0.10|69.28|-0.45|-0.74|dusen_bicak,deger_tuzagi,spekulatif|
+TESHIS BYDNR|Uzak dur|53/-/24/24|1.00|-|0.51|8.29|-0.02|69.23|0.04|-0.25|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DERIM|Uzak dur|74/54/23/16|0.92|8.52|0.91|1.54|0.20|-|-0.10|4.03|likidite,dusen_bicak,belirsiz_deger,veri|
+TESHIS OYYAT|Uzak dur|36/100/22/21|0.86|2.31|0.38|-|0.16|31.13|-0.24|-0.55|deger_tuzagi,spekulatif|
 TESHIS YYAPI|Uzak dur|55/-/48/24|0.94|-|0.11|-|-0.12|0.00|0.29|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KENT|Uzak dur|62/-/41/20|0.94|-|8.73|-|-0.06|0.46|-0.02|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SANEL|Uzak dur|76/0/62/27|0.96|2.03|2.85|8.52|0.59|4.33|-0.01|-|belirsiz_deger,manipulasyon|
-TESHIS DAGI|Uzak dur|46/-/38/23|0.94|-|1.16|25.69|-0.20|143.95|0.04|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DUNYH|Uzak dur|53/-/30/20|0.94|-|0.65|10.06|-1.70|0.74|595.86|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SEKFK|Uzak dur|47/100/20/11|0.86|2.07|0.42|-|0.20|452.89|-0.05|-0.45|deger_tuzagi,spekulatif,veri|
-TESHIS PRKME|Uzak dur|46/-/30/28|1.00|-|0.23|22.08|-0.07|0.21|-0.45|4.77|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DGNMO|Uzak dur|31/-/70/15|0.94|-|1.39|-|-0.83|542.01|-0.03|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KUVVA|Uzak dur|31/-/55/20|0.94|-|4.69|7.21|-0.70|139.14|-0.97|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MEGAP|Uzak dur|30/100/48/28|0.90|3.40|0.10|1.10|-0.31|39.18|-0.83|-0.73|likidite,dusen_bicak,deger_tuzagi,asiri_iskonto,belirsiz_deger,spekulatif,veri|
-TESHIS DOKTA|Uzak dur|46/-/28/23|0.94|-|0.54|12.76|-0.08|146.03|0.18|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS MEGMT|Uzak dur|67/21/28/27|1.00|5.88|1.30|7.73|0.22|196.74|0.71|0.02|dusen_bicak,borc_uyari,spekulatif|
-TESHIS EYGYO|Uzak dur|26/-/58/28|0.94|-|0.60|-|-0.29|63.27|-0.72|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SELVA|Uzak dur|34/-/38/28|0.94|-|0.32|13.22|-0.37|40.00|-0.01|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS AZTEK|Uzak dur|47/-/38/30|0.94|-|1.17|-|-0.47|103.44|-0.02|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS AVHOL|Uzak dur|33/-/48/26|0.84|-|0.76|4.49|-0.92|35.04|3.94|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ULAS|Uzak dur|55/-/30/26|0.94|-|0.49|3.48|-0.05|8.76|4188311.80|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ULUSE|Uzak dur|67/0/54/26|0.90|6.78|5.71|-|0.84|123.53|0.70|15.25|nakit_kalitesi,belirsiz_deger,manipulasyon,veri|
-TESHIS BMSCH|Uzak dur|41/-/48/25|0.94|-|0.53|-|-0.01|99.35|-0.17|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MTRYO|Uzak dur|39/100/26/11|0.72|3.01|0.40|4.21|0.13|-|-|-|likidite,dusen_bicak,spekulatif|Kalite verisi eksik (kapsam %52)
-TESHIS SANFM|Uzak dur|66/0/65/29|0.86|43.73|3.06|-|0.07|115.90|-0.08|-|asiri_pahali,manipulasyon,veri|
-TESHIS AYES|Uzak dur|78/0/54/23|0.96|1.81|0.77|15.32|0.63|51.06|-0.16|-|likidite,dusen_bicak,belirsiz_deger,spekulatif|
-TESHIS OZRDN|Uzak dur|59/42/20/25|0.86|8.95|2.88|8.12|-0.11|31.62|0.09|-|likidite,manipulasyon,veri|
-TESHIS OBASE|Uzak dur|59/-/20/29|0.94|-|0.75|-|-0.01|29.64|0.07|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KMPUR|Uzak dur|53/34/30/27|0.96|10.79|1.10|6.50|0.10|173.16|0.41|-|nakit_kalitesi,borc_uyari,spekulatif|
-TESHIS AVOD|Uzak dur|49/-/20/29|0.94|-|0.29|-|-0.19|53.05|-0.20|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BURVA|Uzak dur|41/-/38/22|0.94|-|-|-|-0.22|102.21|0.92|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS BRKVY|Uzak dur|50/44/39/21|0.86|4.53|0.93|2.67|0.20|89.17|0.12|-0.24|manipulasyon|
+TESHIS MEKAG|Uzak dur|50/-/30/28|0.94|-|0.58|9.73|-0.04|5.19|-0.03|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SANEL|Uzak dur|76/0/60/27|0.96|1.94|2.72|8.52|0.59|4.33|-0.01|-|belirsiz_deger,manipulasyon|
+TESHIS DUNYH|Uzak dur|53/-/30/20|0.94|-|0.68|10.06|-1.70|0.74|595.86|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SEKFK|Uzak dur|47/100/20/11|0.86|2.06|0.42|-|0.20|452.89|-0.05|-0.45|deger_tuzagi,spekulatif,veri|
+TESHIS KUVVA|Uzak dur|31/-/56/20|0.94|-|4.60|7.21|-0.70|139.14|-0.97|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MEGAP|Uzak dur|30/100/48/28|0.90|3.70|0.10|1.10|-0.31|39.18|-0.83|-0.73|likidite,dusen_bicak,deger_tuzagi,asiri_iskonto,belirsiz_deger,spekulatif,veri|
+TESHIS ATEKS|Uzak dur|66/-/30/20|0.94|-|0.16|-|0.23|10.44|-0.50|-|likidite,dusen_bicak,nakit_kalitesi,kar_sisme,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BEGYO|Uzak dur|55/-/46/23|0.82|-|0.33|-|-0.06|-|-0.62|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS DGNMO|Uzak dur|31/-/67/15|0.94|-|1.45|-|-0.83|542.01|-0.03|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ENPRA|Uzak dur|83/-/29/9|0.77|-|-|-|0.38|-|0.44|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS DOKTA|Uzak dur|46/-/29/22|0.94|-|0.53|12.76|-0.08|146.03|0.18|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS MEGMT|Uzak dur|67/21/28/27|1.00|5.78|1.27|7.73|0.22|196.74|0.71|0.02|dusen_bicak,borc_uyari,spekulatif|
+TESHIS SANFM|Uzak dur|66/0/70/29|0.86|42.66|2.99|-|0.07|115.90|-0.08|-|asiri_pahali,manipulasyon,veri|
+TESHIS AZTEK|Uzak dur|47/-/38/30|0.94|-|1.14|-|-0.47|103.44|-0.02|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AVHOL|Uzak dur|33/-/48/27|0.84|-|0.80|4.49|-0.92|35.04|3.94|-|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS EYGYO|Uzak dur|26/-/55/29|0.94|-|0.62|-|-0.29|63.27|-0.72|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS PRKME|Uzak dur|46/-/20/28|1.00|-|0.23|22.08|-0.07|0.21|-0.45|4.77|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ULUSE|Uzak dur|67/0/55/26|0.90|6.53|5.50|-|0.84|123.53|0.70|15.25|nakit_kalitesi,belirsiz_deger,manipulasyon,veri|
+TESHIS MTRYO|Uzak dur|39/100/27/11|0.72|3.00|0.40|4.21|0.13|-|-|-|likidite,dusen_bicak,spekulatif|Kalite verisi eksik (kapsam %52)
+TESHIS ULAS|Uzak dur|55/-/30/26|0.94|-|0.48|3.48|-0.05|8.76|4188311.80|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SEYKM|Uzak dur|83/6/12/22|0.96|14.33|0.70|7.12|0.05|0.08|0.57|-|likidite,manipulasyon|
+TESHIS OBASE|Uzak dur|59/-/20/29|0.94|-|0.74|-|-0.01|29.64|0.07|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AVOD|Uzak dur|49/-/20/30|0.94|-|0.28|-|-0.19|53.05|-0.20|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BURVA|Uzak dur|41/-/38/23|0.94|-|-|-|-0.22|102.21|0.92|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK
+TESHIS DAGI|Uzak dur|46/-/20/23|0.94|-|1.11|25.69|-0.20|143.95|0.04|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS GUNDG|Uzak dur|49/-/30/29|0.88|-|1.49|-|-0.17|0.25|-|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS SEYKM|Uzak dur|83/0/12/22|0.96|14.62|0.71|7.12|0.05|0.08|0.57|-|likidite,manipulasyon|
-TESHIS TUCLK|Uzak dur|29/-/40/22|0.94|-|0.08|6.36|-0.09|71.64|-0.24|-|likidite,dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ERSU|Uzak dur|53/-/38/24|0.94|-|0.93|-|-0.07|23.64|-0.92|-|likidite,dusen_bicak,kar_sisme,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS ARCLK|Uzak dur|18/-/30/45|0.94|-|0.52|16.68|-0.09|379.32|-0.14|-|dusen_bicak,borc|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS INTEK|Uzak dur|34/-/51/13|0.94|-|-|39.18|-0.54|109.04|-0.10|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD
-TESHIS DESPC|Uzak dur|35/-/25/30|1.00|-|0.88|41.33|-0.26|2.07|-0.83|0.34|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GOZDE|Uzak dur|22/-/61/36|0.74|-|0.22|-|-0.23|4.95|-|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS LIDER|Uzak dur|27/-/34/37|0.94|-|1.46|-|-3.54|120.08|-0.18|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS DOGUB|Uzak dur|26/-/38/33|0.94|-|4.26|71.94|-0.31|38.48|-0.73|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SERNT|Uzak dur|46/-/21/25|0.94|-|0.35|9.81|-0.38|140.49|0.17|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SELVA|Uzak dur|34/-/30/28|0.94|-|0.30|13.22|-0.37|40.00|-0.01|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ARCLK|Uzak dur|18/-/30/46|0.94|-|0.51|16.68|-0.09|379.32|-0.14|-|dusen_bicak,borc|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS INTEK|Uzak dur|34/-/52/13|0.94|-|-|39.18|-0.54|109.04|-0.10|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD
+TESHIS KENT|Uzak dur|62/-/20/20|0.94|-|8.36|-|-0.06|0.46|-0.02|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS TUCLK|Uzak dur|29/-/40/22|0.94|-|0.07|6.36|-0.09|71.64|-0.24|-|likidite,dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS ADEL|Uzak dur|10/-/80/16|0.94|-|4.19|-|-0.41|259.10|-0.19|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BULGS|Uzak dur|24/-/48/27|0.84|-|0.32|4.16|-1.23|0.15|-0.83|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS GOZDE|Uzak dur|22/-/62/36|0.74|-|0.22|-|-0.23|4.95|-|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS KMPUR|Uzak dur|53/28/30/27|0.96|10.82|1.10|6.50|0.10|173.16|0.41|-|nakit_kalitesi,borc_uyari,spekulatif|
+TESHIS SERNT|Uzak dur|46/-/22/26|0.94|-|0.36|9.81|-0.38|140.49|0.17|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS OZRDN|Uzak dur|59/32/20/25|0.86|8.98|2.89|8.12|-0.11|31.62|0.09|-|likidite,manipulasyon,veri|
+TESHIS GLRYH|Uzak dur|26/-/56/27|0.84|-|0.11|3.90|-0.03|18.79|-0.69|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS LIDER|Uzak dur|27/-/34/37|0.94|-|1.44|-|-3.54|120.08|-0.18|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AYES|Uzak dur|78/0/42/24|0.96|1.72|0.75|15.32|0.63|51.06|-0.16|-|likidite,dusen_bicak,belirsiz_deger,spekulatif|
+TESHIS BMSCH|Uzak dur|41/-/38/25|0.94|-|0.51|-|-0.01|99.35|-0.17|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS DOGUB|Uzak dur|26/-/38/34|0.94|-|4.36|71.94|-0.31|38.48|-0.73|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS SONME|Uzak dur|59/-/20/13|0.88|-|1.15|38.28|-0.05|-|-0.06|0.95|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SURGY|Uzak dur|67/-/30/18|0.82|-|0.19|-|-0.02|-|-|-0.01|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS GLRYH|Uzak dur|26/-/53/27|0.84|-|0.11|3.90|-0.03|18.79|-0.69|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS USHOL|Uzak dur|42/-/52/23|0.74|-|3.58|-|0.01|-|-|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS PKART|Uzak dur|87/0/50/25|0.87|13.94|2.37|4.48|0.17|-|0.21|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
-TESHIS QNBTR|Uzak dur|67/0/52/11|0.86|12.43|3.35|-|0.27|-|0.16|0.19|likidite,dusen_bicak,asiri_pahali,spekulatif|
-TESHIS BAYRK|Uzak dur|42/-/20/28|0.94|-|2.54|-|-0.97|136.10|0.36|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS CRDFA|Uzak dur|42/-/30/17|0.84|-|1.63|10.99|-0.03|198.95|0.34|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ETYAT|Uzak dur|42/-/48/8|0.84|-|5.84|-|-0.13|8.15|3.52|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS INGRM|Uzak dur|44/-/30/16|1.00|-|1.98|9.23|-0.02|264.86|0.87|-0.96|borc_uyari,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS A1CAP|Uzak dur|36/-/39/24|0.84|-|0.18|-|0.19|30.69|-0.69|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS PKART|Uzak dur|87/0/50/25|0.87|13.79|2.35|4.48|0.17|-|0.21|-|dusen_bicak,belirsiz_deger,manipulasyon,veri|
+TESHIS QNBTR|Uzak dur|67/0/52/11|0.86|12.34|3.33|-|0.27|-|0.16|0.19|likidite,dusen_bicak,asiri_pahali,spekulatif|
+TESHIS BAYRK|Uzak dur|42/-/20/28|0.94|-|2.58|-|-0.97|136.10|0.36|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS A1CAP|Uzak dur|36/-/41/25|0.84|-|0.18|-|0.19|30.69|-0.69|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS CRDFA|Uzak dur|42/-/30/17|0.84|-|1.58|10.99|-0.03|198.95|0.34|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS INGRM|Uzak dur|44/-/30/16|1.00|-|1.97|9.23|-0.02|264.86|0.87|-0.96|borc_uyari,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS PRKAB|Uzak dur|34/-/30/17|0.94|-|5.02|21.02|-0.55|705.79|0.17|-|borc,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS USHOL|Uzak dur|42/-/50/23|0.74|-|3.44|-|0.01|-|-|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
 TESHIS UMPAS|Uzak dur|28/-/53/54|0.64|-|0.48|-|-0.11|10.67|-|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS PRKAB|Uzak dur|34/-/28/16|0.94|-|4.94|21.02|-0.55|705.79|0.17|-|borc,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SUWEN|Uzak dur|45/-/20/23|1.00|-|0.52|6.28|-0.08|162.84|-0.09|0.15|likidite,dusen_bicak,borc_uyari,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS SANKO|Uzak dur|28/-/45/29|0.82|9.74|1.05|-|-0.07|-|-0.25|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS BEGYO|Uzak dur|55/-/22/21|0.82|-|0.31|-|-0.06|-|-0.62|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KAREL|Uzak dur|30/-/30/19|0.94|-|4.43|6.83|-1.04|569.36|0.04|-|borc|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BULGS|Uzak dur|24/-/38/27|0.84|-|0.30|4.16|-1.23|0.15|-0.83|-|dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS DENGE|Uzak dur|27/-/20/42|0.94|-|0.46|-|-0.18|15.11|-0.94|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS QNBFK|Uzak dur|73/0/30/0|0.86|28.39|7.46|-|0.26|669.43|0.66|0.07|likidite,asiri_pahali,manipulasyon|
-TESHIS SNPAM|Uzak dur|39/-/20/22|0.88|-|0.56|55.54|-0.05|-|-0.27|-0.98|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS HEDEF|Uzak dur|28/-/40/31|0.74|-|2.23|36.85|-0.01|18.54|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
-TESHIS ADEL|Uzak dur|10/-/69/15|0.94|-|3.82|-|-0.41|259.10|-0.19|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS SANKO|Uzak dur|28/-/45/30|0.82|9.64|1.04|-|-0.07|-|-0.25|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
+TESHIS SUWEN|Uzak dur|45/-/20/23|1.00|-|0.51|6.28|-0.08|162.84|-0.09|0.15|likidite,dusen_bicak,borc_uyari,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS KAREL|Uzak dur|30/-/30/19|0.94|-|4.45|6.83|-1.04|569.36|0.04|-|borc|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DENGE|Uzak dur|27/-/20/43|0.94|-|0.47|-|-0.18|15.11|-0.94|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS QNBFK|Uzak dur|73/0/30/0|0.86|28.11|7.39|-|0.26|669.43|0.66|0.07|likidite,asiri_pahali,manipulasyon|
+TESHIS SNPAM|Uzak dur|39/-/20/22|0.88|-|0.57|55.54|-0.05|-|-0.27|-0.98|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS HEDEF|Uzak dur|28/-/40/31|0.74|-|2.28|36.85|-0.01|18.54|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
 TESHIS BRKO|Uzak dur|46/-/28/20|0.88|-|0.36|14.86|-0.04|42.16|-|-|likidite,kar_sisme,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS GATEG|Uzak dur|76/0/20/20|0.96|49.88|2.21|10.37|0.04|20.11|35971.86|-|likidite,dusen_bicak,asiri_pahali,manipulasyon|
-TESHIS CASA|Uzak dur|56/-/34/1|0.82|-|3.09|-|0.06|-|-|45.63|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MANAS|Uzak dur|25/-/45/28|0.94|-|2.50|-|-1.09|211.07|-0.55|-|borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS KLNMA|Uzak dur|73/0/30/12|0.86|5.72|1.48|-|0.26|-|0.21|0.50|likidite,dusen_bicak,spekulatif,veri|
-TESHIS PRZMA|Uzak dur|41/-/38/15|0.82|16.12|0.63|-|-0.30|-|-0.92|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS SEKUR|Uzak dur|44/56/30/0|0.77|11.04|0.42|-|0.04|-|-0.93|-|likidite,dusen_bicak,nakit_kalitesi,manipulasyon,veri|
+TESHIS GATEG|Uzak dur|76/0/20/20|0.96|49.44|2.19|10.37|0.04|20.11|35971.86|-|likidite,dusen_bicak,asiri_pahali,manipulasyon|
+TESHIS KLNMA|Uzak dur|73/0/33/12|0.86|5.61|1.45|-|0.26|-|0.21|0.50|likidite,dusen_bicak,spekulatif,veri|
+TESHIS MANAS|Uzak dur|25/-/45/29|0.94|-|2.58|-|-1.09|211.07|-0.55|-|borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ATSYH|Uzak dur|67/0/44/20|0.86|30.00|3.78|56.58|-0.03|4.04|1.00|-|likidite,asiri_pahali,manipulasyon,veri|
+TESHIS SURGY|Uzak dur|67/-/20/18|0.82|-|0.18|-|-0.02|-|-|-0.01|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS GEDIK|Uzak dur|49/0/54/28|0.79|11.77|1.66|-|0.14|508.14|0.18|-|spekulatif|
+TESHIS PRZMA|Uzak dur|41/-/38/15|0.82|17.59|0.63|-|-0.30|-|-0.92|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
+TESHIS ETYAT|Uzak dur|42/-/38/8|0.84|-|5.48|-|-0.13|8.15|3.52|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ICUGS|Uzak dur|46/-/30/20|0.74|-|0.79|3.22|-0.07|11.75|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
+TESHIS CASA|Uzak dur|56/-/31/1|0.82|-|3.00|-|0.06|-|-|45.63|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS INVES|Uzak dur|49/-/44/24|0.74|-|4.15|-|-0.01|-|-|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
 TESHIS OSTIM|Uzak dur|24/-/28/32|0.84|-|0.21|18.74|-0.04|3.43|-0.15|-||Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ORMA|Uzak dur|59/0/39/29|0.96|108.38|0.36|14.71|0.00|45.41|0.00|-|likidite,asiri_pahali,belirsiz_deger|
-TESHIS LYDYE|Uzak dur|35/-/30/28|0.82|-|2.88|-|-1.15|-|-0.11|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ERSU|Uzak dur|53/-/20/24|0.94|-|0.84|-|-0.07|23.64|-0.92|-|likidite,dusen_bicak,kar_sisme,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS CUSAN|Uzak dur|29/-/40/12|0.94|-|1.04|-|-0.38|640.11|0.03|-|dusen_bicak,borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS ORMA|Uzak dur|59/0/39/29|0.96|105.76|0.35|14.71|0.00|45.41|0.00|-|likidite,asiri_pahali,belirsiz_deger|
+TESHIS LYDYE|Uzak dur|35/-/30/28|0.82|-|3.10|-|-1.15|-|-0.11|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS GMTAS|Uzak dur|48/-/41/26|0.60|-|2.80|-|-0.01|-|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS OTKAR|Uzak dur|18/-/38/36|0.94|-|9.84|-|-2.08|1540.02|0.11|-|borc_uyari,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS AVTUR|Uzak dur|37/-/39/7|0.84|-|0.25|2.68|-0.01|-|0.17|-|likidite,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS OTKAR|Uzak dur|18/-/38/36|0.94|-|9.93|-|-2.08|1540.02|0.11|-|borc_uyari,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS GLBMD|Uzak dur|21/-/40/15|0.84|-|0.94|-|-0.14|130.04|-0.24|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS GMTAS|Uzak dur|48/-/40/26|0.60|-|2.78|-|-0.01|-|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS INVES|Uzak dur|49/-/38/24|0.74|-|3.86|-|-0.01|-|-|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS OZSUB|Uzak dur|54/0/28/28|1.00|8.02|1.89|8.88|0.23|126.80|-0.18|-0.53|nakit_kalitesi,belirsiz_deger,spekulatif|
-TESHIS IZINV|Uzak dur|36/-/22/26|0.94|-|0.79|-|-0.15|13.70|-0.66|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BALAT|Uzak dur|42/-/48/0|0.76|24.17|14.77|-|-1.08|-|-|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK;Kalite verisi
-TESHIS BIOEN|Uzak dur|31/-/38/24|0.94|-|1.64|-|-0.21|213.55|0.01|-|dusen_bicak,borc_uyari,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS GEDIK|Uzak dur|49/0/36/28|0.79|11.71|1.65|-|0.14|508.14|0.18|-|spekulatif|
-TESHIS AKENR|Uzak dur|11/-/40/35|0.94|-|0.31|62.81|-0.33|184.59|-0.60|-|borc_uyari,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS CUSAN|Uzak dur|29/-/30/12|0.94|-|0.97|-|-0.38|640.11|0.03|-|dusen_bicak,borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS DCTTR|Uzak dur|25/-/38/16|0.84|-|1.00|-|-0.20|37.69|0.19|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS VESBE|Uzak dur|25/-/20/35|0.94|-|0.11|-|-0.14|95.64|-0.35|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EMNIS|Uzak dur|82/0/39/15|0.87|45.97|3.93|20.11|0.13|-|-0.01|-|likidite,asiri_pahali,spekulatif,veri|
-TESHIS SAMAT|Uzak dur|79/0/62/9|0.77|113.33|0.49|-|0.34|-|1.24|-|likidite,kar_sisme,belirsiz_deger,spekulatif,veri|
-TESHIS UNLU|Uzak dur|17/-/38/24|0.84|-|0.40|-|-0.11|115.56|-0.73|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS IZINV|Uzak dur|36/-/24/26|0.94|-|0.77|-|-0.15|13.70|-0.66|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AVGYO|Uzak dur|35/-/51/10|0.82|-|0.61|14.43|-0.04|-|-0.27|-|kar_sisme,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SEKUR|Uzak dur|44/44/30/0|0.77|11.29|0.43|-|0.04|-|-0.93|-|likidite,dusen_bicak,nakit_kalitesi,manipulasyon,veri|
+TESHIS INVEO|Uzak dur|17/-/51/23|0.74|-|0.36|-|-0.75|76.11|-|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS BIOEN|Uzak dur|31/-/38/24|0.94|-|1.69|-|-0.21|213.55|0.01|-|dusen_bicak,borc_uyari,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS OZSUB|Uzak dur|54/0/20/28|1.00|7.88|1.86|8.88|0.23|126.80|-0.18|-0.53|nakit_kalitesi,belirsiz_deger,spekulatif|
+TESHIS DCTTR|Uzak dur|25/-/38/17|0.84|-|0.99|-|-0.20|37.69|0.19|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS AKENR|Uzak dur|11/-/39/35|0.94|-|0.31|62.81|-0.33|184.59|-0.60|-|borc_uyari,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS IDGYO|Uzak dur|21/-/54/6|0.94|-|1.74|-|-0.06|218.97|-0.96|-|likidite,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS VESBE|Uzak dur|25/-/20/36|0.94|-|0.11|-|-0.14|95.64|-0.35|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS SAMAT|Uzak dur|79/0/63/9|0.77|113.67|0.52|-|0.34|-|1.24|-|likidite,kar_sisme,belirsiz_deger,spekulatif,veri|
+TESHIS GLBMD|Uzak dur|21/-/30/15|0.84|-|0.94|-|-0.14|130.04|-0.24|-|likidite,dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS BORLS|Uzak dur|29/-/38/20|0.73|-|-|-|-|-|-0.73|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
-TESHIS BARMA|Uzak dur|44/-/20/9|0.94|-|0.57|21.92|-0.03|153.30|-0.14|-|likidite,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ATSYH|Uzak dur|67/0/30/20|0.86|27.00|3.40|56.58|-0.03|4.04|1.00|-|likidite,asiri_pahali,belirsiz_deger,manipulasyon,veri|
-TESHIS AVGYO|Uzak dur|35/-/40/9|0.82|-|0.58|14.43|-0.04|-|-0.27|-|kar_sisme,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS ANELE|Uzak dur|8/-/38/25|0.94|-|4.18|-|-3.63|1920.87|-0.96|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EUHOL|Uzak dur|39/-/41/0|0.74|-|0.10|-|-0.01|-|-|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS MTRKS|Uzak dur|41/0/38/22|0.86|12.02|2.43|24.88|0.20|10.93|-0.08|-0.77|dusen_bicak,asiri_pahali,veri|
+TESHIS UNLU|Uzak dur|17/-/38/24|0.84|-|0.40|-|-0.11|115.56|-0.73|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BARMA|Uzak dur|44/-/20/9|0.94|-|0.56|21.92|-0.03|153.30|-0.14|-|likidite,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS EMNIS|Uzak dur|82/0/37/15|0.87|46.83|2.70|20.11|0.13|-|-0.01|-|likidite,asiri_pahali,spekulatif,veri|
+TESHIS ANELE|Uzak dur|8/-/38/25|0.94|-|4.09|-|-3.63|1920.87|-0.96|-|borc,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS EUHOL|Uzak dur|39/-/42/0|0.74|-|1.02|-|-0.01|-|-|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS MTRKS|Uzak dur|41/0/38/23|0.86|12.36|2.50|24.88|0.20|10.93|-0.08|-0.77|dusen_bicak,asiri_pahali,veri|
 TESHIS ORCAY|Uzak dur|34/-/20/18|0.94|-|0.36|12.69|-0.12|161.98|2.41|-|likidite,dusen_bicak,borc_uyari,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS INVEO|Uzak dur|17/-/40/22|0.74|-|0.36|-|-0.75|76.11|-|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS NIBAS|Uzak dur|28/-/30/10|0.82|-|1.42|-|-0.92|-|-0.20|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BIZIM|Uzak dur|38/-/30/24|0.66|-|-|-|-|-|0.09|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
+TESHIS MMCAS|Uzak dur|37/-/38/0|0.76|-|4.64|-|-0.01|-|-|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS VKFYO|Uzak dur|19/-/48/0|0.84|-|9.69|-|-0.72|1.45|0.14|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS NIBAS|Uzak dur|28/-/30/11|0.82|-|1.42|-|-0.92|-|-0.20|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS SKYMD|Uzak dur|20/-/30/20|0.84|-|0.76|7.63|-0.22|78.05|-0.10|-|dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS BIZIM|Uzak dur|38/-/30/25|0.66|-|-|-|-|-|0.09|-|likidite,dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
-TESHIS DIRIT|Uzak dur|31/-/34/0|0.82|-|9.81|-|-2.21|-|-0.31|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS IDGYO|Uzak dur|21/-/42/6|0.94|-|1.68|-|-0.06|218.97|-0.96|-|likidite,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS OYAYO|Uzak dur|31/-/28/3|0.84|-|2.74|10.69|-0.08|-|0.18|-|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
-TESHIS YESIL|Uzak dur|28/-/30/18|0.74|-|0.22|-|-0.10|-|-|-|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS SMRVA|Uzak dur|54/0/12/24|0.79|51.80|0.73|2.59|0.01|126.96|0.48|-|belirsiz_deger,manipulasyon|
-TESHIS PRDGS|Uzak dur|33/-/12/21|0.74|-|0.20|-|-0.06|-|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS KONTR|Uzak dur|29/-/28/9|0.94|-|0.34|-|-0.15|212.84|-0.78|-|likidite,dusen_bicak,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MMCAS|Uzak dur|37/-/28/0|0.76|-|4.64|-|-0.01|-|-|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS KSTUR|Uzak dur|71/0/46/8|0.77|-|7.37|31.47|0.05|-|-0.19|-|likidite,dusen_bicak,asiri_pahali,belirsiz_deger,spekulatif,veri|
-TESHIS NETAS|Uzak dur|62/0/48/23|0.71|106.19|-|8.93|-|-|0.69|-|asiri_pahali,belirsiz_deger,manipulasyon,veri|Kalite verisi eksik (kapsam %51)
-TESHIS PAMEL|Uzak dur|18/-/35/19|0.82|-|1.87|-|-0.84|-|-0.46|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS DIRIT|Uzak dur|31/-/34/0|0.82|-|9.68|-|-2.21|-|-0.31|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS OYAYO|Uzak dur|31/-/28/3|0.84|-|2.70|10.69|-0.08|-|0.18|-|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS SMRVA|Uzak dur|55/0/12/24|0.79|51.26|0.72|2.59|0.01|126.96|0.48|-|belirsiz_deger,manipulasyon|
+TESHIS PRDGS|Uzak dur|33/-/12/21|0.74|-|0.21|-|-0.06|-|-|-|manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS KONTR|Uzak dur|29/-/28/9|0.94|-|0.33|-|-0.15|212.84|-0.78|-|likidite,dusen_bicak,borc_uyari,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS KSTUR|Uzak dur|71/0/38/9|0.77|-|7.10|31.47|0.05|-|-0.19|-|likidite,dusen_bicak,asiri_pahali,spekulatif,veri|
+TESHIS EKIZ|Uzak dur|30/-/38/4|0.82|-|0.72|-|-0.18|-|-0.99|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS NETAS|Uzak dur|62/0/48/23|0.71|106.48|-|8.93|-|-|0.69|-|asiri_pahali,belirsiz_deger,manipulasyon,veri|Kalite verisi eksik (kapsam %51)
+TESHIS PAMEL|Uzak dur|18/-/35/19|0.82|-|1.89|-|-0.84|-|-0.46|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ATLAS|Uzak dur|25/-/28/0|0.74|-|0.39|3.88|-0.04|-|-|-|likidite,dusen_bicak,manipulasyon|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
+TESHIS YESIL|Uzak dur|28/-/20/18|0.74|-|0.21|-|-0.10|-|-|-|likidite,dusen_bicak,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS BALAT|Uzak dur|42/-/20/0|0.76|22.42|13.70|-|-1.08|-|-|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK;Kalite verisi
 TESHIS ERCB|Uzak dur|26/-/20/23|0.94|-|0.32|-|-0.16|185.47|-0.47|-|dusen_bicak,borc_uyari,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS MARMR|Uzak dur|53/-/12/21|0.65|-|0.60|-|-|-|-|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
-TESHIS EKIZ|Uzak dur|30/-/28/3|0.82|-|0.74|-|-0.18|-|-0.99|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS VKFYO|Uzak dur|19/-/30/0|0.84|-|9.58|-|-0.72|1.45|0.14|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS MARMR|Uzak dur|53/-/12/22|0.65|-|0.58|-|-|-|-|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK;Kalite v
+TESHIS VESTL|Uzak dur|5/-/23/30|0.94|-|0.21|-|-1.63|491.34|-0.44|-|borc,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ARZUM|Uzak dur|41/-/20/9|0.73|-|-|-|-|-|-0.25|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
-TESHIS VESTL|Uzak dur|5/-/21/30|0.94|-|0.21|-|-1.63|491.34|-0.44|-|borc,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EUKYO|Uzak dur|8/-/29/13|0.84|-|6.28|-|-0.22|17.15|-0.84|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS HUBVC|Uzak dur|19/-/22/0|0.74|-|0.82|52.91|-0.40|0.35|-|-|likidite,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
-TESHIS COSMO|Uzak dur|5/-/30/0|0.84|144.77|4.10|-|-1.12|41.74|-0.84|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS VKING|Uzak dur|4/-/28/15|0.73|-|-|-|-|-|-0.76|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
-TESHIS GRNYO|Uzak dur|7/-/20/2|0.84|-|2.28|-|-0.35|1.72|-0.95|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS EUYO|Uzak dur|8/-/20/3|0.84|-|1.81|-|-0.24|17.65|-0.81|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS PKENT|Veri yetersiz|83/-/44/45|1.00|-|-|-|0.10|0.00|0.21|0.33|spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS RUBNS|Veri yetersiz|68/100/38/32|0.86|-|0.21|2.45|0.04|7.59|0.41|-|dusen_bicak,deger_tuzagi,asiri_iskonto,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
-TESHIS AKSUE|Veri yetersiz|55/-/57/34|0.94|-|1.15|-|-0.05|0.17|-0.47|-|kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS MARTI|Veri yetersiz|56/-/40/40|0.94|-|0.22|-|-0.03|28.13|0.32|-|manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS IMASM|Veri yetersiz|37/-/54/45|0.94|-|0.49|8.13|-0.17|24.37|0.01|-||Son bilanço 2025-06-30: 541 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS EUKYO|Uzak dur|8/-/30/13|0.84|-|6.43|-|-0.22|17.15|-0.84|-|likidite,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS COSMO|Uzak dur|5/-/30/0|0.84|145.23|4.02|-|-1.12|41.74|-0.84|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
+TESHIS HUBVC|Uzak dur|19/-/21/0|0.74|-|0.81|52.91|-0.40|0.35|-|-|likidite,spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K;Kalite verisi eksi
+TESHIS VKING|Uzak dur|4/-/28/15|0.73|-|-|-|-|-|-0.76|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
+TESHIS GRNYO|Uzak dur|7/-/20/3|0.84|-|2.29|-|-0.35|1.72|-0.95|-|likidite,dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS EUYO|Uzak dur|8/-/20/3|0.84|-|1.82|-|-0.24|17.65|-0.81|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS PKENT|Veri yetersiz|83/-/43/46|1.00|-|-|-|0.10|0.00|0.21|0.33|spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS RUBNS|Veri yetersiz|68/100/30/32|0.86|-|0.21|2.45|0.04|7.59|0.41|-|dusen_bicak,deger_tuzagi,asiri_iskonto,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
+TESHIS AKSUE|Veri yetersiz|55/-/58/34|0.94|-|1.15|-|-0.05|0.17|-0.47|-|kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS IMASM|Veri yetersiz|37/-/60/45|0.94|-|0.52|8.13|-0.17|24.37|0.01|-||Son bilanço 2025-06-30: 541 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS USAK|Veri yetersiz|50/100/38/19|0.86|36.09|0.17|13.02|0.01|53.71|-0.03|-|likidite,dusen_bicak,nakit_kalitesi,deger_tuzagi,belirsiz_deger,manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
-TESHIS KRTEK|Veri yetersiz|65/-/48/31|0.94|6.84|0.36|20.75|-0.03|39.38|0.01|-|spekulatif,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS MARTI|Veri yetersiz|56/-/30/40|0.94|-|0.22|-|-0.03|28.13|0.32|-|manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS TMPOL|Veri yetersiz|48/-/30/43|0.94|-|0.97|6.40|-0.07|63.07|0.22|-|manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS FENER|Veri yetersiz|46/-/48/38|1.00|-|1.25|-|-0.66|72.24|0.33|-0.15|dusen_bicak,spekulatif,veri|Son bilanço 2025-11-30: 388 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS TLMAN|Veri yetersiz|42/-/39/45|0.94|-|0.63|3.04|-0.07|5.39|-0.22|-|likidite,dusen_bicak,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS ENSRI|Veri yetersiz|48/-/30/29|0.94|-|0.72|67.16|-0.05|35.50|0.07|-|dusen_bicak,manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS BESTE|Veri yetersiz|64/0/30/40|1.00|12.54|0.65|13.81|0.07|17.22|0.07|-0.45|dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
-TESHIS SUMAS|Veri yetersiz|78/0/39/21|0.86|55.56|1.83|5.71|-0.02|3.31|0.70|-|likidite,dusen_bicak,belirsiz_deger,manipulasyon|Son bilanço 2025-06-30: 541 gün eski, temel veriler güncel değil
-TESHIS VANGD|Veri yetersiz|75/-/38/5|0.82|-|4.20|-|0.54|-|-0.79|-|likidite,dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS KLSYN|Veri yetersiz|46/0/73/39|0.90|18.11|2.17|33.23|-0.01|27.44|0.31|-0.81|asiri_pahali,belirsiz_deger,manipulasyon,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil
-TESHIS MAALT|Veri yetersiz|43/-/20/40|0.94|-|1.14|-|0.01|15.79|0.12|-|nakit_kalitesi,spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS CRFSA|Veri yetersiz|24/-/48/24|0.94|-|4.37|-|-1.33|247.14|-0.14|-|dusen_bicak,borc_uyari,manipulasyon,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS RNPOL|Veri yetersiz|44/0/49/18|0.96|24.67|1.21|9.15|0.06|140.04|-0.25|-|spekulatif|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
-TESHIS RODRG|Veri yetersiz|51/0/20/20|0.90|60.00|3.67|51.90|-0.04|16.51|-0.37|-0.89|likidite,asiri_pahali,manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
-TESHIS ULUFA|Veri yetersiz|-/-/46/34|0.51|-|-|-|-|-|-|-|veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
-TESHIS YAYLA|Veri yetersiz|25/-/38/10|0.82|-|0.46|-|-0.01|-|-0.94|-|dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS ARENA|Veri yetersiz|33/-/30/14|0.94|-|0.42|-|0.54|399.28|-0.31|-|nakit_kalitesi,borc_uyari,spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS OTTO|Veri yetersiz|22/-/20/20|0.84|27.68|0.95|-|-0.06|0.94|-0.55|-|manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS ISGSY|Veri yetersiz|-/-/33/26|0.51|-|-|-|-|-|-|-|manipulasyon,veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
+TESHIS FENER|Veri yetersiz|46/-/48/38|1.00|-|1.26|-|-0.66|72.24|0.33|-0.15|dusen_bicak,spekulatif,veri|Son bilanço 2025-11-30: 388 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS KRTEK|Veri yetersiz|65/-/38/32|0.94|7.46|0.35|20.75|-0.03|39.38|0.01|-|spekulatif,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS TLMAN|Veri yetersiz|42/-/41/45|0.94|-|0.61|3.04|-0.07|5.39|-0.22|-|likidite,dusen_bicak,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS ENSRI|Veri yetersiz|48/-/20/29|0.94|-|0.71|67.16|-0.05|35.50|0.07|-|dusen_bicak,manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS BESTE|Veri yetersiz|64/0/20/41|1.00|12.44|0.65|13.81|0.07|17.22|0.07|-0.45|dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
+TESHIS SUMAS|Veri yetersiz|78/0/40/21|0.86|56.35|1.86|5.71|-0.02|3.31|0.70|-|likidite,dusen_bicak,belirsiz_deger,manipulasyon|Son bilanço 2025-06-30: 541 gün eski, temel veriler güncel değil
+TESHIS KLSYN|Veri yetersiz|46/0/71/40|0.90|18.30|2.20|33.23|-0.01|27.44|0.31|-0.81|asiri_pahali,belirsiz_deger,manipulasyon,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil
+TESHIS MAALT|Veri yetersiz|43/-/20/40|0.94|-|1.11|-|0.01|15.79|0.12|-|nakit_kalitesi,spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS VANGD|Veri yetersiz|75/-/30/5|0.82|-|4.08|-|0.54|-|-0.79|-|likidite,dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS CRFSA|Veri yetersiz|24/-/48/25|0.94|-|4.47|-|-1.33|247.14|-0.14|-|dusen_bicak,borc_uyari,manipulasyon,veri|Son bilanço 2025-03-31: 632 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS RNPOL|Veri yetersiz|44/0/50/18|0.96|23.78|1.17|9.15|0.06|140.04|-0.25|-|spekulatif|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
+TESHIS ULUFA|Veri yetersiz|-/-/58/35|0.51|-|-|-|-|-|-|-|veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
+TESHIS RODRG|Veri yetersiz|51/0/20/20|0.90|61.07|3.73|51.90|-0.04|16.51|-0.37|-0.89|likidite,asiri_pahali,manipulasyon|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil
+TESHIS OTTO|Veri yetersiz|22/-/40/20|0.84|29.86|1.03|-|-0.06|0.94|-0.55|-|manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS ARENA|Veri yetersiz|33/-/31/14|0.94|-|0.40|-|0.54|399.28|-0.31|-|nakit_kalitesi,borc_uyari,spekulatif,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS BRMEN|Veri yetersiz|23/-/48/1|0.73|-|-|-|-|-|0.07|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS ISGSY|Veri yetersiz|-/-/39/27|0.51|-|-|-|-|-|-|-|manipulasyon,veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
+TESHIS YAYLA|Veri yetersiz|25/-/22/11|0.82|-|0.42|-|-0.01|-|-0.94|-|dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS KZGYO|Veri yetersiz|-/-/47/22|0.51|-|-|-|-|-|-|-|spekulatif,veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
-TESHIS BRMEN|Veri yetersiz|23/-/28/1|0.73|-|-|-|-|-|0.07|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-09-30: 449 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS TRHOL|Veri yetersiz|78/0/30/3|0.72|22.88|12.49|-|0.55|0.06|-|-|likidite,dusen_bicak,asiri_pahali,belirsiz_deger,manipulasyon,veri|Son bilanço 2025-12-31: 357 gün eski, temel veriler güncel değil;Kalite verisi e
 analiz cikis kodu: 0
