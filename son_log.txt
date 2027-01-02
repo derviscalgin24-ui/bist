@@ -17,11 +17,11 @@ $TERA.IS: possibly delisted; no price data found  (period=5d)
 
 1 Failed download:
 ['TERA.IS']: possibly delisted; no price data found  (period=5d)
-$UMPAS.IS: possibly delisted; no price data found  (period=5d)
 $TRHOL.IS: possibly delisted; no price data found  (period=5d)
+$UMPAS.IS: possibly delisted; no price data found  (period=5d)
 
 2 Failed downloads:
-['UMPAS.IS', 'TRHOL.IS']: possibly delisted; no price data found  (period=5d)
+['TRHOL.IS', 'UMPAS.IS']: possibly delisted; no price data found  (period=5d)
 $DMLKTG.IS: No data found, symbol may be delisted
 $DMLKTG.IS: No data found, symbol may be delisted
 $DMLKTG.IS: No data found, symbol may be delisted
@@ -35,12 +35,12 @@ HTTP Error 404: {"quoteSummary":{"result":null,"error":{"code":"Not Found","desc
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/yfinance/scrapers/quote.py:52: DeprecationWarning: 'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.
   warnings.warn("'Ticker.fast_info' is deprecated, use 'Ticker.info' instead.", DeprecationWarning)
 evren: 629 hisse, kaynak: mynet {'mynet': 633, 'fiyat.json': 577, 'bist.json': 574, 'hisseler.txt': 57}
-USDTRY: 51.83639144897461
+USDTRY: 51.78879928588867
 yfinance surum: 1.9.0
 gun ici veri alinan hisse: 624
 BEKLENEN SON GUN: 2027-01-01 | TATIL algilandi: False | gun ici tamamlanan: 0
 SON BAR DAGILIMI: {'2026-12-31': 615}
-SINYAL MOTORU: SuperTrend+EMA50 [('SuperTrend+EMA50', -0.28), ('EMA20/50+ADX', -0.4), ('MACD+EMA100', -0.25), ('Donchian 55/20', -0.28)]
+SINYAL MOTORU: SuperTrend+EMA50 [('SuperTrend+EMA50', -0.28), ('EMA20/50+ADX', -0.39), ('MACD+EMA100', -0.25), ('Donchian 55/20', -0.28)]
 VERI TANISI: 24/615 hisse 'Veri yetersiz'; Yahoo info alinamayan: 3; onbellekten: 0
 analiz.json: yazildi | hisse: 615
 Tamam: 615 hisse, 14 veri alinamadi
@@ -58,7 +58,7 @@ TESHIS TBORG|Güçlü aday|81/100/56/59|1.00|5.96|1.15|2.85|0.19|28.21|0.04|0.32
 TESHIS LKMNH|Güçlü aday|80/77/76/57|1.00|2.54|0.60|8.10|0.24|55.80|0.05|19.01|belirsiz_deger|
 TESHIS INDES|Güçlü aday|72/100/56/49|1.00|6.51|0.71|1.34|0.11|73.31|0.37|0.45|belirsiz_deger|
 TESHIS SRVGY|Güçlü aday|80/100/66/52|0.96|1.79|0.15|8.00|0.09|2.41|-0.60|-|kar_sisme,asiri_iskonto|
-TESHIS THYAO|Güçlü aday|71/100/76/76|0.90|3.50|0.39|-|0.11|88.78|0.19|-0.07|veri|
+TESHIS THYAO|Güçlü aday|71/100/76/76|0.90|3.51|0.39|-|0.11|88.78|0.19|-0.07|veri|
 TESHIS KRVGD|Güçlü aday|70/100/58/50|0.96|4.76|0.35|5.59|0.07|69.21|-0.30|-|dusen_trend,veri|
 TESHIS GOLTS|Güçlü aday|70/100/53/57|1.00|5.62|0.30|12.00|0.05|19.57|0.20|0.09|dusen_trend,belirsiz_deger,veri|
 TESHIS PAGYO|Kademeli alım bölgesi|84/100/67/40|1.00|5.26|0.47|4.43|0.09|0.00|0.04|0.10|kar_sisme|
@@ -126,7 +126,7 @@ TESHIS MOPAS|Takip et|69/44/62/42|1.00|13.03|0.62|1.80|0.05|28.33|-0.07|-0.37|be
 TESHIS AYGAZ|Takip et|78/0/67/67|1.00|7.09|0.64|13.64|0.09|3.82|0.14|2.27|veri|
 TESHIS ADESE|Takip et|60/-/58/43|0.94|-|0.15|53.28|-0.01|2.47|-0.26|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS EBEBK|Takip et|77/0/57/62|1.00|15.27|1.68|5.47|0.11|71.98|0.18|1.17||
-TESHIS ENKAI|Takip et|71/0/65/77|0.90|14.57|1.06|-|0.07|1.80|-0.14|-0.76|veri|
+TESHIS ENKAI|Takip et|71/0/65/77|0.90|14.59|1.06|-|0.07|1.80|-0.14|-0.76|veri|
 TESHIS IHLAS|Takip et|60/-/55/44|0.94|-|0.71|-|-1.20|28.38|0.28|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS MGROS|Takip et|68/2/63/70|1.00|13.74|0.75|6.08|0.05|38.85|0.03|0.33||
 TESHIS FMIZP|Takip et|92/0/53/46|1.00|16.70|3.55|13.45|0.21|1.41|0.38|0.82||
@@ -250,7 +250,6 @@ TESHIS PAPIL|Bekle|46/-/56/40|0.94|-|3.28|-|-0.33|42.08|-0.85|-|veri|Adil değer
 TESHIS BANVT|Bekle|37/-/62/56|0.94|-|1.02|-|-0.24|30.94|-0.06|-|spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ECZYT|Bekle|55/-/59/46|0.88|-|0.44|-|-0.03|0.00|-|-|dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS HURGZ|Bekle|44/-/61/35|0.94|-|1.15|-|-0.69|1.84|-0.17|-|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
-TESHIS BEYAZ|Bekle|45/-/55/39|0.94|-|0.92|5.65|-0.19|40.21|-0.34|-|spekulatif|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS TEKTU|Bekle|42/-/56/31|1.00|-|0.15|-|-0.14|0.03|0.28|-0.69|manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS LRSHO|Bekle|45/-/54/38|0.94|-|0.15|-|-0.14|7.78|-0.03|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ODAS|Bekle|44/-/50/53|0.94|-|0.30|-|-0.09|4.32|-0.09|-|dusen_bicak,dava,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
@@ -268,6 +267,7 @@ TESHIS DURKN|Bekle|39/-/50/31|0.94|-|0.26|11.40|-0.07|60.08|-0.42|-|dusen_bicak,
 TESHIS ISYAT|Bekle|32/-/66/36|0.84|-|1.10|0.57|-0.01|0.41|-0.68|-|likidite|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS SODSN|Bekle|43/-/54/33|0.94|-|3.21|-|-0.24|0.15|-0.02|-|likidite,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS ALCAR|Bekle|44/-/43/42|0.94|-|4.00|-|-0.44|113.13|-0.23|-|veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
+TESHIS BEYAZ|Bekle|45/-/55/39|0.94|-|0.92|5.65|-0.19|40.21|-0.34|-|spekulatif,dava|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS CMBTN|Bekle|40/-/54/35|0.94|-|6.89|-|-1.56|144.09|-0.01|-|dusen_bicak,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS RAYSG|Bekle|50/17/80/36|0.86|5.01|1.45|-|0.29|0.20|0.06|-0.28|veri|
 TESHIS IHAAS|Bekle|46/-/48/33|0.94|-|4.96|-|-0.29|15.07|0.14|-|dusen_bicak,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
@@ -342,9 +342,9 @@ TESHIS KRDMB|Tuzak şüphesi|76/93/48/44|0.96|12.09|0.42|5.33|0.04|4.34|0.01|-|d
 TESHIS KTLEV|Tuzak şüphesi|96/92/68/31|0.86|2.81|2.45|-|0.87|1.44|0.87|10.46|belirsiz_deger,manipulasyon|
 TESHIS SISE|Tuzak şüphesi|71/99/74/64|0.86|10.85|0.36|24.30|0.03|60.37|-0.05|-|deger_tuzagi|
 TESHIS AKFYE|Tuzak şüphesi|65/83/56/42|1.00|7.75|0.27|10.65|0.03|17.43|-0.03|-0.30|kar_sisme,deger_tuzagi,spekulatif|
-TESHIS DOAS|Tuzak şüphesi|58/81/51/65|0.96|8.91|0.30|10.05|0.03|42.75|-0.35|-|dusen_trend,deger_tuzagi,veri|
 TESHIS AYEN|Tuzak şüphesi|59/100/56/36|0.96|31.78|0.30|7.63|0.01|33.87|-0.60|-|likidite,deger_tuzagi,belirsiz_deger,spekulatif,veri|
 TESHIS BUCIM|Tuzak şüphesi|69/-/58/59|1.00|-|0.23|8.13|-0.00|31.31|0.04|0.88|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
+TESHIS DOAS|Tuzak şüphesi|58/81/51/65|0.96|8.91|0.30|10.05|0.03|42.75|-0.35|-|dusen_trend,deger_tuzagi,veri|
 TESHIS CEMTS|Tuzak şüphesi|71/-/58/55|1.00|-|0.31|5.61|-0.02|18.76|0.00|14.14|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
 TESHIS MAVI|Tuzak şüphesi|72/60/48/66|1.00|10.04|1.34|3.51|0.13|40.98|-0.05|-0.46|dusen_bicak,belirsiz_deger|
 TESHIS SOKM|Tuzak şüphesi|62/-/58/63|1.00|-|0.51|32.34|-0.04|44.09|0.01|1.89|dusen_bicak|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K
@@ -637,28 +637,28 @@ TESHIS IDGYO|Uzak dur|22/-/27/6|0.94|-|1.41|-|-0.06|218.97|-0.96|-|likidite,borc
 TESHIS VKING|Uzak dur|4/-/48/12|0.73|-|-|-|-|-|-0.76|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, PD/DD, FD/FAVÖK;K
 TESHIS EUYO|Uzak dur|8/-/48/3|0.84|-|1.86|-|-0.24|17.65|-0.81|-|likidite,dusen_bicak,spekulatif,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: F/K, FD/FAVÖK
 TESHIS COSMO|Uzak dur|5/-/41/1|0.84|146.25|4.14|-|-1.12|41.74|-0.84|-|likidite,manipulasyon,veri|Adil değer hesaplanamadı (en az 2 yöntem gerekir); eksik: FD/FAVÖK
-TESHIS PKENT|Veri yetersiz|85/-/47/43|1.00|-|-|-|0.15|0.00|0.21|0.33|spekulatif,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS RUBNS|Veri yetersiz|68/100/57/31|0.86|-|0.24|2.60|0.04|7.59|0.41|-|deger_tuzagi,asiri_iskonto,manipulasyon,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil
-TESHIS AKSUE|Veri yetersiz|60/-/57/35|0.94|-|1.23|-|0.02|0.17|-0.47|-|kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS FENER|Veri yetersiz|46/-/65/47|1.00|-|1.56|-|-0.66|72.24|0.33|-0.15|spekulatif,veri|Son bilanço 2025-11-30: 397 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS MARTI|Veri yetersiz|56/-/48/40|0.94|-|0.24|-|-0.03|28.13|0.32|-|manipulasyon,veri|Son bilanço 2025-09-30: 458 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS IMASM|Veri yetersiz|37/-/64/46|0.94|-|0.53|8.54|-0.17|24.37|0.01|-||Son bilanço 2025-06-30: 550 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS TMPOL|Veri yetersiz|48/-/40/42|0.94|-|1.04|6.56|-0.07|63.07|0.22|-|manipulasyon|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS ENSRI|Veri yetersiz|48/-/48/28|0.94|-|0.78|69.41|-0.05|35.50|0.07|-|dusen_bicak,manipulasyon|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS BESTE|Veri yetersiz|64/0/51/39|1.00|14.30|0.75|15.31|0.07|17.22|0.07|-0.45|dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil
-TESHIS VANGD|Veri yetersiz|75/-/57/5|0.82|-|5.28|-|0.54|-|-0.79|-|likidite,kar_sisme,manipulasyon,veri|Son bilanço 2025-09-30: 458 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS MAALT|Veri yetersiz|42/-/46/38|0.94|-|1.20|-|-0.00|15.79|0.12|-|spekulatif,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS SUMAS|Veri yetersiz|78/0/57/21|0.86|59.75|1.97|6.40|-0.02|3.31|0.70|-|likidite,belirsiz_deger,manipulasyon|Son bilanço 2025-06-30: 550 gün eski, temel veriler güncel değil
-TESHIS RODRG|Veri yetersiz|51/0/50/20|0.90|61.87|3.78|50.76|-0.04|16.51|-0.37|-0.89|likidite,asiri_pahali,manipulasyon|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil
-TESHIS TRHOL|Veri yetersiz|80/-/30/0|0.66|-|12.49|-|1.96|0.06|-|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS RNPOL|Veri yetersiz|44/0/55/18|0.96|27.33|1.34|9.58|0.06|140.04|-0.25|-|spekulatif|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil
-TESHIS USAK|Veri yetersiz|39/-/20/19|0.94|-|0.14|12.56|-0.41|53.71|-0.03|-|likidite,dusen_bicak,spekulatif|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS PKENT|Veri yetersiz|85/-/47/43|1.00|-|-|-|0.15|0.00|0.21|0.33|spekulatif,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS RUBNS|Veri yetersiz|68/100/57/31|0.86|-|0.24|2.60|0.04|7.59|0.41|-|deger_tuzagi,asiri_iskonto,manipulasyon,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil
+TESHIS AKSUE|Veri yetersiz|60/-/57/35|0.94|-|1.23|-|0.02|0.17|-0.47|-|kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS FENER|Veri yetersiz|46/-/65/47|1.00|-|1.56|-|-0.66|72.24|0.33|-0.15|spekulatif,veri|Son bilanço 2025-11-30: 398 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS MARTI|Veri yetersiz|56/-/48/40|0.94|-|0.24|-|-0.03|28.13|0.32|-|manipulasyon,veri|Son bilanço 2025-09-30: 459 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS IMASM|Veri yetersiz|37/-/64/46|0.94|-|0.53|8.54|-0.17|24.37|0.01|-||Son bilanço 2025-06-30: 551 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS TMPOL|Veri yetersiz|48/-/40/42|0.94|-|1.04|6.56|-0.07|63.07|0.22|-|manipulasyon|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS ENSRI|Veri yetersiz|48/-/48/28|0.94|-|0.78|69.41|-0.05|35.50|0.07|-|dusen_bicak,manipulasyon|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS BESTE|Veri yetersiz|64/0/51/39|1.00|14.30|0.75|15.31|0.07|17.22|0.07|-0.45|dusen_bicak,kar_sisme,manipulasyon,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil
+TESHIS VANGD|Veri yetersiz|75/-/57/5|0.82|-|5.28|-|0.54|-|-0.79|-|likidite,kar_sisme,manipulasyon,veri|Son bilanço 2025-09-30: 459 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS MAALT|Veri yetersiz|42/-/46/38|0.94|-|1.20|-|-0.00|15.79|0.12|-|spekulatif,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS SUMAS|Veri yetersiz|78/0/57/21|0.86|59.75|1.97|6.40|-0.02|3.31|0.70|-|likidite,belirsiz_deger,manipulasyon|Son bilanço 2025-06-30: 551 gün eski, temel veriler güncel değil
+TESHIS RODRG|Veri yetersiz|51/0/50/20|0.90|61.87|3.78|50.76|-0.04|16.51|-0.37|-0.89|likidite,asiri_pahali,manipulasyon|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil
+TESHIS TRHOL|Veri yetersiz|80/-/30/0|0.66|-|12.49|-|1.96|0.06|-|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS RNPOL|Veri yetersiz|44/0/55/18|0.96|27.33|1.34|9.58|0.06|140.04|-0.25|-|spekulatif|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil
+TESHIS USAK|Veri yetersiz|39/-/20/19|0.94|-|0.14|12.56|-0.41|53.71|-0.03|-|likidite,dusen_bicak,spekulatif|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS UMPAS|Veri yetersiz|41/-/53/54|0.49|-|0.48|-|-|2.44|-|-|likidite,dusen_bicak,veri|Veri kapsamı %49: analiz için yetersiz;Adil değer hesaplanamadı (en az 2 yöntem 
-TESHIS OTTO|Veri yetersiz|21/-/50/18|0.84|27.07|1.05|-|-0.06|0.94|-0.55|-|manipulasyon,veri|Son bilanço 2025-09-30: 458 gün eski, temel veriler güncel değil;Adil değer hesa
-TESHIS YAYLA|Veri yetersiz|23/-/52/9|0.82|-|0.48|-|-0.03|-|-0.94|-|dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS OTTO|Veri yetersiz|21/-/50/18|0.84|27.07|1.05|-|-0.06|0.94|-0.55|-|manipulasyon,veri|Son bilanço 2025-09-30: 459 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS YAYLA|Veri yetersiz|23/-/52/9|0.82|-|0.48|-|-0.03|-|-0.94|-|dusen_bicak,manipulasyon,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS ULUFA|Veri yetersiz|-/-/46/34|0.51|-|-|-|-|-|-|-|veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
 TESHIS ISGSY|Veri yetersiz|-/-/52/27|0.51|-|-|-|-|-|-|-|manipulasyon,veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
-TESHIS BRMEN|Veri yetersiz|23/-/48/0|0.73|-|-|-|-|-|0.07|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-09-30: 458 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS BRMEN|Veri yetersiz|23/-/48/0|0.73|-|-|-|-|-|0.07|-|likidite,dusen_bicak,manipulasyon,veri|Son bilanço 2025-09-30: 459 gün eski, temel veriler güncel değil;Adil değer hesa
 TESHIS KZGYO|Veri yetersiz|-/-/58/22|0.51|-|-|-|-|-|-|-|spekulatif,veri|Yahoo şirket bilgisi (piyasa değeri, çarpanlar) alınamadı;Veri kapsamı %51: anal
-TESHIS ARENA|Veri yetersiz|11/-/59/11|0.94|-|0.47|-|-0.82|399.28|-0.31|-|borc_uyari,spekulatif,veri|Son bilanço 2025-12-31: 366 gün eski, temel veriler güncel değil;Adil değer hesa
+TESHIS ARENA|Veri yetersiz|11/-/59/11|0.94|-|0.47|-|-0.82|399.28|-0.31|-|borc_uyari,spekulatif,veri|Son bilanço 2025-12-31: 367 gün eski, temel veriler güncel değil;Adil değer hesa
 analiz cikis kodu: 0
